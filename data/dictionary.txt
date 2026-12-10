@@ -6,9 +6,9 @@
 # its meanings as tab-separated pos|gloss cells, in page order.
 #
 #@source_url https://dumps.wikimedia.org/viwiktionary/latest/viwiktionary-latest-pages-articles.xml.bz2
-#@source_sha256 55c2f67903ce73925aa1d58c7f18ae91a64dd7ea0df3025f18e68ec2ee378bb0
-#@source_pages 43715
-#@source_fetched_at 2026-11-01T23:33:32Z
+#@source_sha256 2e50253f963e4aa99f135c0effee7560d04fb3e200b085c3c94e2e94f2ad8306
+#@source_pages 43995
+#@source_fetched_at 2026-12-02T00:15:10Z
 
 a bung	danh từ riêng|xã, district/Đa Krông, Quảng Trị, Việt Nam
 a còng	danh từ|(computing, northern Vietnam) Dấu @.
@@ -178,7 +178,7 @@ an phú đông	địa danh|Một phường thuộc quận 12, Thành phố Hồ 
 an phúc	địa danh|Một xã thuộc huyện Giá Rai, tỉnh Bạc Liêu, Việt Nam.
 an phước	địa danh|Tên gọi các xã thuộc huyện Mang Thít (Vĩnh Long), huyện Châu Thành (Bến Tre), huyện Tân Hồng (Đồng Tháp), huyện Long Thành (Đồng Nai), Việt Nam.
 an phận	động từ|Bằng lòng, chấp nhận với thân phận, với hoàn cảnh, cuộc sống đang có, không mong gì hơn.
-an phận thủ thường	cụm từ|Giữ đúng phận mình, không làm điều gì vượt quá, không đòi hỏi gì hơn.
+an phận thủ thường	thành ngữ|Giữ đúng phận mình, không làm điều gì vượt quá, không đòi hỏi gì hơn.
 an phụ	địa danh|Một xã thuộc huyện Kinh Môn, tỉnh Hải Dương, Việt Nam.
 an quang	địa danh|Một xã thuộc huyện An Lão, tỉnh Bình Định, Việt Nam.
 an quy	địa danh|Một xã thuộc huyện Thạnh Phú, tỉnh Bến Tre, Việt Nam.
@@ -431,6 +431,7 @@ ban cưu	danh từ|Chim cút.
 ban cấp	động từ|Cấp cho người dưới.
 ban giám hiệu	danh từ|Tập thể những người lãnh đạo một trường học, đứng đầu là hiệu trưởng.
 ban hành	động từ|Công bố và cho thi hành.
+ban hội thẩm	danh từ|Xem bồi thẩm đoàn.
 ban khen	động từ|(kiểu cách) Khen ngợi người dưới.
 ban mai	danh từ|Buổi sáng, lúc sáng sớm.
 ban miêu	danh từ|Bọ cánh cứng có màu xanh biếc hay đen, tiết ra chất có thể làm vị thuốc kích thích.
@@ -539,6 +540,7 @@ bi luỵ	tính từ|(văn chương) Buồn rơi nước mắt; buồn thương m
 bi lắc	danh từ|Trò chơi trên một cái bàn lớn dạng hình hộp chữ nhật, người chơi dùng tay quay, đẩy và kéo các thanh kim loại có gắn hình cầu thủ]] bóng đá, sử dụng cầu thủ mô hình để sút bóng vào khung thành của…
 bi phẫn	tính từ|Đau thương và căm giận, uất ức đến cao độ.
 bi quan	tính từ|Có cách nhìn nặng nề về mặt tiêu cực, không tin ở tương lai.	tính từ|(khẩu ngữ, tình hình) khó cứu vãn, tuyệt vọng.
+bi thiết	tính từ|(từ cũ) Buồn rầu đau đớn.
 bi thương	tính từ|Rất đỗi thương tâm.
 bi thảm	tính từ|Rất đau thương, khiến ai cũng phải động lòng thương xót.
 bi tráng	tính từ|Vừa bi ai vừa hào hùng.
@@ -564,6 +566,7 @@ binh biến	danh từ|Cuộc nổi dậy vũ trang của một tập đoàn sĩ 
 binh bị	danh từ|Các thứ vũ khí, trang bị và khí tài dùng vào mục đích chiến tranh (nói tổng quát).
 binh chế	danh từ|Chế độ về hệ thống quốc phòng, tổ chức trong quân đội.
 binh chủng	danh từ|Từng loại tổ chức bộ đội, có nhiệm vụ đặc biệt, có cấp bậc thấp hơn quân chủng.
+binh chủng thông tin liên lạc	danh từ|Lực lượng chuyên môn của quân đội nhiều nước, được trang bị các phương tiện kỹ thuật chuyên ngành để bảo đảm thông tin liên lạc quân sự.
 binh cách	danh từ|Cuộc binh đao chinh chiến.	danh từ|(Từ cũ, Văn chương) khí giới và áo giáp (hoặc cái mộc) bằng da; dùng để chỉ việc chiến tranh, về mặt giặc giã, loạn lạc
 binh công xưởng	danh từ|Xem công binh xưởng
 binh cơ	danh từ|(từ cũ) Mưu lược quân sự.
@@ -753,6 +756,7 @@ biện pháp	danh từ|Cách làm, cách giải quyết một vấn đề cụ t
 biện sư	danh từ|Như biện hộ sư.	danh từ|Như biện lí.
 biện thiệt	danh từ|Phép chẩn đoán bệnh căn cứ vào lưỡi.
 biệt chú	danh từ|Ghi chú đặc biệt.
+biệt cố	tính từ|(Phật giáo, ít dùng) Cớ khác.
 biệt danh	danh từ|Tên riêng khác với tên vốn có.	danh từ|(khẩu ngữ) tên (người) ngoài tên chính thức thường gọi (thường do những người xung quanh dựa vào đặc điểm, tư cách mà đặt ra).
 biệt dược	danh từ|Sản phẩm thuốc bào chế lưu hành trên thị trường dưới một tên thương mại do nhà sản xuất đặt ra.
 biệt hiệu	danh từ|Tên riêng không giống tên gọi hằng ngày.	danh từ|(Khẩu ngữ) tên gọi có tính chất vui đùa, được đặt thêm cho một người nào đó (thường là một từ ngữ nôm na, nêu một đặc điểm đáng chú ý)	danh từ|(Khẩu ngữ) Xem tên hiệu
@@ -765,6 +769,7 @@ biệt mù	tính từ|(phương ngữ) Xa tít.
 biệt nhãn	tính từ|(từ cũ) Con mắt riêng, chỉ sự đối đãi khác người.
 biệt nhỡn	tính từ|(phương ngữ) Xem biệt nhãn.
 biệt phái	động từ|Cử (cán bộ) đến công tác ở nơi khác hoặc đi công tác xa, tạm thời trong một thời gian, với nhiệm vụ không thuộc sự quản lí của cơ quan.	tính từ|Có tư tưởng đối lập với số đông trong một chính đảng, hoặc một tổ chức học thuật, tôn giáo, tự tách ra thành lập một phái riêng, do có sự bất đồng về chủ trương (thường dùng với nghĩa xấu)
+biệt phủ	danh từ|(Phật giáo) Xem biệt thự.
 biệt thự	danh từ|Nhà riêng ở bãi biển, ở trên núi hoặc ở nông thôn, dùng làm nơi nghỉ ngơi.	danh từ|Nhà ở có vườn và đầy đủ tiện nghi, làm riêng biệt ở nơi yên tĩnh, thường dùng làm nơi nghỉ ngơi.
 biệt tài	danh từ|Tài năng đặc biệt, hiếm thấy.
 biệt tâm	tính từ|Biệt đi hoàn toàn, không còn thấy tăm hơi đâu cả.
@@ -965,6 +970,7 @@ bài trí	động từ|Trang trí trình bày một vật gì cho vừa mắt.
 bài trừ	động từ|Gạt bỏ, loại bỏ, loại trừ ra khỏi đời sống xã hội.
 bài tây	danh từ|(Từ cũ, Khẩu ngữ) cỗ bài tú lơ khơ
 bài tính	danh từ|Bài toán chỉ đòi hỏi thực hiện một số phép tính.
+bài tẩy	danh từ|(poker) Lá bài được chia úp xuống để giữ bí mật của mỗi người chơi cho đến khi ngửa bài.	danh từ|(nghĩa bóng) Thứ quan trọng được giữ bí mật, chỉ đưa ra vào thời điểm mang tính bước ngoặt nhằm tạo bất ngờ và giành ưu thế quyết định.
 bài tập	danh từ|Bài hay nhiệm vụ được giáo viên giao cho học sinh để vận dụng những điều đã được học.	danh từ|Nội dung, động tác tập luyện thể dục thể thao.
 bài viết	danh từ|Là một quyển sách hay vở có chứa những thông tin hoặc tài liệu được viết bằng tay.
 bài văn	danh từ|Xem văn bản
@@ -1450,7 +1456,7 @@ bão giông	danh từ|Xem giông bão
 bão hoà	tính từ|(chất lỏng) ở trạng thái không thể hoà tan thêm được nữa; hoặc (khoảng không gian) ở trạng thái không thể chứa thêm hơi nước được nữa.	tính từ|(đại lượng) ở trạng thái không thể tăng thêm được khi những yếu tố có ảnh hưởng vẫn tăng.	tính từ|(khẩu ngữ) Ở trạng thái không thể chứa thêm (cái đang nói) được nữa.
 bão rớt	danh từ|Mưa, gió hay cơn bão nhỏ ở ven vùng bão hay sau khi bão tan.
 bão tuyết	danh từ|Bão cuốn theo tuyết, tại các vùng thảo nguyên hàn đới.
-bão táp	danh từ|Xem bão.
+bão táp	danh từ|Bão lớn, dữ dội; thường dùng để ví cảnh gian nan đầy thử thách hoặc việc xảy ra dữ dội, mãnh liệt.
 bão tố	danh từ|Xem bão.
 bão từ	danh từ|Hiện tượng nhiễu loạn của từ trường Trái Đất do ảnh hưởng của các hiện tượng xảy ra đột nhiên trên Mặt Trời.
 bè ai người ấy chống	cụm từ|Việc của ai người ấy định liệu, lo toan, không ai đỡ đần, giúp đỡ ai.
@@ -1846,6 +1852,7 @@ bóng ma	danh từ|Hình ảnh đáng sợ lởn vởn, ám ảnh trong tâm tr�
 bóng mát	danh từ|Chỗ râm mát, không bị nắng chiếu.
 bóng mềm	danh từ|(thể thao) Trò chơi tương tự như bóng chày, chơi trên sân nhỏ hơn với quả bóng mềm và to hơn.
 bóng nga	|Bóng người đẹp.
+bóng nhẫy	tính từ|(ít dùng) Xem nhẫy.
 bóng ném	danh từ|Môn thể thao chia thành hai đội, người chơi tìm cách ném bóng vào khung thành của đối phương.
 bóng nước	danh từ|Cây cảnh nhỏ, hoa thường màu đỏ, quả chín nứt thành mảnh xoắn, tung hạt đi xa.	danh từ|Môn thể thao dưới nước, chia thành hai đội, người chơi vừa bơi vừa điều khiển bóng để tìm cách ném vào khung thành của đối phương.
 bóng râm	danh từ|Chỗ râm mát, do trời có mây hoặc do không bị nắng chiếu.
@@ -2052,6 +2059,7 @@ bơi ếch	danh từ|Bơi theo kiểu tay và chân đồng thời co duỗi đ�
 bơm tiêm	danh từ|Thiết bị y tế sử dụng để cung cấp thuốc trực tiếp bằng cách tiêm tĩnh mạch hoặc tiêm dưới da của bệnh nhân; cấu tạo gồm ống hình trụ và piston để hút và đẩy
 bơng quơ	tính từ|Như Bâng quơ.
 bưng biền	danh từ|Vùng có bưng, có biền; thường dùng để chỉ vùng căn cứ kháng chiến ở Nam Bộ thời chống Pháp, chống Mĩ.
+bưng bê	động từ|(khẩu ngữ) Bưng đến tận nơi để phục vụ khách ăn uống (nói khái quát).
 bưng bít	động từ|Che kín, bít kín, làm cho bị ngăn cách với bên ngoài.	động từ|Che đậy, giấu giếm, giữ kín, không để lộ ra.
 bưng bô	động từ|Xem bợ đít.
 bưng bưng	tính từ|Giận hết sức.
@@ -2071,6 +2079,7 @@ bưu thiếp	danh từ|Tấm thiếp bưu cục bán sẵn để viết điền 
 bưu thiệp	danh từ|Xem bưu thiếp.
 bưu tá	danh từ|Nhân viên bưu điện có nhiệm vụ đưa, phát thư từ, báo chí.
 bưu điện	danh từ|Phương thức thông tin, liên lạc bằng thư từ, điện báo, do một cơ quan chuyên môn đảm nhiệm.	danh từ|Cơ quan chuyên lo việc chuyển thư từ, điện, báo chí, tiền, hàng.
+bưu ảnh	danh từ|Bưu thiếp có in tranh ảnh.
 bươm bướm	danh từ|(từ láy) Bướm: côn trùng có cánh rộng, vòng đời trải qua giai đoạn nhộng.	danh từ|Truyền đơn nhỏ.	danh từ|Cây mọc hoang, hoa nở trông như cánh bướm trắng, dùng làm thuốc.
 bươn chải	động từ|Vật lộn một cách khó nhọc, vất vả. (thường là để kiếm sống)
 bước ngoặt	danh từ|Sự thay đổi quan trọng, căn bản, đôi khi đột ngột, đặc biệt là trong đời sống chính trị, kinh tế, xã hội.
@@ -2207,12 +2216,17 @@ bạo hành	danh từ|Hành vi bạo ngược.
 bạo liệt	tính từ|(văn chương) Quyết liệt tới mức dữ dội..
 bạo loạn	danh từ|Bạo loạn hay bạo động là một hình thức gây ra sự bất ổn, náo động và mang tính bạo lực.
 bạo lực	danh từ|Sức mạnh dùng để trấn áp kẻ địch.
+bạo miệng	tính từ|(khẩu ngữ) Xem bạo mồm
+bạo mồm	tính từ|(khẩu ngữ) Dám nói những điều người khác thường e ngại, không muốn nói.
 bạo mồm bạo miệng	tục ngữ|Người có tài biện luận.
 bạo nghiệt	tính từ|Hung bạo cay nghiệt.
+bạo nghịch	tính từ|Ngang ngược phá bỏ kỉ cương, không coi ai ra gì.
 bạo ngược	tính từ|Tàn ác một cách hết sức ngang ngược, bất chấp công lí, đạo lí.
 bạo phát	động từ|Xẩy ra một cách đột ngột, dữ dội.
+bạo phổi	tính từ|(khẩu ngữ) Có gan nói hoặc làm những việc người khác thường e ngại.
 bạo quân	danh từ|(nghĩa đen) Vua trọng cai trị bằng luật pháp và giáo hóa.	danh từ|(nghĩa bóng) Vua hà khắc với kẻ dưới.
 bạo tàn	tính từ|Hung dữ, tàn ác; như tàn bạo.
+bạo ăn bạo nói	cụm từ|(khẩu ngữ) Ăn nói mạnh dạn, dám nói những điều mà người khác thường e ngại.
 bạo động	động từ|(Hoặc d.) Dùng bạo lực nổi dậy nhằm lật đổ chính quyền
 bạt hơi	tính từ|Khó thở vì gió tạt mạnh.
 bạt hồn	động từ|(ít dùng) Xem bạt vía
@@ -2221,6 +2235,7 @@ bạt ngàn	tính từ|Nhiều vô kể và trên một diện tích rất rộn
 bạt quần	tính từ|Không ai địch nổi.
 bạt tai	động từ|Tát vào mang tai.
 bạt thiệp	danh từ|Xem bặt thiệp
+bạt tử	tính từ|(khẩu ngữ) Xem bạt mạng
 bạt vía	động từ|Sợ hãi đến mức như mất cả hồn vía.
 bạt vía kinh hồn	thành ngữ|Xem bạt vía (nhưng nghĩa mạnh hơn)
 bả chuột	danh từ|Xem hương lâu	danh từ|Bả lừa cho chuột ăn mà chết.
@@ -2229,6 +2244,7 @@ bả dột	danh từ|Ayapana triplinervis, một loài thực vật thuộc Họ
 bả lả	tính từ|Cợt nhả, không đứng đắn.
 bả vai	danh từ|Phần thân thể trên lưng, sát dưới vai.
 bải hoải	tính từ|Mệt mỏi, rã rời.
+bải hải	tính từ|(phương ngữ) (tiếng kêu la) to và thất thanh.
 bản bo	danh từ riêng|xã, district/Tam Đường, province/Lai Châu, Việt Nam
 bản bộ	danh từ|Bộ phận chủ yếu của một cơ quan, tổng bộ, tổng hành dinh.
 bản chép	danh từ|Xem bản sao
@@ -2243,6 +2259,7 @@ bản cầm	địa danh|Một xã thuộc huyện Bảo Thắng, tỉnh Lào Cai
 bản cực	danh từ|Bề mặt tiếp xúc của các thiết bị điện tử.
 bản doanh	danh từ|Nơi tướng chỉ huy (thời chiến) đóng cùng với cơ quan tham mưu.
 bản díu	địa danh|Một xã thuộc huyện Xín Mần, tỉnh Hà Giang, Việt Nam.
+bản dương	danh từ|Bản tích điện dương của tụ điện.
 bản dạng	danh từ|(xã hội học) Sự nhận thức và định hình của một cá nhân về bản thân mình.	danh từ|Viết tắt của bản dạng giới.	danh từ|Hình thái, trạng thái hoặc biến thể cụ thể của một đối tượng, sinh vật.	danh từ|(information science, cũ) Xem phiên bản
 bản ghi	danh từ|Tập hợp các thông tin về một đối tượng cụ thể được quản lý trong bảng.
 bản ghi nhớ	danh từ|Văn kiện ngoại giao, nói rõ lập trường và thái độ về phía mình đối với một vấn đề nào đó, hoặc thông báo cho đối phương một số điều cần chú ý.
@@ -2260,11 +2277,13 @@ bản lai	danh từ|Vốn dĩ, nguyên là, nguồn gốc.
 bản lang	địa danh|Một xã thuộc huyện Phong Thổ, tỉnh Lai Châu, Việt Nam.
 bản liền	danh từ riêng|xã, district/Bắc Hà, province/Lào Cai, Việt Nam
 bản làng	danh từ|Cộng đồng dân cư tại các vùng dân tộc thiểu số ở miền Bắc Việt Nam.
+bản lãnh	danh từ|(phương ngữ) Xem bản lĩnh
 bản lĩnh	danh từ|Tính cách của người có năng lực và tự tin, dám nghĩ dám làm dám chịu trách nhiệm, không lùi bước trước khó khăn, trở ngại.	tính từ|(Khẩu ngữ) Có bản lĩnh.
 bản lầm	địa danh|Một xã thuộc huyện Thuận Châu, tỉnh Sơn La, Việt Nam.
 bản lầu	địa danh|Một xã thuộc huyện Mường Khương, tỉnh Lào Cai, Việt Nam.
 bản lề	danh từ|Vật gồm hai miếng kim loại xoay quanh một trục chung, dùng để lắp cánh cửa, nắp hòm, v. V	danh từ|(Dùng phụ sau d.) Vị trí nối tiếp, chuyển tiếp quan trọng
 bản mù	địa danh|Một xã thuộc huyện Trạm Tấu, tỉnh Yên Bái, Việt Nam.
+bản mường	danh từ|Bản và mường (nói khái quát).
 bản mạch	danh từ|Tấm plastic có gắn sẵn các mạch dẫn điện.
 bản mạch chủ	danh từ|Bản mạch chính của máy tính, chứa đơn vị xử lí trung tâm, và các thành phần điện tử khác.
 bản mẫu	danh từ|Mẫu vật được làm sẵn dùng để nghiên cứu.
@@ -2304,6 +2323,7 @@ bản vị	danh từ|Kim loại quí dùng làm tiêu chuẩn tiền tệ.	tính
 bản xèo	địa danh|Một xã thuộc huyện Bát Xát, tỉnh Lào Cai, Việt Nam.
 bản xứ	danh từ|(Dùng phụ sau d.). Bản thân đất nước (thuộc địa) được nói đến (thường hàm ý coi khinh, theo quan điểm của chủ nghĩa thực dân).
 bản án	danh từ|Quyết định bằng văn bản của toà án sau khi xét xử vụ án.
+bản âm	danh từ|Bản tích điện âm của tụ điện.
 bản địa	tính từ|Xem bản xứ
 bản đồ	danh từ|Bản vẽ hình thể của một khu vực. Một biểu thị trực giác của một vùng, vùng này có thể có thật như vùng đất hay tưởng tượng.
 bản đồ học	danh từ|Môn học nghiên cứu về nội dung, phương pháp thành lập và sử dụng bản đồ.
@@ -2336,6 +2356,7 @@ bảnh choẹ	tính từ|Có vẻ oai vệ, tự đắc (thường nói về tư
 bảnh mắt	động từ|(Khẩu ngữ) Mở mắt thức dậy (vào lúc sáng sớm).
 bảnh trai	tính từ|(khẩu ngữ) Đẹp trai.
 bảo an	động từ|(Ít dùng) Giữ gìn an ninh.	danh từ|Đơn vị vũ trang địa phương có tính chất cảnh sát ở một số nước.	địa danh|Một phường thuộc thành phố Phan Rang – Tháp Chàm, tỉnh Ninh Thuận, Việt Nam.
+bảo ban	động từ|(khẩu ngữ) Bảo cho biết điều hay lẽ phải (nói khái quát)
 bảo bình	danh từ riêng|(Thiên văn học) Một trong mười hai chòm sao hoàng đạo, nằm phía tây đối với chòm sao Ma Kết, phía đông nam đối với chòm sao Song Ngư.	danh từ riêng|(Chiêm tinh học) Cung chiêm tinh thứ mười một trong Hoàng Đạo, bắt nguồn từ chòm sao Bảo Bình.	địa danh|Một xã thuộc huyện Xuân Lộc, tỉnh Đồng Nai, Việt Nam.
 bảo bọc	động từ|Xem bao bọc
 bảo bối	danh từ|Vật báu có phép lạ trong truyện thần thoại hoặc vật quý giá cần được trân trọng, giữ gìn.
@@ -2347,6 +2368,7 @@ bảo hiểm	danh từ|Một hình thức phân phối lại thu nhập quốc d
 bảo hiểm bắt buộc	danh từ|Hình thức bảo hiểm mà người được bảo hiểm và cơ quan bảo hiểm có nghĩa vụ phải thực hiện và không được tự ý thay đổi.
 bảo hiểm nhân thọ	danh từ|Hình thức bảo hiểm mà cơ quan bảo hiểm sẽ phải trả cho người được bảo hiểm một khoản tiền theo đúng thời hạn đã thoả thuận hoặc khi người được bảo hiểm gặp tai nạn, rủi ro.
 bảo hiểm phi nhân thọ	danh từ|Hình thức bảo hiểm mà đối tượng được bảo hiểm không phải là con người (chẳng hạn như nhà cửa, ô tô, v.v.).
+bảo hiểm xã hội	danh từ|Hình thức bảo hiểm cho người lao động mà đối tượng tham gia được hưởng những quyền lợi vật chất khi hết tuổi lao động hoặc khi không làm việc được vì ốm đau, sinh đẻ, bị tai nạn lao động.
 bảo hiểm y tế	danh từ|Hình thức bảo hiểm mà đối tượng tham gia được hưởng các quyền lợi về chăm sóc sức khoẻ và điều trị bệnh.
 bảo hiệu	địa danh|Một xã thuộc huyện Yên Thuỷ, tỉnh Hoà Bình, Việt Nam.
 bảo hoàng	tính từ|Có xu hướng ủng hộ, bảo vệ chế độ quân chủ.
@@ -2362,6 +2384,7 @@ bảo linh	địa danh|Một xã thuộc huyện Định Hoá, tỉnh Thái Nguy
 bảo luỹ	danh từ|Lô cốt công sự, tường thành đắp lên ngăn giặc.
 bảo lãnh	danh từ|Bảo đảm cho (một cá nhân hoặc tổ chức) làm một việc hoặc hưởng một quyền lợi có gắn với nghĩa vụ, chịu trách nhiệm nếu (cá nhân hoặc tổ chức ấy) sau này không thực hiện nghĩa vụ.
 bảo lý	địa danh|Một xã thuộc huyện Phú Bình, tỉnh Thái Nguyên, Việt Nam.
+bảo lĩnh	động từ|(phương ngữ, ít dùng) Xem bảo lãnh
 bảo lưu	động từ|Giữ lại cái cũ, cái vốn có, cái đã có.
 bảo mạng	động từ|Lo giữ gìn tính mạng (trong một sự nghiệp đấu tranh vũ trang), sợ phải hi sinh.
 bảo mẫu	danh từ|(từ cũ) Người phụ nữ làm công việc trông giữ trẻ, nuôi trẻ.
@@ -2369,14 +2392,17 @@ bảo mật	động từ|Giữ bí mật của nhà nước, của tổ chức.
 bảo mệnh	động từ|(Từ cũ) Xem bảo mạng
 bảo nam	địa danh|Một xã thuộc huyện Kỳ Sơn, tỉnh Nghệ An, Việt Nam.
 bảo nhai	địa danh|Một xã thuộc huyện Bắc Hà, tỉnh Lào Cai, Việt Nam.
+bảo nhỏ	động từ|Nói riêng, không để cho người khác biết.
 bảo ninh	địa danh|Một xã thuộc thị xã Đồng Hới, tỉnh Quảng Bình, Việt Nam.
 bảo quang	danh từ riêng|xã, city/Long Khánh, Đồng Nai, Việt Nam
 bảo quản	động từ|Giữ gìn, trông nom để khỏi hư hỏng, hao hụt.
+bảo quản viên	danh từ|Xem người quản lý.
 bảo sanh	động từ|(Phương ngữ) Hộ sinh.
 bảo sơn	địa danh|Một xã thuộc huyện Lục Nam, tỉnh Bắc Giang, Việt Nam.
 bảo thanh	địa danh|Một xã thuộc huyện Phong Châu, tỉnh Phú Thọ, Việt Nam.
 bảo thuận	địa danh|Một xã Tên gọi các xã thuộc h. Ba Tri (Bến Tre), h. Di Linh (Lâm Đồng), Việt Nam.
 bảo thành	địa danh|Một xã thuộc huyện Yên Thành, tỉnh Nghệ An, Việt Nam.
+bảo tháp	danh từ|Tháp báu, nơi cất giữ hài cốt, tro cốt của các nhà sư tu hành lâu và có đức độ.
 bảo thạnh	địa danh|Một xã thuộc huyện Ba Tri, tỉnh Bến Tre, Việt Nam.
 bảo thủ	động từ|Duy trì cái cũ sẵn có, không chịu thay đổi, không chịu đổi mới.
 bảo toà	danh từ|Tòa sen trang sức bằng ngọc báu, dùng cho chư Phật ngồi.
@@ -2401,7 +2427,11 @@ bấm bụng	động từ|Cố nén chịu, không để lộ ra cho người kh
 bấm giờ	động từ|Xác định chính xác trên đồng hồ thời điểm bắt đầu hoặc kết thúc của một việc gì.	động từ|(Ít dùng) Tính ngày giờ lành dữ, tốt xấu, theo thuật bói toán.
 bấm ngọn	động từ|Ngắt bớt ngọn ở cây trồng nhằm làm cho cây dồn chất dinh dưỡng vào nuôi các cành phía dưới, khiến các cành này cho nhiều quả và quả to hơn.
 bấm đốt	động từ|Đặt đầu ngón tay cái lần lượt vào đốt những ngón tay khác để tính.
+bấm độn	động từ|Bấm đốt để tính mà đoán trước việc sắp xảy ra, theo thuật bói toán.
 bấn bít	tính từ|(Khẩu ngữ) Không biết xử trí ra sao do có quá nhiều công việc cần phải làm một lúc.
+bấn bíu	tính từ|(khẩu ngữ) Xem bấn (ng2; nói khái quát)
+bấn loạn	tính từ|Bị rối loạn, không tự chủ được, không biết xử trí thế nào.
+bấp ba bấp bênh	tính từ|Xem bấp bênh (nhưng ý mức độ nhiều)
 bấp bênh	tính từ|Dễ mất thăng bằng, dễ nghiêng lệch vì không có chỗ tựa vững chắc.	tính từ|Dễ thay đổi thất thường vì không có cơ sở vững chắc.	tính từ|Dễ nghiêng ngả, dễ dao động.	tính từ|Láy.
 bất an	tính từ|Không yên ổn.
 bất biến	tính từ|Không thay đổi.
@@ -2441,6 +2471,7 @@ bất khả	tính từ|Không thể được.
 bất khả chiến bại	tính từ|Để chỉ người nào đó khi chiến đấu thì không thể và không bao giờ thất bại hoặc bại trận
 bất khả kháng	tính từ|Không thể, không có khả năng chống lại được.
 bất khả thi	tính từ|Không thể, không có khả năng thực hiện được.
+bất khả tri luận	danh từ|Học thuyết triết học cho rằng con người không thể nhận thức được bản chất của thế giới khách quan và những quy luật của nó.
 bất khả xâm phạm	cụm từ|Không ai được phép xâm phạm (theo luật pháp)
 bất kính	tính từ|tỏ ra vẻ thiếu tôn trọng
 bất kể	phó từ|Từ biểu thị ý không có sự một phân biệt, lựa chọn nào, không loại trừ một trường hợp cụ thể nào.
@@ -2542,6 +2573,7 @@ bậc của số đại số	danh từ|(toán học) Bậc bé nhất của mộ
 bậc nam nhi	danh từ|Xem đàn ông
 bậc thầy	danh từ|là cách gọi thầy giáo một cách nể phục và tôn trọng
 bậc trượng phu	danh từ|Xem đàn ông
+bậc đại trí	danh từ|(từ cũ) Xem siêu trí tuệ.
 bận bịu	tính từ|Bận việc (nói khái quát).
 bận lòng	tính từ|Để tâm lo lắng, suy nghĩ, không thể yên lòng.
 bận rộn	tính từ|Xem bận
@@ -2629,6 +2661,7 @@ bắt cóc bỏ dĩa	thành ngữ|(Nghĩa đen) Bắt con cóc định đặt y�
 bắt giam	động từ|Bắt người nhốt vào một nơi.
 bắt giữ	động từ|Bắt và giữ lại, giam lại.
 bắt gặp	động từ|Gặp, thấy một cách tình cờ, ngẫu nhiên.
+bắt lỗi	động từ|Chỉ ra lỗi sai của người khác.
 bắt mắt	động từ|(khẩu ngữ) Thu hút, gây được ấn tượng tốt đẹp ngay từ đầu nhờ hình thức bên ngoài.
 bắt nguồn	động từ|(sông ngòi) Bắt đầu chảy thành dòng nước.	động từ|Bắt đầu sinh ra.
 bắt nạt	động từ|Cậy thế, cậy quyền doạ dẫm để làm cho phải sợ.
@@ -2636,6 +2669,7 @@ bắt phạt	động từ|Xem phạt.
 bắt rể	động từ|Đem rể về nuôi tại nhà mình.
 bắt rễ	động từ|Nói cây mới trồng đã đâm rễ.	động từ|Đi sâu vào quần chúng.
 bắt tay	động từ|Nắm bàn tay người khác để chào hay để biểu lộ tình cảm.	động từ|Đặt quan hệ hợp tác để cùng làm việc gì.	động từ|(Thường dùng trước vào). Bắt đầu bỏ sức lao động ra để tiến hành công việc gì
+bắt tốt qua đường	động từ|Chỉ việc một quân tốt bắt lại, hạ bất cứ quân tốt của đối phương nếu tiến cạnh bên con tốt đó, nước đi đặc biệt trong cờ vua.
 bắt tội	động từ|Buộc phải gánh chịu hình phạt hoặc đối mặt với hậu quả.	động từ|(Khẩu ngữ) Làm cho phải chịu tội tình, khổ sở.
 bắt vạ	động từ|Bắt phải nộp phạt vì làm trái với lệ làng, thời xưa.
 bắt đầu	động từ|Làm việc thứ nhất, khởi đầu một việc.
@@ -2748,6 +2782,7 @@ bệ vệ	tính từ|Có bộ dạng oai nghiêm, quan cách.
 bệ xí	danh từ|Thiết bị vệ sinh, thường làm bằng sứ, dùng để đi đại tiện, tiểu tiện.
 bệ đỡ	danh từ|Bệ, hay hệ thống cơ học, được sử dụng để đỡ, giữ cho các vật thể nằm bên trên được đứng yên.
 bệnh binh	danh từ|Quân nhân có bệnh đang phải điều trị.
+bệnh hiểm nghèo	danh từ|Xem bạo bệnh.
 bệnh hoạn	tính từ|Đau ốm thường xuyên.	tính từ|Tư tưởng sai trái, lệch lạc.	tính từ|Chỉ con người mê dâm dục.
 bệnh lí	danh từ|(y học)	danh từ|Những biểu hiện của bệnh (nói tổng quát).
 bệnh lý
@@ -2832,10 +2867,11 @@ bỏ tù	động từ|Tống vào tù; tống giam.
 bỏ túi	động từ|(chiefly, attributive) Dùng mang theo dễ dàng bên người.
 bỏ đi	động từ|Là một hành động đi đến chỗ khác.
 bỏm bẻm	tính từ|Từ gợi tả kiểu nhai lâu, thong thả, miệng không mở to.
+bỏn xẻn	tính từ|(Phật giáo) Xem bủn xỉn.
 bỏng mắt	tục ngữ|Điều gì trước mắt gây ngạc nhiên.
 bỏng ngô	danh từ|Loại hạt ngô nở ra và phồng lên khi được đun nóng.
 bố chính	danh từ riêng|Tên một cửa bể giữa hai huyện Bố Trạch và Bình Chính tỉnh Quảng Bình, còn có tên là cửa Linh Giang.
-bố cái đại vương	danh từ riêng|Xem Phùng Hưng
+bố cái đại vương	danh từ riêng|Tôn hiệu của Phùng Hưng, thủ lĩnh cuộc khởi nghĩa chống chính quyền đô hộ của nhà Đường vào cuối thế kỷ VIII.
 bố cáo	động từ|Báo cho mọi người biết.
 bố cục	danh từ|Sự tổ chức, sự sắp xếp; cách tổ chức, cách sắp xếp.	động từ|Tổ chức, sắp xếp các phần trong một bài viết hoặc tác phẩm.
 bố giang	danh từ riêng|Xem Sông Bồ
@@ -2906,7 +2942,8 @@ bồi hồi	tính từ|Xao xuyến, xôn xao trong lòng.
 bồi lắng	động từ|(bùn cát, rác thải) Bồi dần do lắng đọng (nói khái quát).
 bồi sơn	địa danh|Một xã thuộc huyện Đô Lương, tỉnh Nghệ An, Việt Nam.
 bồi thường	động từ|Đền bù những tổn hại đã gây cho người ta.
-bồi thẩm	danh từ|Công dân được lựa chọn để tham gia xét xử các tội đại hình ở một số nước phương Tây.
+bồi thẩm	danh từ|(law) Thẩm phán cùng ngồi xét xử với chánh án trong một phiên tòa.
+bồi thẩm đoàn	danh từ|(law) Một tập hợp thường dân được tòa án ủy nhiệm việc xét xử một vụ án.
 bồi tổn	động từ|Bồi thường tổn hại.
 bồi yến	|Hầu tiệc.
 bồi đắp	động từ|Đắp thêm cho dày hơn, vững hơn.
@@ -2984,7 +3021,7 @@ bộ đàm	danh từ|(Khẩu ngữ) máy bộ đàm (nói tắt).
 bộ định tuyến	danh từ|Thiết bị giúp định tuyến và phát mạng để các thiết bị khác cùng kết nối.
 bộ đồ	danh từ|Những dụng cụ cần thiết của một người làm nghề gì.	danh từ|Bộ quần áo.
 bộ đội	danh từ|Người trong quân đội.	danh từ|Từ gọi chung bộ phận, thành phần của quân đội.
-bộ đội thông tin liên lạc	danh từ|Bộ đội thông tin liên lạc là một lực lượng chuyên môn của quân đội nhiều nước, được trang bị các phương tiện kỹ thuật chuyên ngành để bảo đảm thông tin liên lạc quân sự.
+bộ đội biên phòng	danh từ|Lực lượng chuyên trách quản lý, bảo vệ biên giới quốc gia.
 bộc bạch	động từ|Trình bày rõ ràng, không che giấu.
 bộc bố	địa danh|Một xã thuộc huyện Pác Nặm, tỉnh Bắc Kạn, Việt Nam.
 bộc lộ	động từ|Để lộ rõ ra.	động từ|(Chm.). Làm cho lộ rõ, hiện rõ ra.	động từ|Nói ra cho biết rõ điều sâu kín riêng.
@@ -3245,6 +3282,7 @@ cao dán	danh từ|Dạng thuốc được chiết xuất dược chất từ d�
 cao dương	địa danh|Một xã Tên gọi các xã thuộc h. Thanh Oai (Hà Tây), h. Kim Bôi (Hoà Bình), Việt Nam.
 cao dược	danh từ|Thuốc dưới dạng cao dán.
 cao hùng	danh từ riêng|thành phố, Đài Loan.
+cao hạ tương khuynh	thành ngữ|(văn chương) Chỉ các sự vật tồn tại trong vũ trụ đều có mối quan hệ tương đương và nương tựa, đùm bọc lẫn nhau.
 cao học	danh từ|Bậc học trên đại học, đào tạo thạc sĩ sau đại học.
 cao hổ cốt	danh từ|Cao nấu bằng xương hổ.
 cao hứng	tính từ|Có hứng thú ở mức cao.
@@ -3532,6 +3570,7 @@ chiến đấu	tính từ|Có tính chất đấu tranh.	động từ|Đánh nha
 chiến địa	danh từ|(Từ cũ) Chiến trường, nơi hai bên đánh nhau.
 chiếng chèo	danh từ|Những phường chèo hoạt động ở một vùng văn hoá, địa lí nhất định.
 chiết khấu	động từ|Khấu trừ một số tiền theo quy định để dùng vào một mục đích nhất định.
+chiết phục	động từ|(Phật giáo) Xem chinh phục.
 chiết quang	tính từ|Có hiện tượng làm gãy khúc ánh sáng.
 chiết suất	danh từ|(Vật lý) Đại lượng vật lý thể hiện tính chất của vật liệu làm khúc xạ ánh sáng truyền qua nó, được đo bằng tỷ số giữa tốc độ ánh sáng trong chân không và tốc độ pha của ánh sáng trong vật liệu.
 chiết trung	tính từ|(Chiết: gẫy; trung: giữa) Có tính chất trung hoà một cách máy móc những quan điểm khác hẳn nhau.
@@ -3784,6 +3823,7 @@ chuột chũi	danh từ|Động vật ăn sâu bọ, cùng họ với chuột ch
 chuột cống	danh từ|Chuột cỡ lớn, thường sống ở các cống rãnh.
 chuột khuy	danh từ|Chuột rừng hay làm hại hoa màu ở nương rẫy.
 chuột lang	danh từ|Loài động vật gặm nhấm cung cấp thịt quan trọng tại Nam Mỹ, đồng thời cũng là động vật nuôi làm cảnh trong nhà phổ biến tại phương Tây. Tên khoa học là Cavia porcellus.	danh từ|Tên chung của khoảng 9 loài động vật gặm nhấm trong chi Chuột lang (Cavia).
+chuột quang	danh từ|Chuột (máy tính) có sử dụng thiết bị phát sáng (thay vì bi), dò chuyển động bằng việc cảm nhận sự thay đổi ánh sáng phản quang.
 chuột rút	danh từ|Hiện tượng co rút cơ, không theo ý muốn, xuất hiện đột ngột dữ dội lúc đang sinh hoạt hoặc đang ngủ khiến đau kiểu co cơ, rất khó chịu.
 chuột sa chĩnh gạo	thành ngữ|(nghĩa bóng) Ví trường hợp bỗng nhiên gặp được nơi sung sướng, được hưởng cảnh sung túc, nhàn hạ.
 chuột sa hũ nếp	thành ngữ|(nghĩa bóng) Xem chuột sa chĩnh gạo.
@@ -3838,11 +3878,14 @@ chán phèo	tính từ|(khẩu ngữ, ít dùng) Xem chán phè
 chán vạn	tính từ|(Khẩu ngữ) Nhiều lắm, đến mức không kể hết được.
 chánh an	địa danh|Một xã thuộc huyện Mang Thít, tỉnh Vĩnh Long, Việt Nam.
 chánh cò	danh từ|Cảnh sát trưởng.
+chánh dâm	tính từ|(Phật giáo, thông tục) Việc cặp vợ chồng hợp pháp sinh hoạt, quan hệ tình dục.
 chánh giác	danh từ|Sự chứng ngộ chân chính hay sự giác ngộ của Bồ Tát và Phật.
+chánh hạnh	tính từ|(Phật giáo) Việc hành giả di chuyển đến nơi mình cần đến.
 chánh hội	địa danh|Một xã thuộc huyện Mang Thít, tỉnh Vĩnh Long, Việt Nam.	danh từ|(từ cũ) Người đứng đầu hội đồng hương chính ở nông thôn Bắc Bộ, thời Pháp thuộc.
 chánh lộ	địa danh|Một phường thuộc thành phố Quảng Ngãi, tỉnh Quảng Ngãi, Việt Nam.
 chánh mỹ	địa danh|Một xã thuộc thị xã Thủ Dầu Một, tỉnh Bình Dương, Việt Nam.
 chánh nghĩa	địa danh|Một xã thuộc thị xã Thủ Dầu Một, tỉnh Bình Dương, Việt Nam.
+chánh nguyện	tính từ|(Phật giáo) Xem chánh hạnh.
 chánh niệm	danh từ|Một trong tám chi phần quan trọng của bát chánh đạo, là sự tỉnh giác.
 chánh pháp	danh từ|Giáo pháp do Đức Phật nói.
 chánh phú hoà	địa danh|Một xã thuộc huyện Bến Cát, tỉnh Bình Dương, Việt Nam.
@@ -4086,6 +4129,7 @@ chính cống	tính từ|Đích thực, đúng nguồn gốc.
 chính cốt	danh từ|Xương trụ.	danh từ|Khoa xương, một trong mười ba khoa của y học cổ.
 chính danh	tính từ|(từ cũ) Xem đích danh	tính từ|Có nội dung, có chất lượng đúng với tên gọi.	động từ|Làm cho đúng với danh nghĩa, cư xử, hành động đúng với cương vị mỗi người trong xã hội, theo thuyết của Khổng Tử.
 chính diện	danh từ|Mặt chính, mặt ở phía trước.	tính từ|Nói nhân vật tích cực hay phần tích cực trong một tác phẩm văn nghệ, trái với phản diện.
+chính dâm	tính từ|(ít dùng).
 chính giác	danh từ|Xem chánh giác.
 chính gián	địa danh|Một phường thuộc quận Thanh Khê, thành phố Đà Nẵng, Việt Nam.
 chính giáo	danh từ|Chính trị và giáo huấn.	danh từ|Chính trị và tôn giáo.
@@ -4206,6 +4250,7 @@ chùa chiền	danh từ|Chỉ chung các loại chùa, am, nơi thờ phượng 
 chùi mõm	động từ|(Khẩu ngữ; với ý bất lịch sự) Chùi miệng, lau miệng.
 chùi ui	tục ngữ|Trời ơi.
 chùm nhum	tính từ|Xúm xít lại thành nhóm.
+chùn bước	động từ|Xem nản chí.
 chùn chụt	phó từ|Chụm hai môi lại thành tiếng.
 chùng chình	động từ|Cố ý chậm lại, chậm rãi từ từ.
 chú cuội	danh từ|Chú Cuội là một hình ảnh trên Mặt Trăng do người xưa và các em nhỏ nghĩ ra, dựa trên một truyền thuyết "chú Cuội ngồi gốc cây đa" được mọi người nhắc đến trong ngày Rằm tháng Tám.
@@ -4316,6 +4361,7 @@ chương hồi	danh từ|Cách phân chia các phần nội dung theo mốc th�
 chương mục	danh từ|Chương và mục của một văn bản (nói khái quát).
 chương thiện	địa danh|Tỉnh Việt Nam Cộng hòa, tồn tại từ 1961 đến 1977, tương ứng Nam phần thành phố Cần Thơ ngày nay.
 chương trình	danh từ|Bản kê dự kiến công tác sẽ phải làm trong một thời gian, theo một trình tự nhất định.	danh từ|Bản kê nội dung giảng dạy của từng môn học, trong từng lớp, từng cấp.	danh từ|Dãy lệnh đã được mã hoá đưa vào cho máy tính điện tử.
+chương tấu	danh từ|(từ cũ) Lá thư bề tôi tâu vua.
 chướng khí	danh từ|(Từ cũ) Khí ẩm, coi là độc, dễ sinh bệnh, bốc lên ở vùng rừng núi nhiệt đới và cận nhiệt đới.
 chướng ngại	danh từ|Vật ngăn; điều trở ngại.
 chướng nạn	danh từ|(Phật giáo) Chướng ngại gây nên hoạn nạn.
@@ -4392,6 +4438,7 @@ chấp niệm	danh từ|Những suy nghĩ dai dẳng, không buông bỏ và chi
 chấp pháp	động từ|(từ cũ) Chịu trách nhiệm thi hành pháp luật.
 chấp sự	danh từ|Chấp hành nhiệm vụ, đảm nhiệm công tác.
 chấp thuận	động từ|Bằng lòng nhận một điều yêu cầu.
+chấp thủ	tính từ|(Phật giáo) Xem bản ngã.
 chấp uy	danh từ|Chấp hành uy lệnh.
 chấp điếu	động từ|(Ít dùng) Xem phúng điếu.
 chấp đơn	động từ|Nhận đơn để xem xét lời xin bên trong.
@@ -4623,6 +4670,7 @@ chống lại	động từ|Xem chống đối
 chống phá	động từ|Chống lại bằng hoạt động phá hoại.
 chống trả	động từ|Phản công lại một cách mãnh liệt.
 chống đối	động từ|Hành động không làm theo một cái gì đó, không đồng ý.
+chốt hạ	động từ|Việc đưa ra phương pháp cuối cùng nhằm giải quyết dứt điểm, triệt để sự vụ.
 chồng chéo	động từ|Chồng lên nhau, chéo lên nhau không theo một thứ tự nào cả.
 chồng chất	động từ|Chồng lên nhau thành nhiều tầng, nhiều lớp ngổn ngang.
 chồng mí	danh từ|(từ không chính thức) Kỹ thuật xây dựng bằng việc xếp chồng hoặc lợp mái, trong đó mái ngói thường có dạng sóng.
@@ -4875,11 +4923,12 @@ con người	danh từ|Người, về mặt những đặc trưng bản chất n
 con nhỏ	danh từ|(Phương ngữ) con bé.
 con niêm	danh từ|Tem xác nhận việc hoàn thành nghĩa vụ thuế.
 con nuôi	danh từ|(law) Con không phải do chính mình đẻ ra, nhưng được nuôi hoặc được pháp luật công nhận, có nghĩa vụ và quyền lợi như con đẻ; phân biệt với con đẻ.
-con nít	danh từ|Nghĩa như trẻ em (nhưng dùng với hàm ý chê).
+con nít	danh từ|Xem trẻ em (nhưng dùng với hàm ý chê).
 con nước	danh từ|Tiếng quen gọi của dân chài lưới để chỉ nước thủy triều lên xuống.
 con nộm	danh từ|Xem bù nhìn
 con nợ	danh từ|Người vay nợ, trong quan hệ với chủ nợ.
 con phạch	danh từ|Gái lăng loàn.
+con quay hồi chuyển	danh từ|Vật thể dùng trong việc đo đạc sự thăng bằng trong cấu trúc.
 con rối	danh từ|Đồ chơi hình người hay hình động vật được điều khiển bằng dây hay gậy, hoặc là găng tay được người ta thọc tay vào để điều khiển.	danh từ|(bóng) Người bị người khác điều khiển.
 con sen	danh từ|Kẻ hầu hạ, người ở, người giúp việc.
 con sâu làm rầu nồi canh	tục ngữ|Ví trường hợp một cá nhân xấu làm cho cả tập thể phải chịu mang tiếng xấu lây.
@@ -5356,7 +5405,7 @@ cô bé	danh từ|Xem bé gái
 cô bồng	|Con thuyền lẻ loi.
 cô dâu	danh từ|Cô gái lấy chồng trong ngày làm lễ cưới.
 cô giang	địa danh|Một phường thuộc quận 1, Thành phố Hồ Chí Minh, Việt Nam.
-cô giáo	danh từ|Người phụ nữ, đàn bà làm công việc giảng dạy.
+cô giáo	danh từ|Người phụ nữ làm công việc giảng dạy.
 cô gái	danh từ|Từ để chỉ người phụ nữ trẻ
 cô hồn	danh từ|Hồn người chết không có họ hàng thân thích thờ cúng.
 cô hồn cát đảng	cụm từ|(đen) Đầu trộm đuôi cướp.	cụm từ|Người ngoài vòng pháp luật.
@@ -5366,7 +5415,7 @@ cô lập	động từ|Tách riêng ra, làm mất mối liên hệ với nhữn
 cô mười	địa danh|Một xã thuộc huyện Trà Vĩnh, tỉnh Cao Bằng, Việt Nam.
 cô nhi	danh từ|Trẻ mồ côi.
 cô nhi quả phụ	danh từ|Vợ con tử sĩ.
-cô nhi viện	danh từ|Nơi nuôi dưỡng chăm sóc trẻ em mồ côi.
+cô nhi viện	danh từ|Nơi nuôi dưỡng, chăm sóc trẻ em mồ côi.
 cô nương	danh từ|(từ cũ, văn chương) Từ dùng để gọi người con gái với ý coi trọng
 cô quạnh	tính từ|Lẻ loi, trống vắng và hiu quạnh.
 cô quả	tính từ|(Cũ; id.). Ở vào tình cảnh mồ côi (cô nhi), goá bụa (quả phụ).
@@ -5575,6 +5624,8 @@ công đức	danh từ|Công lao và ân đức đối với xã hội.
 công đức vô lượng	thành ngữ|Chỉ công trạng và việc thiện, việc làm có ích không thể đo đếm.
 công ơn	danh từ|Công lao đáng ghi nhớ và biết ơn.
 công ước	danh từ|Điều ước do nhiều nước cùng kí kết để quy định các nguyên tắc, thể lệ cho từng vấn đề trong quan hệ quốc tế.
+công ước la hay	danh từ|(luật quốc tế) Tên gọi chung cho các công ước quốc tế được thông qua tại thành phố La Hay của Hà Lan.
+công ước viên	danh từ|(luật quốc tế) Tên gọi chung cho các công ước quốc tế được ký kết tại thủ đô Viên của Áo, trong đó tiêu biểu là các công ước về quan hệ ngoại giao (1961), quan hệ lãnh sự (1963), luật điều ước quốc…
 cõi bờ	danh từ|(Ít dùng) Xem bờ cõi
 cõi dương	danh từ|Xem cõi trần.
 cõi phàm	danh từ|Như Cõi trần.
@@ -5643,6 +5694,7 @@ cúng bái	động từ|Cúng tổ tiên, thần thánh (nói khái quát)
 cúng cáo	động từ|Cúng vào hôm trước ngày giỗ chính một ngày.
 cúng dường	động từ|Công đức các lễ vật như thức ăn, hoa, hương, nhang đèn, kinh sách, giáo thuyết dâng lên các chư Phật, chư Bồ Tát để tỏ lòng biết ơn.
 cúng giỗ	danh từ|Cúng vào ngày giỗ (nói khái quát)
+cúng hạ nêu
 cúng lễ	động từ|Xem cúng bái
 cúng quải	động từ|(Khẩu ngữ) cúng tổ tiên (nói khái quát).
 cúng quảy	động từ|(Khẩu ngữ, Ít dùng) Xem cúng quải
@@ -5673,6 +5725,7 @@ căn cứ quân sự	danh từ|Khu vực có thiết bị công trình quân s�
 căn cứ địa	danh từ|Vùng làm chỗ dựa vững chắc để tiến hành đấu tranh lâu dài.
 căn duyên	danh từ|Nguồn gốc, duyên cớ dẫn đến sự việc.
 căn dặn	động từ|Dặn dò tỉ mỉ, cẩn thận.
+căn hầm	danh từ|Xem tầng hầm.
 căn hộ	danh từ|Đơn vị sinh sống, dành cho một hộ gia đình, trong tòa nhà chung cư.	danh từ|Chỗ ở riêng biệt của một gia đình trong một khu nhà lớn, bao gồm buồng ở, bếp, buồng vệ sinh, v.v.
 căn nguyên	danh từ|(xem từ nguyên 1) Nguồn gốc của sự việc.
 căn ngữ	danh từ|Xem căn tố
@@ -5745,7 +5798,7 @@ cơ vân	danh từ|Xơ gồm những sợi có vân, cấu tạo nên các bắp
 cơ yếu	tính từ|Quan trọng và tuyệt mật.
 cơ địa	danh từ|Tính chất cơ thể của mỗi người, về mặt phản ứng lại với những tác động từ bên ngoài.
 cơ đốc giáo	danh từ riêng|Đạo Cơ Đốc.
-cơ đốc nhân	danh từ|Tín hữu Cơ Đốc giáo.
+cơ đốc nhân	danh từ|(Christianity) Tín hữu Cơ Đốc giáo.
 cơ đồ	danh từ|Cơ nghiệp; sự nghiệp xây dựng được.
 cơ động	động từ|Di chuyển lực lượng và binh bị một cách nhanh chóng bằng phương tiện.	tính từ|Có khả năng vận động và chuyển hướng nhanh chóng.
 cơi nới	động từ|Nới cho rộng thêm chút ít diện tích nhà cửa (nói khái quát)
@@ -5807,7 +5860,7 @@ cương kiên	tính từ|Xem kiên cường
 cương liệu	danh từ|(máy tính).
 cương lĩnh	danh từ|Tổng thể những điểm chủ yếu về mục đích, đường lối, nhiệm vụ cơ bản của một tổ chức chính trị, một chính đảng trong một giai đoạn lịch sử.
 cương nghị	tính từ|Cương quyết, có nghị lực.
-cương ngạnh	tính từ|(Ít dùng) Xem ương ngạnh
+cương ngạnh	tính từ|(ít dùng) Xem ương ngạnh.
 cương quyết	tính từ|Có ý chí vững vàng, không bị lung lay thay đổi trước mọi tác động bên ngoài.
 cương sơn	địa danh|Một xã thuộc huyện Lục Nam, tỉnh Bắc Giang, Việt Nam.
 cương thi	danh từ|Một loại thây ma trong truyền thuyết dân gian Trung Quốc thường di chuyển bằng cách duỗi hai tay về trước rồi nhảy.
@@ -6011,6 +6064,9 @@ cảnh phông	danh từ|Xem phong cảnh
 cảnh quan	danh từ|Bộ phận của bề mặt trái đất, với những đặc điểm riêng về địa lí, khí hậu, thuỷ văn, v.v., phân biệt hẳn với những bộ phận xung quanh.	danh từ|Cảnh đẹp tự nhiên hoặc do con người tạo ra.	danh từ|Quan chức trong ngành cảnh sát.
 cảnh sát	danh từ|Người thuộc lực lượng vũ trang và không vũ trang chuyên giữ gìn an ninh chính trị và trật tự xã hội.
 cảnh sát chính tả	danh từ|(mới, hài hước) Người hay bắt lỗi chính tả của người khác.
+cảnh sát cơ động	danh từ|Lực lượng nòng cốt thực hiện biện pháp vũ trang bảo vệ an ninh quốc gia, bảo đảm trật tự, an toàn xã hội.
+cảnh sát hình sự đặc nhiệm
+cảnh sát đặc nhiệm	danh từ|Lực lượng cảnh sát thực thi những nhiệm vụ đặc biệt.
 cảnh sắc	danh từ|Cảnh thiên nhiên với nhiều sắc màu khác nhau, tạo nên hứng khởi khi nhìn ngắm.
 cảnh thuỵ	địa danh|Một xã thuộc huyện Yên Dũng, tỉnh Bắc Giang, Việt Nam.
 cảnh tiên	địa danh|Một xã thuộc huyện Trùng Khánh, tỉnh Cao Bằng, Việt Nam.
@@ -6163,6 +6219,7 @@ cầu chày	danh từ riêng|Sông bắt nguồn từ núi Đèn, ở độ cao 
 cầu chì	danh từ|Dây kim loại, thường là chì, dễ nóng chảy đặt xen trong một mạch điện, phòng khi dòng điện tăng quá mức thì tự động cắt mạch điện.
 cầu chứng	động từ|Đăng ký (nhãn hiệu, mẫu mã).
 cầu cúng	động từ|Cúng để xin thần linh ban cho điều mong muốn, hoặc để xin cho linh hồn người chết được siêu thoát.
+cầu cơ	danh từ|(tâm linh) Hình thức tâm linh sử dụng tấm bảng gỗ có khắc chữ cái nhằm trò chuyện hay giao tiếp với linh hồn, thế lực siêu nhiên.
 cầu cạnh	động từ|Xin xỏ, nhờ vả người có quyền thế để mong được việc gì.
 cầu cầm	danh từ riêng|Phụ lưu cấp I của sông Thái Bình bắt nguồn từ đèo Che Nu và đổ vào sông Thái Bình ở Vân Động. Chiều dài 21km. Diện tích lưu vực 81,6km2. Sông Cầu Cầm có nguồn cát vàng đã và đang được khai thác.
 cầu cống	danh từ|Cầu và cống, về mặt là những công trình bảo đảm giao thông (nói khái quát)
@@ -6311,6 +6368,7 @@ cẩm định	địa danh|Một xã thuộc huyện Cẩm Giàng, tỉnh Hải D
 cẩn bạch	tính từ|Kính trọng mà bày tỏ, mà nói ra.
 cẩn chí	động từ|ghi chép cẩn thận
 cẩn mật	phó từ|(Xem từ nguyên 1) Cẩn thận và nghiêm ngặt.
+cẩn ngôn	động từ|Thận trọng trong lời nói.
 cẩn thận	tính từ|Thận trọng trong hành động hoặc lời nói của mình, tránh sơ suất, để khỏi xảy ra điều bất lợi hoặc không hay.
 cẩn trọng	tính từ|Cẩn thận vì rất coi trọng.
 cẩn tắc	tính từ|(Từ cũ, Khẩu ngữ) Cẩn thận.
@@ -6546,6 +6604,7 @@ cộng nô	danh từ|Nô lệ cộng sản.
 cộng sinh	danh từ|Mối quan hệ giữa hai hay nhiều loài sinh vật chung sống thường xuyên với nhau, trong đó các loài tham gia đều có lợi ích.
 cộng sản	tính từ|Tên của một chủ nghĩa được phát triển bởi Karl Marx và Friedrich Engels vào giữa thế kỷ 19 theo mô hình kinh tế xã hội và hệ tư tưởng chính trị ủng hộ việc thiết lập xã hội phi nhà nước, không giai…
 cộng sự	động từ|Cùng cộng tác làm việc vì mục đích chung.
+cộng tu	danh từ|(Phật giáo) Chỉ hình thức nhiều người đến tu tập.
 cộng tác	động từ|Cùng góp sức làm chung một công việc, nhưng có thể không cùng chung một trách nhiệm.
 cộng đoàn	danh từ|Đoàn thể Công giáo.
 cộng đồng	danh từ|Một nhóm người có cùng một đặc điểm chung nào đó.
@@ -6664,8 +6723,8 @@ cửa cạn	địa danh|Một xã thuộc huyện Phú Quốc, tỉnh Kiên Gian
 cửa dương	địa danh|Một xã thuộc huyện Phú Quốc, tỉnh Kiên Giang, Việt Nam.
 cửa hiệu	danh từ|Cửa hàng nhỏ, thường là của tư nhân.	danh từ|Xem cửa hàng
 cửa hàng	danh từ|Nơi bán hàng.
-cửa hàng bách hoá	danh từ|Một cửa hàng lớn chứa nhiều gian hàng khác nhau, mỗi gian hàng kinh doanh các loại hàng hóa hay dịch vụ khác nhau.
-cửa hàng tạp hoá	danh từ|Cửa hàng bán các đồ tạp hoá.
+cửa hàng bách hóa	danh từ|Một cửa hàng lớn chứa nhiều gian hàng khác nhau, mỗi gian hàng kinh doanh các loại hàng hóa hay dịch vụ khác nhau.
+cửa hàng tạp hóa	danh từ|Cửa hàng bán các đồ tạp hóa.
 cửa không	danh từ|Do chữ không môn. Vì đạo Phật cho mọi vật trên thế gian đều là "không" nên người ta gọi đạo Phật là "Không môn".
 cửa khẩu	danh từ|Nơi con người, phương tiện, hàng hóa trong một quốc gia được phép xuất hoặc nhập khẩu sang quốc gia khác.
 cửa khổng sân trình	cụm từ|Đạo học của người quân tử.
@@ -6776,6 +6835,7 @@ danh thủ	danh từ|Vận động viên nổi tiếng.
 danh tiếng	danh từ|Xem danh dự
 danh truyền	tính từ|là từ diễn tả một người tốt, vì thế nên danh tiếng của họ được truyền tự đời này qua đời quá.
 danh tác	danh từ|Tác phẩm nghệ thuật nổi tiếng.
+danh tánh
 danh tính	danh từ|Tên và họ, lai lịch.
 danh tôi	danh từ|Danh của kẻ tôi tớ.
 danh từ	danh từ|Từ chỉ người, vật, hiện tượng, khái niệm...	danh từ|Từ biểu thị ý nghĩa sự vật, đối tượng, thường làm chủ ngữ trong câu.	danh từ|Từ dùng trong khẩu ngữ thay cho thuật ngữ.
@@ -7078,6 +7138,7 @@ dân uỷ	danh từ|Uỷ viên nhân dân ở Liên Xô và Trung Quốc.	danh t
 dân vũ	danh từ|Điệu múa dân gian, thường mô tả sinh hoạt, lễ hội và có động tác đơn giản, dễ nhớ để nhiều người có thể cùng tham gia.
 dân vận	động từ|Tuyên truyền vận động nhân dân.
 dân vọng	danh từ|Xem dân nguyện.
+dân ý	danh từ|Ý dân, ý kiến của nhân dân về một vấn đề chính trị nào đó.
 dân đen	danh từ|(Từ cũ) Người dân thường không có địa vị, quyền hành gì trong xã hội cũ. (nói tổng quát; hàm ý coi thường)
 dâu gia	danh từ|Nói hai gia đình có con lấy nhau làm vợ chồng.
 dâu nam giản	|Người con dâu trung hậu, đảm đang, lấy ý từ kinh Thi.
@@ -7191,7 +7252,9 @@ dư luận viên	danh từ|Cá nhân, nhóm người được chính phủ thuê
 dư lào	|(Từ lóng) Như nào, như thế nào.
 dư thời gian	tính từ|Xem rảnh rỗi
 dư thừa	tính từ|Có nhiều, quá mức yêu cầu (nói khái quát).
+dư vị	danh từ|Cảm giác về mùi vị còn lại trong miệng sau khi đã ăn hoặc uống.	danh từ|Cảm giác còn lại sau khi đã thưởng thức cái gì hoặc đã trải qua việc gì
 dư âm	danh từ|Tiếng vang rớt lại.	danh từ|Ảnh hưởng còn lại của sự việc đã qua.
+dư ảnh	danh từ|(quang học) Hiện tượng thị giác về hình ảnh bỗng dưng hiện lên trước mắt rồi phai mờ dần sau khi nhắm mắt do tiếp xúc lâu với ánh đèn sáng chói.
 dưa chuột	danh từ|Dưa quả nhỏ và dài, vỏ có nhiều nốt sần.
 dưa hấu	danh từ|Dưa quả to, vỏ quả màu xanh và bóng, thịt quả màu đỏ hay vàng, vị ngọt mát.
 dưa leo	danh từ|Xem dưa chuột.
@@ -7395,6 +7458,7 @@ dị dạng	danh từ|Hình dạng khác thường.	tính từ|Có cơ thể, d�
 dị hình dị hợm	tính từ|(láy) Lố bịch, kỳ dị.
 dị hướng	tính từ|Không có cùng cấu trúc hay tính chất ở mọi phương hướng
 dị nghị	động từ|Bàn tán với ý chê trách, phản đối.
+dị nguyên	danh từ|(medicine) Chất hoặc tác nhân gây ra dị ứng trong cơ thể.
 dị nhân	danh từ|Người khác thường.
 dị sử	danh từ riêng|Một <> ở thị xã <>, <>, <>
 dị thường	tính từ|Khác thường.
@@ -7402,6 +7466,7 @@ dị tính	tính từ|(vật lý) Có tính chất khác nhau hoặc ngược nh
 dị tính luyến ái	danh từ|Tình yêu hay mối quan hệ tình dục giữa những khác giới tính với nhau.
 dị vật	danh từ|Vật khác lạ ở ngoài xâm nhập vào cơ thể, gây thương tích, đau đớn.
 dị đoan	danh từ|Điều mê tín lạ lùng khiến cho người ta mê muội tin theo.
+dị ứng	tính từ|Trạng thái mẫn cảm đặc biệt của cơ thể, biểu hiện bằng một phản ứng bất thường và quá mức khi tiếp xúc với một tác nhân nào đó.
 dịch bệnh	danh từ|Bệnh gây thành dịch.
 dịch chuyển	động từ|Những khác biệt do thay đổi về vị trí của các thành phần trong một vật thể mà thành.
 dịch dã	tục ngữ|Trạng thái bệnh dịch hoành hành.
@@ -7414,10 +7479,12 @@ dịch trạm	danh từ|Nhà chứa ngựa chuyển phát công văn giữa tri�
 dịch tả	danh từ|Bệnh thổ tả lan truyền.
 dịch tễ	danh từ|Bệnh dịch (nói khái quát).
 dịch vụ	danh từ|Công việc phục vụ trực tiếp cho những nhu cầu nhất định của số đông, có tổ chức và được trả công.
+dịch vụ công	danh từ|Dịch vụ do Nhà nước trực tiếp quản lý hay ủy quyền cho cơ quan hành chính khác nhằm phục vụ nhu cầu người dân.
 dịp chầy	|Tiếng chầy nện vải.
 dịu dàng	tính từ|Êm ái, nhẹ nhàng, gây cảm giác dễ chịu.
 dịu hiền	tính từ|Dịu dàng và hiền hậu.
 dịu nhẹ	tính từ|Xem nhẹ nhàng.
+dọa dẫm	động từ|Xem uy hiếp.
 dọa nạt	động từ|Doạ nạt.	động từ|Doạ cho người khác phải sợ mình, bằng uy quyền hoặc bằng vẻ dữ tợn, v. V. Quen thói doạ nạt trẻ con.
 dọc đường	phó từ|Trong quá trình đi trên đường.
 dọn dẹp	động từ|Sắp xếp lại cho gọn gàng, sạch sẽ (nói khái quát).
@@ -7458,6 +7525,7 @@ dứa thơm	danh từ|Cách gọi khác của cây lá dứa.
 dứt bữa	động từ|(nghĩa bóng) Tình trạng thiếu đói, người ta chủ động bỏ bớt một số bữa ăn chính trong ngày hoặc nguyên ngày trong một thời gian ngắn để sống lây lất qua ngày.
 dứt khoát	tính từ|Hoàn toàn không có sự nhập nhằng hoặc lưỡng lự, nửa nọ nửa kia.
 dứt tình	động từ|Không còn giữ anh nghĩa gì nữa.
+dứt điểm	động từ|Kết thúc một bàn bằng điểm thắng (trong chơi bóng).	động từ|Làm cho xong hẳn đi vào một lúc nhất định hay công việc nào đó.
 dứt đường tơ	động từ|Tình li tan.
 dừa non	danh từ|Phần cùi dừa mềm, có màu trắng tươi.
 dừa nước	danh từ|Dừa mọc dưới nước, lá lớn, hoa dùng cất rượu, quả nấu chè.
@@ -7631,6 +7699,7 @@ ghế xích đu
 ghế xếp	|Ghế gỗ chân bắt tréo, có thể xếp gọn lại.
 ghế ít đít nhiều	thành ngữ|Tranh chức quyền.
 ghế điện	danh từ|Ghế có truyền điện, dùng để tra tấn hoặc xử tử.
+ghế đôn	danh từ|Xem ghế đẩu.
 ghế đẩu	danh từ|Ghế nhỏ không có lưng tựa, dùng cho một người ngồi.
 ghế đẳng
 ghểnh cổ
@@ -7688,7 +7757,8 @@ gia súc	danh từ|Súc vật có lông mao được nuôi trong nhà (như trâ
 gia sư	danh từ|Thầy dạy học riêng của một nhà.
 gia sản	danh từ|Toàn bộ nói chung tài sản của một gia đình.
 gia sự	danh từ|Sự việc ở trong nhà.
-gia thuộc	danh từ|Người trong nhà, người thân thuộc, gia quyến.
+gia thanh	danh từ|(dated) Danh giá của một gia đình phong kiến.
+gia thuộc	danh từ|Toàn thể nói chung những người trong gia đình và người hầu hạ giúp việc trong nhà một người quyền quý thời phong kiến, trong mối quan hệ với bản thân người đó.
 gia thư để vạn kim	thành ngữ|(Nghĩa đen) Thư quê đáng muôn đồng.	thành ngữ|(Nghĩa bóng) Cảm thấy cô độc, và khi nhận được thư từ người gia đình thì thấy vui hơn hết, vô cùng.
 gia thất	danh từ|Tổ chức gồm có vợ và chồng.
 gia thần	danh từ|Người giúp việc trong nhà quan trong thời phong kiến.
@@ -7830,6 +7900,7 @@ giao thoa	danh từ|Hiện tượng xảy ra khi hai chấn động có tần s�
 giao thông	danh từ|Việc đi lại từ nơi này đến nơi khác của người và phương tiện chuyên chở.	danh từ|Như liên lạc.
 giao thông hào	danh từ|Hào chủ yếu để đi lại, vận chuyển được an toàn trong chiến đấu.
 giao thông tĩnh	danh từ|Toàn bộ những cơ sở vật chất, kĩ thuật phục vụ giao thông nhưng không trực tiếp tham gia vào quá trình giao thông, như bến, cảng, chỗ đỗ xe, gửi xe, v.v. (nói tổng quát).
+giao thông viên ngoại giao	danh từ|Người chuyên trách việc vận chuyển và bảo vệ túi ngoại giao.
 giao thương	động từ|động từ chỉ hành động mua và bán
 giao thầu	động từ|Giao cho nhận thầu.
 giao thời	tính từ|Giữa lúc cái mới bắt đầu trong khi cái cũ vẫn chưa hết.
@@ -7838,6 +7909,7 @@ giao thừa	danh từ|Nửa đêm cuối năm âm lịch hoặc dương lịch, 
 giao tiếp	động từ|Tiếp xúc với nhau, trao đổi với nhau thông tin.
 giao tranh	động từ|Xem giao chiến
 giao tuyến	danh từ|(Toán học) Đường gặp nhau của hai mặt phẳng.
+giao tình	động từ|(cũ, hiếm) Kết bạn, gắn bó với nhau.
 giao tế	động từ|Tiếp đãi khách nước ngoài.
 giao tế xứ	|Nơi dành cho việc tiếp đãi khách nước ngoài.
 giao tử	danh từ riêng|Phù Giao Tử, hiệu của Trần Đoàn. Xem ông Đoàn trốn khách.	danh từ|Tế bào có khả năng thực hiện việc thụ tinh và duy trì nòi giống.
@@ -7845,6 +7917,7 @@ giao tử được ngọc	danh từ riêng|Xem Giáng phi cổi ngọc
 giao vĩ	|Nói giống vật giao cấu.
 giao điểm	danh từ|(Toán học).	danh từ|Điểm tại đó hai hay nhiều đường gặp nhau.
 giao điện	danh từ|(Vật lý học).	danh từ|Máy phát điện xoay chiều.
+giao đãi	động từ|Giới thiệu nhân vật và sự kiện để mở đầu, chuẩn bị cho phần chính của một vở kịch.
 giao đấu	động từ|(hai đối thủ) đọ sức, đọ tài để phân rõ hơn thua.	động từ|Thi đấu thể thao.
 giao ước	danh từ|Điều kiện đính hẹn với nhau.	động từ|Hẹn với nhau.
 giau giảu	tính từ|Hơi thưỡi ra, hơi chìa ra.
@@ -7859,13 +7932,17 @@ gieo ách	động từ|Đóng ách cho trâu bò cày bừa.	động từ|Gây t
 gion giỏn	tính từ|(láy) Từ gợi tả giọng trẻ con nói nghe đã rõ ràng, rành mạch, có phần láu lỉnh.
 giong ruổi	động từ|Xem vi
 giu giú	|Co ro ở một xó.
+giun chỉ	danh từ|Giun có hình giống sợi chỉ, sống kí sinh trong cơ thể người và một số động vật, gây bệnh phù chân voi, truyền qua muỗi.
+giun dẹp	danh từ|Ngành động vật không xương sống, thân hình dẹp, phân đốt, gồm các loại sán lá, sán dây, v.v..
 giun kim	danh từ|Giun tròn và nhỏ bằng cái kim, sống kí sinh ở phần ruột già gần hậu môn.
 giun móc	danh từ|Giun tròn và nhỏ, miệng có móc, sống kí sinh ở ruột người, gây bệnh thiếu máu..
 giun móc câu	danh từ|Xem giun móc
 giun sán	danh từ|Ký sinh trùng thuộc ngành giun sống trong cơ thể vật chủ là người hay động vật.
 giun tròn	danh từ|Giun có cơ thể tròn, dài.
+giun tóc	danh từ|Giun sống kí sinh ở ruột già, trông như sợi tóc.
 giun đũa	danh từ|Loài giun không có đốt, mình tròn và dài như chiếc đũa, sống ký sinh trong cơ thể người và một số động vật.
 giun đất	danh từ|Loài giun thân dài sống trong đất.
+giun đốt	danh từ|Ngành động vật không xương sống, có thân dài và phân đốt, bao gồm các loại rươi, giun đất, đỉa, v.v..
 già chơi trống bỏi	thành ngữ|(nghĩa bóng) Đã già rồi còn ham muốn những thú vui không phù hợp với tuổi tác của mình, như ham chơi bời, ăn diện, v.v.
 già câng	tính từ|Xem già cấc.
 già cả	tính từ|Nhiều tuổi và đáng tôn kính.
@@ -8098,6 +8175,7 @@ gió máy	danh từ|Gió nói chung.
 gió mùa	danh từ|Gió có hướng và tính chất khác nhau theo mùa trong phạm vi rộng lớn, mùa đông thổi từ đất liền ra biển, mùa hè thổi từ biển vào đất liền.
 gió mùa tây nam	danh từ|Gió thổi từ phía tây nam ở phía nam Việt Nam.
 gió mùa đông bắc	danh từ|Gió mùa lạnh từ hướng đông bắc thổi tới ở phía bắc Việt Nam, thường vào mùa đông.
+gió mậu dịch
 gió núi mã dương	danh từ riêng|Chỉ công việc được thuận lợi.	danh từ riêng|Vương Bột đời Đường theo cha đi làm quan, đậu thuyền ở núi Mã Dương, mộng thấy vua thủy phủ giúp cho một trận gió. Hôm sau, quả nhiên có gió thuận, thuyền đến Nam Xương. Xem Duyên Đằng gió đưa.
 gió nồm	danh từ|Gió mát và ẩm ướt thổi từ phía đông nam tới ở Việt Nam, thường vào mùa hạ.
 gió nữ mưa ngâu	danh từ riêng|Nói chuyện Ngưu Lang, Chức nữự. Xem Chức Nữ.
@@ -8467,6 +8545,7 @@ giỗ hết	|Giỗ lúc đoạn tang.
 giỗ tết	danh từ|Ngày giỗ và ngày tết nói chung.
 giỗ đầu	danh từ|Ngày giỗ sau ngày chết một năm.
 giới chức	danh từ|Người có chức vụ cao của một ngành, đơn vị hoặc địa phương.
+giới cấm thủ	danh từ|(Phật giáo) Chỉ pháp môn hành trì không hướng đến Diệt Đế, và không đúng với tinh thần Đạo Đế.
 giới hạn	danh từ|Mức độ nhất định không thể vượt qua.	danh từ|Đường ngăn cách hai khu vực.	động từ|Hạn chế trong một phạm vi nhất định.
 giới luật	danh từ|Luật nhà chùa cấm ăn mặn, uống rượu.
 giới nghiêm	danh từ|Thi hành quân luật tại một khu vực khi tình thế nghiêm trọng.
@@ -8665,6 +8744,7 @@ gò bồng đảo	tục ngữ|Tí đàn bà tựa đảo Bồng Lai.
 gò gẫm	|Cần cù, chịu khó.
 gò má	danh từ|Chỗ hai bên má nổi cao lên dưới mắt.
 gò quao	địa danh|Một huyện thuộc tỉnh Kiên Giang, Việt Nam.	địa danh|Thị trấn huyện lỵ của huyện Gò Quao, tỉnh Kiên Giang, Việt Nam.
+gò vấp	danh từ riêng|(historical) quận, city/Thành phố Hồ Chí Minh, Việt Nam
 gò ép	động từ|Ép phải vào khuôn khổ, khuôn phép nào đó.
 gò đống	danh từ|Gò đất nói chung.
 gòn gọn	tính từ|Tạm gọn.
@@ -9119,6 +9199,7 @@ hiển thị	động từ|Xem diễn tả, bày tỏ
 hiển vi	danh từ|Thiết bị quang học gồm một hoặc nhiều thấu kính để phóng to hình ảnh của những đối tượng rất nhỏ.
 hiểu biết	động từ|Biết được rõ ràng và đầy đủ.
 hiểu lầm	động từ|Có những ý kiến sai về hoạt động hoặc ý kiến của người khác.
+hiểu ngầm	động từ|Xem ngụ ý.
 hiểu trang	|Điểm trang buổi sớm.
 hiện diện	động từ|(Trtr.) Có mặt.
 hiện dịch	động từ|Đang thi hành quân dịch.
@@ -9168,8 +9249,10 @@ hiệu năng	danh từ|Hiệu suất dựa trên năng lực.	danh từ|Sức l�
 hiệu phó	danh từ|Nghĩa như phó hiệu trưởng.
 hiệu quả	danh từ|Kết quả đích thực.
 hiệu suất	danh từ|Kết quả lao động biểu hiện bằng khối lượng công việc làm được trong một thời gian nhất định.	danh từ|Đại lượng đặc trưng cho mức sử dụng hữu ích năng lượng của một máy hay một hệ thống nào đó, bằng tỉ số năng lượng hữu ích với tổng năng lượng mà máy hay hệ thống nhận được.
+hiệu sách	danh từ|Xem nhà sách.
 hiệu số	danh từ|Kết quả của việc trừ một số với số khác.
 hiệu sự	danh từ|Chức quan, đặt từ thời Ngụy, Ngô (Tam quốc), đóng vai trò như Cẩm y vệ, Tam xưởng thời Minh.
+hiệu thuốc	danh từ|Xem nhà thuốc.
 hiệu thế	danh từ|Hiệu điện thế (nói tắt).
 hiệu triệu	danh từ|Lời kêu gọi quan trọng về một việc làm cấp bách cần đông đảo quần chúng thực hiện.	động từ|Kêu gọi quần chúng thực hiện một chủ trương.
 hiệu trưởng	danh từ|Người đứng đầu ban lãnh đạo của một trường học.
@@ -9206,7 +9289,7 @@ hoa màu	danh từ|Cây trồng trên cạn (trừ lúa ra, như ngô, khoai, đ
 hoa mười giờ	danh từ|Cây cảnh cùng họ với rau sam, thân bò, lá dây mập, hoa màu tím hồng hoặc vàng, thường nở vào khoảng mười giờ sáng.
 hoa mại nương	danh từ|Dụng ngữ xuất hiện khoảng thời Lê sơ, mô tả phường gái hành nghề bán dâm và đôi khi xướng ca.
 hoa mỹ	tính từ|Được gọt giũa, trau chuốt nhiều để có cái vẻ đẹp phô trương bề ngoài.
-hoa nguyệt	tính từ|Thú vui xác thịt giữa trai và gái.
+hoa nguyệt	danh từ|(không còn dùng, văn chương) Trăng và hoa, cảnh đẹp.	danh từ|(ít dùng, văn chương) Trăng hoa, mối quan hệ trai gái không đứng đắn.
 hoa niên	danh từ|Tuổi trẻ đầy nhựa sống.
 hoa nương	danh từ|(không còn dùng) Người làm nghề đào hát; gái mại dâm.
 hoa quan	|Mũ giáp hoa.
@@ -9288,6 +9371,7 @@ hoàn mỹ	tính từ|Đẹp đến mức không chê được một điểm nà
 hoàn thiện	động từ|Trọn vẹn, đầy đủ và tốt lành.
 hoàn thành	động từ|Làm xong xuôi đầy đủ.
 hoàn toàn	tính từ|Trọn vẹn, đầy đủ về mọi mặt.
+hoàn tác	động từ|(tin học) Hủy bỏ tác vụ gần đây và khôi phục về trạng thái ban đầu.
 hoàn tình	danh từ riêng|Thuốc uống cho mắt thêm sáng ra.
 hoàn tất	động từ|Làm xong hoàn toàn, trọn vẹn.
 hoàn tục	động từ|Nói người tu hành trở lại đời sống của thường dân.
@@ -9493,19 +9577,26 @@ huyễn diệu	tính từ|Khoe khoang làm cho người khác quáng mắt.
 huyễn hoặc	động từ|Làm cho lầm lẫn.	động từ|Lừa gạt bằng thủ đoạn.
 huyện hàm	danh từ|Chức tri huyện không có thực quyền.
 huyện lệnh	danh từ|Chức tri huyện thời xưa.
+huyện lị	danh từ|Xem huyện lỵ
 huyện lỵ	danh từ|Nơi đóng trụ sở hành chính của một huyện.
 huyện thành	|Thành trì của một huyện.
 huyện thị	danh từ|Huyện và thị xã (nói gộp)
 huyện trưởng	|Viên quan đứng đầu một huyện cũ.
 huyện tể	|Quan cai trị đứng đầu một huyện tức là tri huyện.
+huyện uỷ viên	danh từ|Uỷ viên ban chấp hành đảng bộ huyện.
 huyện vụ	danh từ|Việc quan trong huyện.
 huyện úy	danh từ|Võ quan trông nom việc tuần phòng một huyện cũ.
+huyện đoàn	danh từ|Ban chấp hành của tổ chức đoàn thanh niên ở cấp huyện.
 huyện đường	danh từ|Công đường của một viên tri huyện (cũ).
+huyện đội	danh từ|Ban chỉ huy quân sự huyện.
 huyện ủy	danh từ|Ủy ban chấp hành một đảng bộ huyện.
+huyệt mả
+huyệt mộ	danh từ|Huyệt để chôn người chết (nói khái quát).
 huyệt đạo	danh từ|Nơi ra vào của thần khí, tập trung cơ năng hoạt động của kinh lạc và tạng phủ.
 huân chương	danh từ|Dấu hiệu khen thưởng do Nhà nước tặng cho những người đã có thành tích trong công tác, thường được đeo trên ngực trong những dịp long trọng.
 huân công	danh từ|Công lao đóng góp cho tổ quốc.
 huân tước	danh từ|Một chức tước được vua tấn phong cho người có công ở Vương quốc Anh.
+huê hồng	danh từ|(phương ngữ) Hoa hồng (làm công ăn hoa hồng)
 huê lợi	danh từ|Như Hoa lợi.
 huê viên	danh từ|Vườn hoa.
 huênh hoang	|Ba hoa và khoác lác.
@@ -9559,6 +9650,7 @@ hà hiếp	động từ|Lấn át, đè nén bằng quyền lực.
 hà hoa	danh từ riêng|Cửa khẩu tại thôn Hải khẩu, xã Kỳ Hoa, huyện Kỳ Anh, tỉnh Nghệ Tĩnh, Việt Nam.
 hà hơi	động từ|Mở rộng miệng và thở mạnh hơi ra.
 hà khắc	tính từ|Khe khắt, nghiệt ngã.
+hà lan	danh từ riêng|quốc gia, Tây Âu.	danh từ riêng|Một quốc gia có chủ quyền bao gồm nhiều lãnh thổ (Hà Lan và bên cạnh nhiều lãnh thổ hải đảo tại vùng Caribe) cấu thành hiệp nhất dưới vương quyền của vị quân chủ Hà Lan.	danh từ riêng|Một đèo ở Đắk Lắk.
 hà lội
 hà mã	danh từ|Thú lớn gần với lợn, đầu to, mõm rộng, ăn cỏ, sống ở sông đầm châu Phi.
 hà nam ninh	địa danh|(Cũ) Một tỉnh cũ ở miền Bắc Việt Nam, từ 1975 đến 1991, được tách ra thành các tỉnh Hà Nam, Nam Định, và Ninh Bình ngày 26 tháng 12 năm 1991.
@@ -9653,6 +9745,7 @@ hành binh	động từ|(cũ) Xem hành quân.
 hành biên	động từ|Đi ra ngoài biên thùy.
 hành chánh	tính từ|(chiefly, southern Vietnam)
 hành chính	danh từ|Các hoạt động của cơ quan công quyền của nhà nước trong khuôn khổ hiến pháp và pháp luật.
+hành chính công	danh từ|Xem dịch vụ công.
 hành cung	danh từ|Như vọng cung.
 hành cước	|Đi bộ, tiếng nhà Phật, chỉ việc các nhà sư đi vân du.
 hành dinh	danh từ|Dinh tướng chỉ huy đóng khi đưa quân đi đánh trận.
@@ -9753,6 +9846,7 @@ hèn mọn	tính từ|Thấp kém, không đáng kể (thường dùng để nó
 hèn nhát	tính từ|Thiếu can đảm đến mức đáng khinh.
 hèn nào	liên từ|Từ dùng để nêu những điều sắp xảy ra hoặc không hay được giải thích và nêu ra không đáng phải ngạc nhiên.
 hèn yếu	tính từ|Yếu ớt, không có can đảm.
+hèn đớn	tính từ|(từ cũ, ít dùng) Xem đớn hèn.
 hé mở	động từ|Mở một ít.	động từ|Bắt đầu lộ ra.
 hé nắng	tính từ|Hơi hửng nắng.
 hé răng	động từ|Mở miệng nói (thường dùng với ý phủ định).
@@ -10152,6 +10246,7 @@ hạc nội	|Chim hạc ở ngoài đồng nội.
 hạch sách	động từ|Bắt bẻ, đòi hỏi để làm khó dễ.
 hạch toán kinh tế	động từ|Thông báo thường xuyên và chính xác về các hiện tượng kinh tế xảy ra trên các mặt số lượng và chất lượng.	động từ|(phương pháp quản lí kinh tế) tính toán sao cho chi phí bỏ ra để sản xuất kinh doanh hợp lí nhất và thu được lãi suất cao nhất.
 hạch toán kế toán	động từ|Ghi chép toàn diện và liên tục tình hình biến động của vốn và nguồn vốn trong quá trình thực hiện kế hoạch.
+hại nhân nhân hại	thành ngữ|(văn chương) Thể hiện chi tiết về lời cảnh tỉnh cho việc làm độc ác, xấu xa gây nên hậu quả là làm hại người thì sẽ bị người làm hại lại.
 hạm trưởng	danh từ|Võ quan hải quân chỉ huy một chiến hạm.
 hạm đội	danh từ|Đơn vị lớn nhất trong hải quân một số nước, bao gồm các binh chủng tàu mặt nước, tàu ngầm, phối hợp hoạt động nhằm một mục đích chung.
 hạn chế	động từ|Giữ lại, ngăn lại trong một giới hạn nhất định, không để cho vượt qua.
@@ -10570,6 +10665,7 @@ hồi ức	động từ|Nhớ lại điều bản thân đã trải qua một c�
 hồm qua	phó từ|(địa phương) Xem hôm qua
 hồn ai nấy giữ	cụm từ|Thân ai nấy lo, hồn ai nấy giữ.
 hồn bạch	danh từ|Miếng lụa trắng để trên ngực người sắp chết sau kết lại thành hình người để thờ trong ba năm (cũ).
+hồn cốt	danh từ|(văn chương) Xem tâm hồn.
 hồn hậu	tính từ|Thật thà, đầy đặn.
 hồn mai	|Xưa có người gặp cô gái trong rừng, cùng uống rượu, sáng dậy thấy mình nằm dưới gốc cây mai. Đây chỉ có ý nói là giấc mơ màng.
 hồn nhiên	tính từ|Điềm đạm một cách thành thực.
@@ -10871,6 +10967,7 @@ hữu xạ tự nhiên hương	cụm từ|Có chất thơm thì tự nhiên có 
 hữu ái	|tình cảm, tình yêu thương (giữa bạn bè tốt hay anh chị em ruột).
 hữu ích	tính từ|Có ích.
 hữu ý	tính từ|Có ý định làm việc gì.
+hỷ lạc	tính từ|Xem hoan hỉ.
 hỷ nộ ai lạc	thành ngữ|(Nghĩa đen) Mừng, giận, buồn, vui.	thành ngữ|(Nghĩa bóng) Nói đến những tình cảm thông thường của con người ta.
 hỷ tín	danh từ|Tin mừng, tin đám cưới.
 i dài
@@ -11400,6 +11497,7 @@ khét lẹt	tính từ|Khét lắm.
 khét mò	|Khét có mùi hôi, vị ngang.
 khét mù	phó từ|Nói mùi khét xông lên và lan rộng.
 khét nghẹt	tính từ|(miền Nam) Xem khét lẹt.
+khét rẹt	tính từ|(miền Trung, miền Nam).
 khét tiếng	tính từ|Xấu xa đến mức nhiều người biết.
 khêu gan	động từ|Chọc tức.
 khêu gợi	động từ|Làm nảy ra; Khơi dậy.
@@ -11496,6 +11594,7 @@ khó trôi	|Khó xong xuôi được.
 khó tính	tính từ|Khắt khe khiến người ta không chiều được dễ dàng.
 khó xử	tính từ|diễn tả một tình trạng hay tình thế tiến thoái lưỡng nan, không biết phải làm gì
 khó đoán	tính từ|Xem khó lường.
+khó đỡ	tính từ|(thông tục) Chỉ những tình huống hài hước không biết khi nào thì nên thể hiện biểu cảm.
 khó ưa	tính từ|từ để diễn tả ai đó không ai ưa nổi.
 khó ở	|Hơi mệt, khó chịu trong người.
 khóa chuông	danh từ|Thứ khóa khi mở hoặc đóng thì có tiếng kêu như tiếng chuông.
@@ -11698,6 +11797,7 @@ khảo dị	danh từ|Chỗ khác với văn bản đã biết hoặc đã công
 khảo hạch	động từ|Xét sức học qua một kì thi.
 khảo khóa	danh từ|Kỳ thi hằng năm ở một vùng trong thời phong kiến.
 khảo luận	danh từ|Nghiên cứu và bàn luận sâu về một vấn đề gì, thường ở dạng một chuyên luận, một cuốn sách.
+khảo lược	động từ|Xem lược khảo.
 khảo nghiệm	động từ|Xem xét và đánh giá qua hiệu quả, ứng dụng hoặc thử thách trong thực tế.
 khảo quan	danh từ|Chức quan phụ trách việc chấm thi trong thời phong kiến.
 khảo sát	động từ|Xem xét một cách cụ thể để tìm hiểu.
@@ -11734,6 +11834,7 @@ khẩu chao	|Miếng vải hình chữ nhật có dải buộc lên tai, dùng b
 khẩu chiếm	động từ|Ứng khẩu thành thơ.
 khẩu cung	danh từ|Lời khai miệng của bị can.
 khẩu hiệu	danh từ|Câu tóm tắt một nhiệm vụ, một thái độ chính trị... đưa ra để động viên, tuyên truyền quần chúng.
+khẩu hành	động từ|(Phật giáo) Xem khởi hành.
 khẩu khí	danh từ|Khí phách toát ra từ lời nói, theo quan niệm cũ.
 khẩu lệnh	danh từ|Mệnh lệnh được hô trong chiến đấu hoặc trong luyện tập.
 khẩu mật phúc kiếm	thành ngữ|(Nghĩa đen) Miệng có mật ngọt, nhưng trong bụng có dao kiếm.	thành ngữ|(Nghĩa bóng) Nói về người miệng lưỡi ngọt ngào bề ngoài tử tế, nhưng thật sự trong lòng nham hiểm, thường muốn hại người; miệng nam mô bụng bồ dao găm
@@ -12062,6 +12163,7 @@ kiếm cung	danh từ|Đồ binh khí nói chung.	danh từ|Nghề võ.
 kiếm củi ba năm thiêu một giờ	cụm từ|Chỉ một phút dại dột mà làm tiêu tan công lao chắt chiu, tích luỹ nhiều năm; chỉ một sai sót nhỏ mà dẫn đến hậu quả nghiêm trọng, tổn thất nặng nề.
 kiếm hiệp	danh từ|Võ sĩ thời xưa, giỏi đánh kiếm, thường làm nghĩa, cứu giúp bênh vực kẻ yếu.
 kiếm khách	danh từ|Xem kiếm hiệp
+kiếm pháp	danh từ|Kỹ năng dùng kiếm trong võ đạo.
 kiếm sĩ	danh từ|Xem kiếm khách.
 kiếm thuật	|Phép đánh gươm.
 kiếm ăn	động từ|Tìm cách sinh sống.
@@ -12102,6 +12204,8 @@ kiếp trước	danh từ|là cuộc sống trước khi mình sinh ra, cuộc �
 kiết cú	|Túng bấn lắm.
 kiết lỵ
 kiết sử	danh từ|Những sự vật, sự việc hoặc ham muốn phiền não căn bản trói buộc và sai khiến làm cho con người không thoát ra được.
+kiết thất	danh từ|(Phật giáo) Xem nhập thất.
+kiết tường	danh từ|(Phật giáo) Chữ Vạn.
 kiết xác	|Túng đến xác xơ ra.
 kiềm chế	động từ|Dùng sức mạnh mà giữ, mà trị.
 kiềm hãm	động từ|Xem kiềm chế
@@ -12263,6 +12367,7 @@ kích thích tố	danh từ|Chất do tuyến nội tiết sản ra và có tác
 kích thước	danh từ|Toàn thể nói chung những đại lượng (như chiều dài, chiều rộng, chiều cao...) xác định độ lớn của một vật.
 kích điện	danh từ|Thiết bị để chuyển đổi dòng điện một chiều 12V của ắc quy thành dòng điện xoay chiều 220V.
 kích động	động từ|Tác động tinh thần, khêu gợi xúc cảm mạnh mẽ.
+kích ứng	động từ|Xem phản ứng, thường là với cơ thể.
 kín miệng	tính từ|Nói năng kín đáo, không để lộ bí mật.
 kín mít	tính từ|Hết sức kín.
 kín tiếng	|Không lên tiếng để người ngoài biết mình ở đấy.
@@ -12353,6 +12458,7 @@ kẹo trứng chim	danh từ|Kẹo trứng chim còn được gọi là kẹo m�
 kẹo đắng	danh từ|Đường nấu cô lại cho cháy, màu nâu sẫm, dùng để cho vào đồ kho nấu cho thơm và có màu.
 kẹo đồng	danh từ|(lóng) Đạn.
 kẹp tóc	danh từ|Một dụng cụ dùng để giữ hoặc cố định tóc.
+kẹt mạng	động từ|(từ nguyên 2).
 kẹt xỉ	tính từ|Giống với keo kiệt và bủn xỉn.
 kẻ chợ	danh từ|Kinh đô.	danh từ|Nơi thành thị.
 kẻ cướp	danh từ|Kẻ chuyên đi ăn cướp.
@@ -12409,6 +12515,7 @@ kết cấu hạ tầng	danh từ|Toàn bộ các ngành phục vụ cho lĩnh v
 kết cỏ ngậm vành	thành ngữ|(từ cũ, văn chương) Nguyện báo đáp ơn sâu.
 kết cục	danh từ|Kết quả cuối cùng của một sự việc.	danh từ|Ph. Sau cùng.
 kết duyên	động từ|(Văn chương) Lấy nhau thành vợ chồng.
+kết dính	tính từ|(hiện tượng) Hút lẫn nhau giữa các hạt của cùng một chất, làm cho các hạt ấy kết thành một vật thể.
 kết dư	tính từ|Tình trạng chênh lệch giữa tổng số tiền thu được và tổng số tiền chi ra trong một năm.
 kết giao	động từ|Hẹn ước gắn bó với nhau.
 kết hôn	danh từ|Chính thức lấy nhau làm vợ chồng.
@@ -12506,6 +12613,7 @@ kỳ lạ	tính từ|Xem lạ
 kỳ mưu	|Mưu lạ.
 kỳ mục	|Cường hào có tuổi trong làng xưa.
 kỳ ngộ	động từ|Sự gặp gỡ lạ lùng.
+kỳ nhân	danh từ|Chỉ người mang trong mình phong cách khác biệt so với mọi người nhằm tạo ấn tượng hoặc lối sống đặc trưng của riêng mình.
 kỳ nhông
 kỳ phùng
 kỳ quan	danh từ|Vật gây ra một mỹ cảm đặc biệt.
@@ -12623,6 +12731,7 @@ lan nhai	|(Tiền) Tiền mà những người đi đón dâu ở một làng kh
 lan sương	|Giọt sương đọng lại trên hoa lan.
 lan truyền	động từ|Truyền ra, lan rộng ra khắp nơi.
 lan tràn	động từ|Lan nhanh và mạnh trên phạm vi rộng.
+lan xang	danh từ riêng|(historical) Tên quốc gia cũ của Lào, tồn tại từ 1354 đến 1707.
 lang bang	động từ|Xem lang thang
 lang ben	danh từ|Bệnh ngoài da, biểu hiện bằng những dát, chấm tròn hoặc bầu dục to nhỏ khác nhau, nhiều khi tập hợp mảnh trên có vảy trắng mỏng nhỏ, thường khu trú ở vùng ngực, cổ, mặt lưng, ít khi ở chân tay.
 lang băm	danh từ|(Kng.). Thầy thuốc dốt nghề, chữa bậy để kiếm tiền.
@@ -12844,6 +12953,7 @@ liễu chi	danh từ riêng|Xem Hàn Dũ
 liễu chương đài	danh từ|(nghĩa bóng, thơ ca) Người yêu, tình nhân.
 liễu kỳ khanh	danh từ riêng|Tức Liễu Vinh, nhà thơ đời Tống, rất am hiểu và thông cảm với các ca nhi, kỹ nữ.
 liễu nhữ	danh từ riêng|Xem ả Tạ	danh từ riêng|Quan âm Thị Kính.	danh từ riêng|Câu thơ Liễu Nhữ ngâm chơi.	danh từ riêng|Dẫu tài ả Tạ dễ co cho tày.
+liễu tri	tính từ|(Phật giáo).
 liễu trì	danh từ riêng|Xem ả Tạ	danh từ riêng|Mai Đình Mộng ký.	danh từ riêng|Tục điêu gắng bộ Vân Tiên.	danh từ riêng|Liễu trì trước lá hoa tiên thế nào.
 liễu vĩnh	danh từ riêng|Tức Liễu Kỳ Khanh. Xem Liễu Kỳ Khanh.
 liễu yếu đào tơ	cụm từ|Người con gái mảnh dẻ, mềm mại, yếu ớt.
@@ -12941,6 +13051,7 @@ long vương	danh từ|Vua sông, biển, theo mê tín.
 long xa	danh từ|Xe vua đi.
 long xuyên	danh từ riêng|phường, An Giang, Việt Nam	danh từ riêng|(historical) thành phố, An Giang, Việt Nam	danh từ riêng|(historical) xã, district/Bình Giang, Hải Dương, Việt Nam
 long án	|Hương án chạm rồng.
+long ân	tính từ|(từ cũ) Ơn lớn, ơn dày.	danh từ|(ít dùng) Xem hoàng ân.
 long đen	tục ngữ|Vòng khuyên nối cánh cửa vớt trục cố định.	tục ngữ|(lón) Cấn cà phê.
 long điệt	danh từ|(đen) móng rồng.	danh từ|(bóng) cháu vua.
 long đong	|Vất vả, nay đây mai đó, hay gặp nhiều rủi ro.
@@ -13218,6 +13329,7 @@ làng chơi	|Những người ham mê cờ bạc, sắc dục.
 làng mạc	danh từ|Làng nói chung.
 làng nhàng	động từ|Mảnh khảnh hơi gầy.
 làng nước	|Người trong làng.
+làng quê	danh từ|(khái quát) Làng và quê.
 làng xã	danh từ|Làng nói chung.
 làng xóm	danh từ|Làng nói chung.
 lành canh	|Loài cá ở nước ngọt, mình mỏng.
@@ -13275,6 +13387,7 @@ láng nguyên	tính từ|Láng bóng không có một vết gì.
 lánh mình	|Đi trốn, đi ở ẩn.
 lánh mặt	động từ|Tránh không muốn gặp.
 lánh nạn	động từ|Rời xa khỏi nơi đang có tai biến xã hội để tránh tai họa.
+lánh đời	động từ|(từ cũ) Xem quy ẩn.
 láo liên	động từ|Đảo qua đảo lại cặp mắt với dáng lo ngại, sợ sệt hay với một ý gian.
 láo liếng	tính từ|(Ít dùng) Chỉ thái độ và tính cách thiếu tôn trọng, luôn dò xét bằng cử chỉ liếc nhìn.
 láo lường	danh từ|(Ít dùng) Xem láo liếng.
@@ -13808,7 +13921,7 @@ lưu hoàng
 lưu huyết	|Đổ máu.
 lưu huỳnh	danh từ|Á kim màu vàng, rắn, thường dùng trong việc chế tạo cao-su và làm diêm.
 lưu hành	động từ|Đưa ra sử dụng rộng rãi từ người này, nơi này qua người khác, nơi khác trong xã hội.
-lưu học sinh	|Học sinh đi học ở nước ngoài.
+lưu học sinh	danh từ|Học sinh đi học ở nước ngoài.
 lưu kim tuế nguyệt	cụm từ|Để danh thơm muôn thuở.
 lưu ký	danh từ|Địa điểm lưu trữ an toàn cho hàng hoá, tiền, văn bản hoặc chứng khoán.
 lưu li	|Thứ ngọc quí.
@@ -13841,6 +13954,7 @@ lưu đày	động từ|(từ cũ) Đày đi giam giữ, chịu khổ sai ở n�
 lưu đồ	danh từ|Sự diễn đạt bằng biểu đồ cấu trúc của một chương trình máy tính.
 lưu độc	động từ|Để lại cái độc về sau.
 lưu động	động từ|Di chuyển luôn.
+lưu ảnh	tính từ|(kỹ thuật) Chỉ màn hình điện thoại bị bóng mờ, ám màn hình.	động từ|(nghĩa đen) Lưu bức ảnh vừa được chụp hoặc lấy ảnh tìm được đem lưu lại.
 lươm bươm	|Xác xơ.
 lươm tươm
 lươn khươn	động từ|Cù nhầy dai dẳng.
@@ -14162,6 +14276,7 @@ lật bật	động từ|Nói run mạnh và nhiều.
 lật cánh đánh đầu	tục ngữ|(đen) Xơi thịt gà một cách thô tục.	tục ngữ|(bóng) Làm việc tỉ mỉ để được hiệu quả cao nhất.
 lật lọng	động từ|Có tính phản bội lời cam kết, không làm theo lời hứa.
 lật mặt	động từ|Thay đổi thái độ từ tốt sang xấu một cách bất ngờ.
+lật ngược	động từ|Làm xoay chuyển cục diện để giành chiến thắng.
 lật ngửa	động từ|Lăn cho nằm ngửa một vật đang úp.
 lật nhào	động từ|Đánh đổ.
 lật tẩy	động từ|(khẩu ngữ) Làm cho lộ rõ bộ mặt gian dối hoặc mưu đồ xấu xa đang được che giấu.
@@ -14264,6 +14379,7 @@ lễ hỏi
 lễ hội	danh từ|là một dịp nhiều người tập trung ở một chỗ nào đó để vui chơi và ăn uống no nê
 lễ hội ma quỷ	danh từ|Xem Halloween
 lễ hội ăn	danh từ|Xem bữa tiệc
+lễ khai hạ	danh từ|Ngày lễ truyền thống làm phong tục hóa vàng nhằm kết thúc kỳ nghỉ Tết Nguyên đán.
 lễ lạt	danh từ|(khẩu ngữ) Các cuộc lễ (nói khái quát).	danh từ|Lễ vật (nói khái quát).	động từ|(từ cũ) Biếu xén, hối lộ.
 lễ mễ	tính từ|Nói ôm cái gì nặng nề, làm cho đi khó khăn.
 lễ nghi	danh từ|Toàn thể những cách làm thông thường theo phong tục, áp dụng khi tiến hành một cuộc lễ.
@@ -14279,6 +14395,7 @@ lễ tiết	danh từ|Lễ nghi theo đúng lề lối.	danh từ|Ngày lễ, ng
 lễ tâm	|Lễ vật của dân sự "thành tâm" đem đút lót cho bọn quan lại.
 lễ tân	danh từ|Bộ phận của công tác ngoại giao phụ trách việc thực hiện những thủ tục nghi lễ (đón và chiêu đãi khách của Chính phủ, đón đại sứ mới, tổ chức lễ trình quốc thư, gửi điện chúc mừng hoặc chia buồn).
 lễ tơ hồng	|Tức là Nguyệt lão, vị thần xe dây cho người nên vợ nên chồng.
+lễ tế giao	danh từ|Lễ tế trời.
 lễ tết	động từ|Đến thăm hỏi trong ngày Tết nguyên đán.	động từ|Biếu phẩm vật nhân ngày tết.
 lễ tục	|Lễ nghi theo đúng phong tục đã quen.
 lễ vật	danh từ|Vật dùng để biếu tặng hay cúng tế.
@@ -14667,6 +14784,7 @@ lực lượng chức năng	danh từ|Cơ quan nhà nước có thẩm quyền t
 lực lượng sản xuất	danh từ|Sự thống nhất hữu cơ giữa lao động đã được tích luỹ và lao động sống, giữa tư liệu sản xuất và những người sử dụng những tư liệu ấy để sẵn xuất ra của cải vật chất.
 lực lượng thứ ba	danh từ|(chính trị) Tên gọi chung những đảng phái, nhóm chính trị muốn giữ một địa vị trung gian giữa các lực lượng đối lập, cách mạng và phản động.
 lực lượng vũ trang	danh từ|Cơ quan quân sự tác chiến, sẵn sàng chiến đấu để bảo vệ đất nước.
+lực lượng đặc nhiệm	danh từ|Xem lực lượng vũ trang.
 lực phát động	|Lực gây chuyển động.
 lực sĩ	danh từ|Người có sức khoẻ đặc biệt.
 lực điền	tính từ|Người nông dân khỏe mạnh
@@ -14809,7 +14927,7 @@ minh thị	tính từ|Rõ ràng.
 minh tinh	danh từ|Ngôi sao sáng; thường dùng để ví các nghệ sĩ điện ảnh, có tài năng và danh tiếng lẫy lừng.	danh từ|Dải vải hay giấy đề tên tuổi chức tước người chết, đưa đi hàng đầu trong đám ma thời trước.
 minh tân	địa danh|Một xã đồng chiêm trũng nằm ở huyện Vụ Bản, tỉnh Nam Định, Việt Nam. Phía đông giáp với xã Cộng Hòa, phía tây giáp với huyện Ý Yên và một phần giáp với xã Kim Thái.
 minh tích	động từ|Phân tích thấu đáo cặn kẽ một sự vật hay một sự việc nào trước mắt hay vừa diễn ra cùng thời điểm.
-minh điều	danh từ|(Thiên văn học) Phần của Mặt Trời sáng hơn những phần chung quanh.
+minh điều	danh từ|(thiên văn học) Phần của Mặt Trời sáng hơn những phần chung quanh.
 minh đạo	danh từ|Chân lí.
 miên man	tính từ|(láy) Lôi thôi kéo dài.	phó từ|(láy) Lôi thôi kéo dài.
 miên trạng	tính từ|Trạng thái ngủ nghỉ.
@@ -14825,14 +14943,16 @@ miễn cưỡng	tính từ|Gắng gượng, không thoải mái, bằng lòng kh
 miễn dịch	động từ|Nói tình trạng của cơ thể không trở lại mắc một bệnh gì sau khi đã mắc bệnh ấy một lần hoặc đã được tiêm chủng phòng bệnh ấy.
 miễn hình phạt	động từ|Việc một tòa án khoan hồng, không đưa ra hình phạt đối với người có tội, giống như miễn trách nhiệm hình sự.
 miễn là	động từ|L. Chỉ cốt là.
+miễn lễ	động từ|(từ cũ) Khỏi phải giữ đúng phép tắc trong cách đối xử.
 miễn nghị	động từ|Nói tòa án bác bỏ một bản án không xét hỏi đến nữa.
 miễn nhiễm	động từ|Kháng cự với hiệu ứng hay triệu chứng.
 miễn nhiệm	động từ|(politics, law) Cho thôi giữ một chức vụ nào đó (thường là chức vụ cao trong bộ máy nhà nước).
 miễn phí	động từ|Cho được khỏi phải nộp tiền phí tổn.
 miễn sai	|Được tha không phải làm những việc đi phu đi tráng dưới chế độ cũ.
+miễn thi	động từ|Việc học sinh, sinh viên thuộc diện đặc biệt được miễn không phải thi.
 miễn thuế	động từ|Khỏi phải đóng thuế.
 miễn thị thực	động từ|Việc nhập cảnh mà không cần thị thực, quyền này thường được cấp bởi đại sứ quán nhằm cho phép công dân nước ngoài nhập cảnh và cư trú trong thời hạn quy định, ở quốc gia mà đại sứ quán đại diện.
-miễn thứ	động từ|Tha lỗi cho.	động từ|MiễN TráCH Tha cho, không trách móc.
+miễn thứ	động từ|Tha lỗi cho.
 miễn truy tố	động từ|Xem miễn hình phạt.
 miễn trách	động từ|Tha cho, không trách móc.
 miễn trừ	động từ|Miễn cho khỏi (thường nói về những điều quy định theo pháp luật).
@@ -14915,6 +15035,7 @@ muỗng cà phê	danh từ|(central Vietnam, southern Vietnam) muỗng/thìa nh�
 muội đèn
 muộn màng	tính từ|Muộn nói chung.
 muộn mằn	|Chậm có con.
+muộn phiền	tính từ|Xem phiền muộn.
 mà chược	danh từ|Trò chơi dùng những quân bằng xương, bằng ngà hay bằng nhựa, có bốn người chơi ngồi xung quanh một bàn vuông.
 mà cả	động từ|Nài bớt giá một món hàng khi mua.	động từ|Đòi hỏi và suy hơn tính thiệt khi làm việc gì.
 mà lại	tính từ|Liên từ chỉ một ý trái ngược.	tính từ|Phó từ đặt ở cuối câu để nhấn mạnh.
@@ -15207,6 +15328,7 @@ mê muội	tính từ|Mụ đi, không còn tỉnh táo, sáng suốt.
 mê mải	động từ|Xem mải mê
 mê mẩn	động từ|Say mê đắm đuối.
 mê mệt	tính từ|Mê đi không biết gì nữa.	tính từ|Xem mê mẩn
+mê mờ	động từ|(Phật giáo) Xem mê man.
 mê ngủ	|Nhìn thấy trong giấc ngủ những hình ảnh thường khác những sự vật có thực.
 mê say
 mê sảng	động từ|(xem từ nguyên 1) Mê man đến mức nói nhảm nhí.	động từ|Độ, nên đã mê sảng.
@@ -15296,7 +15418,7 @@ mô hình cộng đồng quản lý	danh từ|Tổ chức tập thể do những
 mô hình hoá quản lí	danh từ|Phương pháp nghiên cứu các tình huống thực tế của sản xuất - kinh doanh và của quản lý sản xuất - kinh doanh, đưa ra những quyết định nhằm bảo đảm sự phát triển và hoạt động có hiệu quả nhất của hệ…
 mô hình hóa	động từ|Tạo ra mô hình để nghiên cứu một đối tượng nào đó.
 mô hồ	tính từ|Xem mơ hồ.
-mô kích	tục ngữ|Khiêu khích, chế nhạo ai.
+mô kích	danh từ|Tên gọi dòng xe máy hãng Simson.	động từ|Khiêu khích, chế nhạo ai đó.
 mô liên kết	danh từ|Loại mô phát triển từ lớp phôi giữa, trong đó các tế bào được cách nhau bởi cơ chất, có chức năng nâng đỡ, bao bọc, giữ cho các cơ quan của cơ thể ở vị trí cố định.
 mô men lực	danh từ|Đại lượng biểu thị tác động làm quay của lực đối với một điểm hoặc trục trên vật và được tính bằng độ lớn của lực nhân với cánh tay đòn vuông góc với nó.
 mô phân sinh	danh từ|Mô được hình thành từ những tế bào có khả năng phân chia tích cực, lâu dài không xác định. Gồm rất nhiều tế bào nhỏ nhưng đều chứa đầy tế bào chất và không có không bào, lạp thể tập trung ở gần…
@@ -15342,7 +15464,6 @@ mông kha	danh từ riêng|Anh Hốt Tất Liệt, tức vua Hiến Tông nhà N
 mông lung	tính từ|Mờ mịt, khung cảnh rộng lớn (thường để mô tả tâm trạng khó xác định, mơ hồ).
 mông muội	tính từ|Mơ hồ, không rõ ràng.
 mông mênh	|Rộng lớn đến không có giới hạn.
-mông mông	tính từ|Mông lung, mịt mù.
 mông mốc	|Hơi có mốc.
 mông quạnh	tính từ|Mông mênh và quạnh quẽ.
 mông đít
@@ -15406,7 +15527,9 @@ măng sữa	phó từ|Bé dại.
 măng tây	danh từ|Loài cây thuộc họ hành tỏi, thân ngầm, mầm non mềm, dùng làm thức ăn.
 măng tô	danh từ|Áo khoác ngoài kiểu Âu, dài, may bằng các loại vải dày hoặc len, dạ, mặc trong có lớp lót, thường để mặc cho ấm.
 mĩ hảo	tính từ|Tuyệt đẹp.
+mĩ miều
 mĩ nhân hồng ảnh	cụm từ|Dáng đàn bà đẹp.
+mĩ phẩm
 mũ bình thiên	danh từ|Mũ của vua đội lúc đi tế.
 mũ chào mào	danh từ|Mũ bằng vải, bằng dạ, không có vành, bóp lại ở phía trên, trông có hình cái mào con chào mào.
 mũ cánh chuồn	danh từ|Mũ của vua hay quan, có hai cánh như cánh chuồn chuồn.
@@ -16031,6 +16154,7 @@ mời rơi	động từ|Xem Chào rơi
 mở bảy	động từ|Cho ô-tô chạy hết sức nhanh.
 mở cờ	động từ|Nói lòng vui sướng lắm.
 mở hàng	phó từ|Nói mua bán lần đầu tiên trong một ngày.	động từ|Cho tiền mừng tuổi trẻ em ngày tết.	động từ|(Xem từ nguyên 1).
+mở hội	động từ|Xem mở tiệc.
 mở khí quản	động từ|Thủ thuật tạo ra một lỗ thủng nhân tạo ở khí quản ra cổ để người bệnh thở và có thể hút các chất xuất tiết ở phổi ra.
 mở lồng ngực	động từ|Thủ thuật ngoại khoa mở lồng ngực để bộc lộ các phủ tạng trong lồng ngực và trung thất.
 mở mang	động từ|Làm cho mỗi ngày một lớn rộng.
@@ -16044,6 +16168,7 @@ mở rào	danh từ|Múa trong đám cưới của dân tộc Khơ Me ở Nam B�
 mở rộng	động từ|Làm cho có phạm vi, quy mô lớn hơn trước.
 mở thông	danh từ|Thủ thuật ngoại khoa [mở một tạng rỗng, tạo sự lưu thông ra ngoài, qua đó đặt một ống cao su, ống chất dẻo để làm thoát hơi và (hoặc) dịch, bơm dịch vào.
 mở thầu	danh từ|Việc tổ chức mở hồ sơ dự thầu tại thời điểm đã được ấn định hoặc trong trường hợp không có thời điểm được ấn định trước thì thời điểm mở thầu là ngay sau khi đóng thầu.
+mở tiệc	động từ|Việc tổ chức tiệc, liên hoan thường là vào ngày lễ hoặc sự kiện đặc biệt.
 mở toang	động từ|Mở rộng hết mức.
 mở tranh lấp rào	danh từ riêng|Phá bỏ cỏ tranh ngăn lấn lối. ý nói đường không ai qua lại thì cỏ tranh sẽ mọc che mất lối, cũng như việc học của con ngưởi ta, nếu học mà không đem điều đã học ra thực hành thì nghĩa lý cũng bị che…	danh từ riêng|Mạnh Tử bảo Cáo Tử rằng.
 mở đường	động từ|Làm việc gì đầu tiên, trước mọi người.
@@ -16295,6 +16420,7 @@ nghi vệ	|Oai nghiêm và đúng nghi thức.
 nghi án	danh từ|Vụ án chưa rõ thực hư ra sao.
 nghinh chiến	động từ|Xem nghênh chiến.
 nghinh tân	động từ|Chào đón những sự vật, sự việc, con người mới.
+nghinh tống	tính từ|(từ cũ).
 nghiêm châu	danh từ riêng|Chỉ Nghiêm Quang và Châu Mục, người đất Nam Dương đời Hậu Hán, hai người ghét đời liêu bạc mà không ra làm quan.	danh từ riêng|Xem Tử Lăng
 nghiêm chính	tính từ|Chặt chẽ và ngay thẳng.
 nghiêm chỉnh	tính từ|Đúng đắn và chặt chẽ.
@@ -16346,6 +16472,7 @@ nghiệp chủ	|Người làm chủ một sản nghiệp trong xã hội cũ.
 nghiệp duyên	|Danh từ nhà Phật có nghĩa là mối duyên nợ do bản thân mình làm nên từ kiếp trước.
 nghiệp dĩ	|Vốn như thế (cũ).
 nghiệp dư	tính từ|Ngoài giờ công tác chính.
+nghiệp thức	danh từ|(Phật giáo) Xem tâm thức.
 nghiệp vụ	danh từ|kĩ năng, biện pháp thực hiện công việc chuyên môn của một nghề
 nghiệp đoàn	danh từ|Tổ chức của những người cùng nghề nghiệp, để bảo vệ quyền lợi chung.
 nghiệt ngã	tính từ|Xem nghiệt.
@@ -16737,6 +16864,7 @@ ngái ngái
 ngái ngủ	tính từ|Chưa hết buồn ngủ hoặc chưa tỉnh táo hẳn sau khi vừa ngủ dậy.
 ngán ngẩm	tính từ|Xem ngán
 ngán nỗi	|Từ biểu thị nỗi niềm chán nản.
+ngáo ộp	danh từ|Tên gọi một quái vật bịa ra để dọa trẻ con; thường dùng khẩu ngữ để ví vật đưa ra để dọa dẫm, uy hiếp tinh thần.
 ngáp gió	động từ|(Đph) Thất bại trong một việc làm.
 ngáp ngoải	động từ|(ít dùng) Xem ngắc ngoải.
 ngáp ngắn ngáp dài	thành ngữ|Ngáp nhiều do buồn ngủ, mệt mỏi hoặc chán.
@@ -16750,7 +16878,7 @@ ngân hà	danh từ riêng|Thiên hà mà Hệ Mặt Trời nằm trong đó.	da
 ngân hàng	danh từ|Cơ quan phụ trách việc trao đổi tiền tệ, cho nhân dân vay tiền, gửi tiền tiết kiệm, phát hành giấy bạc, làm môi giới trong công, thương nghiệp, nhằm đẩy mạnh việc phát triển kinh tế.
 ngân khoản	danh từ|Khoản tiền ghi trong ngân sách để chi dùng cho một công việc nhất định.
 ngân khố	danh từ|Kho chứa tiền của Nhà nước.	danh từ|Cơ quan trông nom, quản lý tiền bạc của một nước.
-ngân lượng	danh từ|Thỏi kim loại dùng để trao đổi vật phẩm, hàng hóa thời xưa, thỏi vàng cũng được gọi là Kim Nguyên Bảo.
+ngân lượng	danh từ|Thỏi kim loại dùng để trao đổi vật phẩm, hàng hóa thời xưa, đĩnh vàng cũng được gọi là Kim Nguyên Bảo.
 ngân nga	động từ|Kéo dài tiếng rung khi hát hay ngâm thơ.
 ngân phiếu	danh từ|Phiếu ghi số tiền được chi thay cho tiền mặt (dùng làm cơ sở để nhận tiền).
 ngân quỹ	danh từ|Toàn thể tiền thu và chi của một tổ chức, một đoàn thể.
@@ -16998,6 +17126,7 @@ người yêu	danh từ|Người có quan hệ tình yêu với một người k
 người áo	danh từ|Người ở nước Áo.
 người úc	danh từ|Người ở nước Úc.
 người đua	danh từ|Xem tay đua
+người đại lý	danh từ|Xem đặc vụ.
 người đẹp sông tương	danh từ riêng|Xưa có người bắt được cái gối, đêm nào nằm mơ cũng thấy cùng một mỹ nhân đi chơi bên sông Tương.
 người đến sau	tục ngữ|Yêu người từng có người yêu.
 người đồng mình	danh từ|(Văn chương, từ không chính thức) Chỉ những người đồng hương, có cùng chí hướng.
@@ -17032,6 +17161,7 @@ ngại ngùng	động từ|E sợ, không dám quyết.
 ngại ngại
 ngại ngần	|Lo ngại và lưỡng lự, không cương quyết thi hành.
 ngạn ngữ	danh từ|Câu nói hay của người xưa còn truyền tụng.
+ngạo khí	tính từ|Tính kiêu ngạo.
 ngạo mạn	tính từ|Kiêu căng khinh đời, khinh người trên.
 ngạo nghễ	tính từ|Tỏ ra không chút sợ sệt, mà coi thường, bất chấp tất cả.
 ngạo ngược	|Hỗn xược, ngang bướng.
@@ -17295,7 +17425,7 @@ ngữ liệu	danh từ|Phần vật chất của ngôn ngữ, nghe được, đ�
 ngữ nghĩa học	|Bộ phận của ngôn ngữ học nghiên cứu những quan hệ của cái biểu hiện với cái được biểu hiện, những biến hóa của nghĩa, những hiện tượng đồng nghĩa và đa nghĩa, cấu trúc của từ vựng... tức nói chung…
 ngữ ngôn	danh từ|Tiếng nói của một dân tộc.
 ngữ ngôn học
-ngữ pháp	danh từ|Khoa học nghiên cứu qui luật và cấu tạo ngôn ngữ.	danh từ|Môn học dạy phép đặt câu cho đúng khi nói hoặc khi viết.
+ngữ pháp	danh từ|Khoa học nghiên cứu quy luật và cấu tạo ngôn ngữ.	danh từ|Môn học dạy phép đặt câu cho đúng khi nói hoặc khi viết.
 ngữ văn	danh từ|Khoa học nghiên cứu một ngôn ngữ qua việc phân tích có phê phán những văn bản lưu truyền lại bằng thứ tiếng ấy.
 ngữ vựng	danh từ|Xem từ vựng.
 ngữ âm	danh từ|Hệ thống các âm của một ngôn ngữ.	danh từ|Bộ phận của ngôn ngữ liên quan tới các âm, các quy tắc kết hợp âm.
@@ -17390,6 +17520,7 @@ nhiêu khê	|Phức tạp rắc rối, khó làm, khó thực hiện.
 nhiếc móc	động từ|Moi cái xấu để làm cho người ta đau khổ, nhục nhã.	động từ|Mắng một cách nặng nề.
 nhiếc mắng	động từ|(ít dùng) Xem mắng nhiếc.
 nhiếp chính	động từ|Người cầm quyền thay vua.
+nhiếp thủ	động từ|(Phật giáo) Việc tiếp nhận chăm sóc sinh linh, không để bỏ sót bất cứ ai.
 nhiếp tâm	động từ|(Phật giáo) Giữ cho tâm trí ổn định, không bị tán loạn.
 nhiếp ảnh	động từ|(Dùng phụ sau d., kết hợp hạn chế). Chụp ảnh.
 nhiều chuyện	|(Khẩu ngữ) như lắm chuyện.
@@ -17580,6 +17711,7 @@ nhà nông
 nhà nước	danh từ|Tổ chức, đứng đầu là chính phủ, quản lí công việc chung của một nước.	danh từ|Phạm vi cả nước.
 nhà pha	danh từ|Nơi giam giữ phạm nhân.
 nhà phát minh	danh từ|Người sáng tạo hoặc khám phá ra một công thức, định dạng, vật dụng hay những thứ có ích.
+nhà phát triển phần mềm	danh từ|Người tạo và viết đoạn mã, cập nhật cho phần mềm và chương trình.
 nhà quan	|Quan lại nói chung.
 nhà quê	danh từ|Nơi quê hương của mình.	danh từ|Từ dùng trong thời trước để chỉ người ở nông thôn.	tính từ|từ chỉ ai đó hai lúa, quê mùa
 nhà riêng	danh từ|Chỗ ở riêng.	danh từ|Chỗ ở không phải trong cơ quan.
@@ -17799,6 +17931,7 @@ nhãn lực	danh từ|Tầm nhìn; con mắt đánh giá.
 nhãn nhục	danh từ|Món ăn được tạo thành từ quá trình sơ chế và sấy khô cùi của quả nhãn, còn được gọi là long nhãn.
 nhãn quan	|Phạm vi hiểu biết.
 nhãn quang
+nhãn thức	động từ|(Phật giáo) Xem nhận thức.
 nhãn tiền	|Trước mắt.
 nhãn trường	danh từ|Phạm vi con mắt trông thấy được.
 nhãn viêm	|Bệnh đau mắt.
@@ -17836,6 +17969,7 @@ nhí nhảnh như con cá cảnh	cụm từ|Ngơ ngác.
 nhí nhắt	|Nói trẻ con đùa nghịch một cách giấu giếm.
 nhí nhố	tính từ|(colloquial) Xem nhí nhảnh
 nhíp xe	|Thanh thép cong dùng làm lò xo đệm trục xe.
+nhíu mày
 nhòm nhỏ	|Nhìn vào một cách tò mò.
 nhóc con	danh từ|(Khẩu ngữ) Xem nhóc (hàm ý xem thường).
 nhóc nhách	|Nói người ốm nặng mới bắt đầu ngồi dậy được.
@@ -17884,6 +18018,7 @@ nhăng nhẳng	|Dai dẳng không chịu thôi.
 nhĩ chước	tiền tố|Xem Nhĩ khước.
 nhĩ khước	tiền tố|(cổ) Ngôi thứ hai từ chối việc gì.
 nhĩ mục	danh từ|Tai mắt.
+nhĩ thức	động từ|(Phật giáo).
 nhũ bộ	|Bú sữa, mớm cơm.
 nhũ danh	danh từ|Tên đặt lúc mới sinh.
 nhũ hoa	danh từ|(lịch sự) Núm vú
@@ -18093,7 +18228,7 @@ nhất sinh	danh từ|Suốt một đời.
 nhất thiết	|Theo một thể lệ, qui tắc, kỷ luật không thể thay đổi.
 nhất thành bất biến	cụm từ|Giữ nguyên một khi đã hình thành, không thay đổi, không đổi mới.
 nhất thạch nhị điểu	thành ngữ|Cùng một hành động mà đạt được hai mục đích; làm một việc mà đạt được hai kết quả.
-nhất thể hóa	động từ|Làm cho trở thành một thể thống nhất.
+nhất thể hóa	động từ|Làm cho trở thành một thể thống nhất.	động từ|(chính trị) Lãnh đạo đảng (cộng sản) kiêm nhiệm chức danh tương tự trong chính phủ, nhà nước.
 nhất thống	động từ|Nói thu phục đất nước về một mối.
 nhất thời	|Trong một thời gian không lâu dài.
 nhất tiếu thiên kim	thành ngữ|(Nghĩa đen) Một nụ cười đáng giá nghìn vàng.	thành ngữ|(Nghĩa bóng) Ca tụng một phụ nữ đẹp.
@@ -18164,6 +18299,7 @@ nhập nội	|Đưa từ nước ngoài vào.
 nhập quan	động từ|Đặt xác người chết vào trong quan tài.
 nhập siêu	danh từ|Tình trạng kim ngạch nhập khẩu lớn hơn kim ngạch xuất khẩu trong cán cân thương mại của một nước; phân biệt với xuất siêu.
 nhập thành	danh từ|Nước nhập thành được thực hiện khi giữa vua và xe không có quân nào đứng, khi vua không bị chiếu, khi vị trí nhập thành của vua không nằm trên đường đi của quân đối phương. Nước nhập thành chỉ được…
+nhập thất	danh từ|(Phật giáo) Chỉ phương pháp tu tập nghiêm chỉnh.
 nhập thế	|Vào trong cuộc đời (cũ).
 nhập tâm	|Nhớ thuộc lòng.
 nhập tịch	|Vào làm dân một nước khác.
@@ -18436,7 +18572,7 @@ niên vụ	danh từ|Vụ mùa trong nông nghiệp, thường bắt đầu từ
 niên xỉ	danh từ|Tuổi.
 niên đại	danh từ|Thời đại, năm tháng trong lịch sử.
 niên độ	danh từ|Khoảng thời gian để trình bày báo cáo của ngành tài chính kế toán trong năm.
-niết bàn	|Chấm dứt hoàn toàn đau khổ; trạng thái hỷ lạc đạt được nhờ chứng ngộ tính không; kinh nghiệm giác ngộ
+niết bàn	tính từ|Chấm dứt hoàn toàn đau khổ, trạng thái hỷ lạc đạt được nhờ chứng ngộ tính không; kinh nghiệm giác ngộ.
 niềm nở	tính từ|(Tiếp đón) Vui vẻ, đầy nhiệt tình, tỏ ra mến khách.
 niềm riêng	danh từ|(từ cũ, văn chương, ít dùng) Xem niềm tây
 niềm tin	danh từ|Sự tin tưởng.
@@ -18650,7 +18786,7 @@ nói ngọt	|Nói dịu dàng.
 nói nhảm	động từ|Nói bậy.
 nói nhảm nói nhí	động từ|Xem nói nhảm
 nói nhịu	động từ|Nói lầm tiếng nọ lẫn ra tiếng kia.
-nói nhỏ	|Nói riêng với nhau.
+nói nhỏ	động từ|Nói riêng với nhau, chỉ đủ nghe, không để người khác nghe biết.
 nói năng	động từ|Nói để giao tiếp (nói khái quát).
 nói phách	|Nói khoe khoang những cái mình không có, hòng làm cho người ta tưởng mình sang hay giỏi.
 nói phét	động từ|(Thông tục) Xem nói khoác
@@ -18840,7 +18976,7 @@ năm sau	danh từ|Năm tiếp theo của năm hiện tại.
 năm trong	|Năm chi thể trong người ta.
 năm trời	danh từ|Xem năm
 năm tuổi	danh từ|Năm âm lịch đúng với hàng chi của năm mình đẻ (như người đẻ năm dần thì đến năm dần là năm tuổi).
-năm vũ trụ	danh từ|(Thiên văn học) Khoảng thời gian (365 ngày 6 giờ 9 phút 9 giây) Mặt trời chuyển động trọn một vòng hoàng đạo, giữa hai lần giao hội liền của thiên thể đó với một ngôi sao cố định.
+năm vũ trụ	danh từ|(thiên văn học) Khoảng thời gian (365 ngày 6 giờ 9 phút 9 giây) Mặt trời chuyển động trọn một vòng hoàng đạo, giữa hai lần giao hội liền của thiên thể đó với một ngôi sao cố định.
 năm xuân phân	danh từ|(Thiên văn học).	danh từ|Khoảng thời gian giữa hai lần liền Mặt trời tới điểm xuân phân, ngắn hơn năm vũ trụ.	danh từ|Phút.	danh từ|Giây do có tuế sai (X. Tuế sai, ngh. 2).
 năm xưa	danh từ|Thời gian trước đây đã lâu.	danh từ|Xem năm kia
 năm ánh sáng	danh từ|Khoảng cách trong không gian mà ánh sáng vượt được trong một năm, với vận tốc 300.000 km/giây (khoảng 9,5 nghìn tỷ Km) và là đơn vị độ dài trong thiên văn học.
@@ -19353,6 +19489,7 @@ oa trữ	động từ|Giữ và cất giấu những thứ do người khác đ�
 oai danh
 oai hùng	tính từ|(xem từ nguyên 1) Mạnh và đáng kính nể.
 oai linh
+oai lực	danh từ|(Phật giáo) Xem uy lực.
 oai nghi	tính từ|Có vẻ đáng tôn kính.
 oai nghiêm	tính từ|Xem uy nghiêm
 oai oái	động từ|Kêu, thốt to lên, do bị đau hay sợ đột ngột.
@@ -19425,6 +19562,8 @@ oán thán	tính từ|Đau khổ vì bị oan ức.	tính từ|Kêu ca phàn nà
 oán thù	động từ|Oán ghét và căm thù.	động từ|Xem thù oán
 oán trách	động từ|Tức giận, biểu hiện ra bằng những lời trách móc.	động từ|Căm giận trách móc.
 oánh bóng	động từ|Xem đánh bóng.
+oánh bại	động từ|(khẩu ngữ, hài hước).
+oánh nhau
 oóng rác	động từ|(Mường) uống nước.
 oăng oẳng	|Tiếng chó kêu khi bị đánh.
 oản bụt	danh từ|Bầu ngực sữa của phụ nữ.
@@ -19500,6 +19639,7 @@ phi vụ	danh từ|Nhiệm vụ chiến đấu của máy bay mỗi lần bay ra
 phi xuất	|Mỗi lần máy bay chiến đấu rời căn cứ.
 phi đao	|Thứ đao ném để đánh kẻ địch.
 phi điệp	danh từ|Phi Điệp là tên các cụ đặt cho một loài phong lan đa thân, tự nhiên có dáng thân thòng, hoa đẹp và thơm, hoa có hình dáng như con bướm đang bay. Tên khác thông dụng ở phía Nam là Giả Hạc.
+phi đạo	danh từ|(Phật giáo) Chỉ đạo khác đạo Phật.
 phi đế phi bá	cụm từ|Người có quyền nhưng chẳng được chức.
 phi đội	danh từ|Phân đội chiến thuật cơ bản của không quân, có từ 10-24 máy bay cùng chủng loại, gồm một số biên đội, tác chiến độc lập hoặc trong đội hình của trung đoàn không quân.
 phim chiến tranh	danh từ|Dòng phim có đề tài về chiến tranh.
@@ -19559,6 +19699,7 @@ phiệt duyệt	|Gia đình lớn thời phong kiến.	|Duyên số không mong 
 pho mát	danh từ|Xem phó-mát
 pho tình	|Tức pho tình sử chép những chuyện tình duyên.
 phong ba	tính từ|Xem bão	tính từ|Sóng gió, có nhiều thay đổi lớn.
+phong ba bão táp không bằng ngữ pháp việt nam	cụm từ|Nhấn mạnh sự phong phú, đa dạng và phức tạp của ngữ pháp cũng như từ vựng tiếng Việt, khiến cho người học tiếng hoặc ngay cả người bản xứ đôi khi cũng gặp khó khăn để nắm bắt hết.
 phong bao	danh từ|Gói tiền tặng để trả ơn, mừng tuổi.
 phong bì	danh từ|Bao giấy đựng thư gửi đi.
 phong châu	địa danh|Kinh đô Việt Nam thời Hùng Vương.	địa danh|Một thị trấn thuộc huyện Phù Ninh, tỉnh Phú Thọ, Việt Nam.	địa danh|Một huyện cũ của tỉnh Vĩnh Phú, sau thuộc tỉnh Phú Thọ, Việt Nam.	địa danh|Một phường thuộc thị xã Phú Thọ, tỉnh Phú Thọ, Việt Nam.	địa danh|Một xã thuộc huyện Trùng Khánh, tỉnh Cao Bằng, Việt Nam.
@@ -19681,7 +19822,7 @@ phác thảo	danh từ|Bản viết hay bản vẽ sơ lược những nét chí
 phác thực	|Thực thà, trung hậu.
 phách lạc hồn xiêu	|Do chữ hồn phi phách tán, ý nói sợ hãi một cách ghê gớm.
 phách lối	tính từ|Lên mặt, làm bộ.
-phách quế hồn mai	|Do chữ quế phách mai hồn. Hai chữ "quế mai" ở đây dùng cho đẹp lời văn.
+phách quế hồn mai	thành ngữ|Hồn như cây quế, phách như cây mai (Hồn phách thơm tho nhẹ nhàng) một cách tả giấc ngủ cho bóng bảy, đẹp lời văn.
 phách trăng	danh từ|(Thiên văn học).	danh từ|Ánh sáng mờ chiếu phần khuất của Mặt trăng không nhận được những tia Mặt trời.
 phách tấu
 phái bộ	danh từ|Xem phái đoàn
@@ -19763,6 +19904,7 @@ phát mại	động từ|Đem bán, sau khi được chính quyền cho phép.
 phát nguyên	động từ|Bắt nguồn.
 phát nguyện	động từ|Đưa ra lời ước nguyện cho bản thân hay yêu cầu người khác thực hiện một hành động có tác dụng đem lại hạnh phúc.
 phát ngôn	danh từ|Đơn vị cơ bản của giao tiếp bằng ngôn ngữ nói, mang một nội dung tương đối trọn vẹn.	động từ|Phát biểu ý kiến quan điểm một cách chính thức, thay mặt cho một người hay tổ chức nào đó.
+phát ngôn viên
 phát ngũ sắc	|(Vật lý học) Nói ánh sáng trắng đi qua một môi trường hay một dụng cụ quang học bị phân tích thành tất cả các màu của quang phổ, như trong cầu vồng.
 phát nương	|Chặt cây cỏ hoang để làm nương.
 phát phiền	|Lâm vào cảnh buồn rầu.
@@ -20116,7 +20258,7 @@ phúc lợi	danh từ|Lợi ích mà mọi người có thể được hưởng 
 phúc mạc	danh từ|Lớp màng bụng bao bọc tất cả các bộ phận trong bụng.
 phúc phận	|Phần phúc được hưởng, theo quan niệm cũ.
 phúc thành	danh từ riêng|Tên một cửa bể ở Hà Nam Ninh.
-phúc thần	|Người có danh tiếng, sau khi chết được thờ làm thần (cũ).
+phúc thần	danh từ|Người có danh tiếng, sau khi chết được thờ làm thần.
 phúc thẩm	động từ|(pháp luật) Xét lại những vụ án do tòa án dưới đưa lên.
 phúc thịnh	danh từ riêng|xã thuộc, city/Hà Nội, Việt Nam
 phúc thọ	địa danh|Một huyện ngoại thành thuộc thủ đô Hà Nội.	địa danh|Thị trấn trực thuộc huyện đó.	địa danh|Một xã thuộc huyện Lâm Hà, tỉnh Lâm Đồng.	địa danh|Một xã thuộc huyện Nghi Lộc, tỉnh Nghệ An.
@@ -20278,6 +20420,7 @@ phản lực	danh từ|Lực của một vật tác dụng vào một vật đan
 phản lực cơ	danh từ|Xem máy bay phản lực
 phản nghịch	tính từ|Chống lại chính quyền đã thành lập.
 phản ngựa	|Giường làm bằng hai tấm ván dày kê trên mễ.
+phản phác quy chân	thành ngữ|(Đạo giáo) Xem an phận thủ thường.
 phản phúc	|Hay trở mặt, không đáng tin cậy.
 phản quốc	động từ|Phản lại Tổ quốc.
 phản thuyết	|Thuyết chống lại một thuyết khác.
@@ -20463,6 +20606,7 @@ phớt qua	|Lướt sơ qua.
 phớt tỉnh	|Lờ hẳn đi, không thèm để ý đến (thtục).
 phớt đều
 phớt đời	động từ|(khẩu ngữ) Phớt tất cả, không cần để ý gì đến xung quanh, tỏ vẻ bất cần đời.
+phở bò	danh từ|Món phở dùng cùng với thịt bò (thường là tái, chín, nạm, gầu, gân, v.v.).	danh từ|(Internet slang).
 phở gân	danh từ|(lón) Người hoạt bát..
 phở không người lái	danh từ|Phở không thịt, chỉ có bánh phở và nước dùng.
 phở nước	danh từ|Thứ phở có chan nước dùng.
@@ -20581,7 +20725,10 @@ phức ninh	danh từ|Cơ quan giám sát quan tham lại nhũng đời Minh.
 phức số	|Số mà cách tính không theo hệ thập phân, (như số giờ tính ra số phút).
 phức tạp	tính từ|Không đơn giản, rắc rối.
 pin khô	|Pin dùng những chất hóa học trộn trong một khối đặc sệt để dễ mang.
+pin kiềm	danh từ|Loại pin sơ cấp tạo ra điện nhờ phản ứng điện hóa thông qua chất điện phân có tính kiềm.
+pin sơ cấp	danh từ|Pin dùng một lần.
 pin sạc	danh từ|Một loại pin có thể nạp điện năng lại sau khi điện năng lưu trữ bị dùng cạn kiệt. Việc nạp điện lại có thể được thực hiện nhiều lần.
+pin thứ cấp	danh từ|Xem pin sạc.
 pin tiểu	danh từ|Loại pin có dạng hình trụ với chiều cao lớn hơn đường kính, thành phần gồm carbon, alkaline, lithium và không có khả năng sạc lại điện.
 pom chu	danh từ|Một loại cây có nhiều bột, được sử dụng làm lương thực.
 pu nà	danh từ riêng|Một tên gọi khác của dân tộc Bố Y.	danh từ riêng|(Cùi chu hoặc quý châu) Tên gọi một nhóm nhỏ của dân tộc Giáy.
@@ -20806,6 +20953,7 @@ quy ba	danh từ|Cuba.	danh từ|Huyện cũ tỉnh Giang Tô.	danh từ|Phiên 
 quy bản	danh từ|Yếm rùa, dùng để nấu cao.
 quy chuẩn	danh từ|Quy cách, tiêu chuẩn đã được quy định (nói khái quát)
 quy chánh	động từ|Xem quy chính.
+quy chân	tính từ|(từ cũ) Trở về với con người thật của mình.	tính từ|(Phật giáo) Chỉ sự chết.
 quy chính	động từ|Trở về con đường chính nghĩa.
 quy chế	danh từ|Điều định ra để nhiều người, nhiều nơi cùng theo đó mà làm.
 quy chụp	tính từ|(Khẩu ngữ) quy lỗi cho người khác theo kiểu chụp mũ.
@@ -20851,6 +20999,7 @@ quy đồng mẫu số	động từ|Làm cho các mẫu số bằng nhau mà kh�
 quy đổi	động từ|Chuyển đổi sang một hệ đơn vị khác.
 quy đức	địa danh|Một xã thuộc huyện Bình Chánh, Thành phố Hồ Chí Minh, Việt Nam.
 quy ước	danh từ|Những điều quy định thoả thuận với nhau về một vấn đề nào đó, cần phải làm theo.	động từ|Thoả thuận với nhau mà quy định.
+quy ẩn	động từ|(từ cũ) Chỉ việc một người từ bỏ công danh, quyền thế trong kinh thành để quay trở về quê nhà ở ẩn.
 quyên giáo	động từ|(Ít dùng) Xem khuyên giáo
 quyên góp	động từ|Quyên hoặc góp tiền của để làm việc nghĩa (nói khái quát).
 quyên sinh	động từ|Bỏ thân mình.
@@ -20936,7 +21085,6 @@ quá hớp	tính từ|Quá mức quy định, qua khỏi lằn mức vạch sẵ
 quá khích	tính từ|Mạnh mẽ và quyết liệt quá mức trong đấu tranh (hàm ý chê)
 quá khổ	tính từ|Có kích thước quá mức bình thường hoặc quá mức cho phép.
 quá khứ	danh từ|Thời gian đã qua.
-quá lao tử	danh từ|Hiện tượng một người tử vong do làm việc quá sức hoặc do những ảnh hưởng nghiêm trọng của tình trạng lao động quá độ, đặc biệt là các bệnh tim mạch, đột quỵ hoặc những nguyên nhân liên quan đến căng…
 quá lắm	phó từ|Quá mức, làm cho khó có thể chịu nổi.	phó từ|Vượt quá mức độ thông thường.
 quá lắm cũng chỉ	cụm từ|(Khẩu ngữ) tổ hợp biểu thị ý đánh giá chỉ đến thế là cùng, không thể hơn được.
 quá lời	động từ|Nói những lời quá đáng, làm cho người nghe cảm thấy bối rối hoặc thấy bị xúc phạm.	động từ|Vượt ra ngoài mức độ ăn nói thông thường.
@@ -21155,6 +21303,7 @@ quý hóa	tính từ|Xem quý giá	tính từ|Rất tốt.
 quý hồ	giới từ|Miễn sao, chỉ cần (một điều kiện) là (chứ không đòi hỏi gì hơn)
 quý khách	danh từ|Khách đáng trọng.	đại từ|Từ dùng để nói với những khách hàng của mình.
 quý mến	động từ|Yêu mến và kính trọng.
+quý nam	danh từ|(ít dùng) Chỉ người con trai duy nhất trong một gia đình có nhiều con.
 quý nhân	danh từ|(cũ, ít dùng) Người ở bậc cao sang và được kính trọng.	danh từ|Người luôn che chở, giúp đỡ cho khi gặp khó khăn, hoạn nạn, như đã định trong số mệnh, theo mê tín.
 quý nữ	danh từ|Xem ái nữ
 quý phi	|Vợ thứ của vua.
@@ -22013,6 +22162,7 @@ rạc cẳng	phó từ|Nói chân không còn muốn bước đi nữa vì đã 
 rạc rài	tính từ|Gầy rạc, xác xơ (nói khái quát)	tính từ|Long đong chìm nổi.
 rạc rời
 rạch giá	địa danh|Một thành phố thuộc tỉnh Kiên Giang, Việt Nam.
+rạch mặt	động từ|Hành vi làm tổn thương đến vùng mặt.
 rạch mặt ăn vạ	cụm từ|Tự tổn thương thân thể để mưu cầu cái lợi bên ngoài.
 rạch ròi	tính từ|Rành mạch, rõ ràng.
 rạch sỏi	địa danh|Một phường thuộc thị xã Rạch Giá, tỉnh Kiên Giang, Việt Nam.
@@ -22118,6 +22268,7 @@ rệu rạo	tính từ|(khẩu ngữ) Quá rệu.
 rỉ hơi	động từ|Mở miệng nói (dùng với ý xấu).
 rỉ mật	danh từ|Sản phẩm phụ của ngành sản xuất đường có màu nâu sẫm, dạng syrup đặc được tạo ra trong quá trình chiết xuất đường từ mía hoặc củ cải. Có vị ngọt giống mật mía.
 rỉ răng	động từ|Hé miệng nói khẽ (dùng với ý phủ định).
+rỉ rả	tính từ|Từ gợi tả những âm thanh không to, không cao, lặp đi lặp lại cách quãng, đều đều và kéo dài như không dứt.	tính từ|(ít dùng) Mỗi lúc một ít, nhưng đều đều và kéo dài như không dứt.
 rỉ tai	động từ|Ghé vào tai nói một điều muốn giữ kín.
 rỉ đường	danh từ|Xem rỉ mật.
 rỉa lông	động từ|Nói chim, gà, mổ những sâu bọ ở lông.
@@ -22159,8 +22310,10 @@ rốn bể cửa hầu	|Ý nói nơi cao sang thâm nghiêm.
 rốn chiêng	|Chỗ lõm xuống ở phía sau núm chiêng.
 rốn lại	động từ|Gắng ở thêm để chờ.
 rốt cuộc	phó từ|(Cn. rút cục) Đến giai đoạn cuối cùng.
+rốt cục	phó từ|(ít dùng) Xem rốt cuộc
 rốt lòng	|Nói người con sinh cuối cùng.
 rốt lại	tiền tố|Kết luận cái gì.
+rốt ráo	tính từ|(khẩu ngữ) Nhanh chóng và triệt để.
 rồ dại
 rồi ra	|Sau này, trong tương lai.
 rồi tay	|Nghỉ làm trong chốc lát.
@@ -22173,6 +22326,7 @@ rổ rá cạp lại	cụm từ|Tái hôn.
 rổn rảng	tính từ|Từ gợi tả tiếng va chạm mạnh, vang và khô của những vật cứng và giòn.
 rỗ hoa	phó từ|Nói mặt có những nốt rỗ thưa và nông.
 rỗ hoa râm	danh từ|Bệnh mụn chi chít ở mặt và cổ.
+rỗi hơi	tính từ|(khẩu ngữ) Có thời gian và sức lực để làm việc coi là vô ích, là không có quan hệ gì đến mình.
 rỗi rãi	tính từ|Rỗi nói chung.
 rỗi việc	|Có ít công việc, không bận.
 rỗng hoác	|Rỗng lắm.
@@ -22183,6 +22337,7 @@ rộc rạc	tính từ|Gầy rộc, hốc hác.
 rộn ràng	tính từ|Tấp nập, nhộn nhịp.
 rộn rã	tính từ|Có nhiều âm thanh sôi nổi, vui vẻ và liên tiếp.	tính từ|Có nhiều cảm xúc phấn khởi, sôi nổi.	tính từ|Tấp nập và vui vẻ.
 rộn rạo	tính từ|Cảm thấy trong mình khó chịu.	tính từ|Xôn xao, hoang mang.
+rộn rịch	tính từ|Từ gợi tả không khí hoạt động sôi nổi, có nhiều tiếng động, tấp nập, khẩn trương.
 rộn rịp	|Tấp nập ồn ào.
 rộn rực	động từ|Xem dài=rộn rạo, rạo rực
 rộng bụng	|Có lòng tốt, hào phóng; hay tha thứ.
@@ -22196,9 +22351,11 @@ rộng lòng
 rộng lượng	tính từ|Có lòng bao dung, thương yêu con người.	tính từ|Rộng lòng cảm thông, tha thứ cho lỗi lầm của người khác, thương yêu đối với mọi người.
 rộng lớn	tính từ|Có diện tích hoặc phạm vi rất lớn (nói khái quát).
 rộng mở	tính từ|Rộng rãi và cởi mở.
+rộng rinh	tính từ|(phương ngữ, khẩu ngữ) Rộng thênh thang.
 rộng rãi	tính từ|Xem rộng	tính từ|Có khắp nơi.
 rớp nhà	|Nhà gặp lúc hoạn nạn.
 rớt dãi	|Nước dãi chảy ra nhầy nhụa.
+rớt giá	động từ|Giảm giá, mất giá nhiều so với bình thường.
 rớt nài	danh từ|Chỉ tay đua xe máy bị ngã soài, không thể tiếp tục trong quá trình thi đấu.
 rớt đài	động từ|Thua cuộc phải bỏ giữa chừng cuộc chơi.
 rờ mó	|Đụng chạm đến; chú ý đến.
@@ -22212,6 +22369,7 @@ rời rã
 rời rạc	tính từ|Không gắn bó nữa.
 rời rợi
 rời tay
+rờm rợp	tính từ|Xem rợp (nhưng ý nhấn mạnh hơn).
 rờn rợn	tính từ|Có cảm giác hơi rợn
 rởm đời	|Có những thói lố lăng, hay khoe mẽ.
 rỡ ràng
@@ -22340,7 +22498,8 @@ sang tên	động từ|Thay tên một người bằng tên người khác để
 sang vành	tính từ|(thông tục) Chỉ mắt người gặp hiện tượng rối loạn khả năng trong việc nhận biết và phân biệt sắc tố.
 sang đoạt	động từ|Cướp giật.
 sang độc	danh từ|Mụn nhọt.
-sao băng	danh từ|Thiên thể chuyển động trong không gian giữa các hành tinh, rơi vào khí quyển của Trái Đất, sáng lên vì cọ xát với không khí và thường tắt đi trước khi rơi xuống đất thành vân thạch.
+sanh tử	tính từ|(Phật giáo) Xem sinh tử.
+sao băng	danh từ|(astronomy) Thiên thể chuyển động trong không gian giữa các hành tinh, rơi vào khí quyển của Trái Đất, sáng lên vì cọ xát với không khí và thường tắt đi trước khi rơi xuống đất thành vân thạch.
 sao bản	danh từ|Bản chép lại.
 sao bắc cực	|Nói sao luôn luôn ở gần cực Bắc.
 sao bắc đẩu	danh từ|Xem Bắc Đẩu.
@@ -22369,7 +22528,7 @@ sao ngưu	danh từ|Một trong hai mươi tám chòm sao (nhị thập bát tú
 sao nên
 sao nỡ
 sao rua	danh từ riêng|Xem tua rua
-sao sa	danh từ|(Thiên văn học).	danh từ|Vân thạch rơi thành vệt sáng do có ma sát với các lớp trên của khí quyển Quả đất, có khối lượng đủ lớn để tới mặt đất mà không bay hơi.
+sao sa	danh từ|(thiên văn học) Vân thạch rơi thành vệt sáng do có ma sát với các lớp trên của khí quyển Trái Đất, có khối lượng đủ lớn để tới mặt đất mà không bay hơi.
 sao sao	danh từ|Dù thế nào đi nữa.
 sao thiên lang	danh từ riêng|Ngôi sao sáng nhất trên bầu trời đêm với cấp sao biểu kiến là -1,46; cách Trái Đất khoảng 8,611 năm ánh sáng.
 sao thiên vương	danh từ riêng|Hành tinh thứ bảy từ Mặt Trời trở ra, không nhìn thấy được bằng mắt thường.
@@ -22384,7 +22543,7 @@ sao đành	|Sao nỡ tâm như vậy.
 sao đãng	tính từ|Xem phân tâm
 sao đẩu	danh từ|Một trong hai mươi tám chòm sao (nhị thập bát tú) trong thiên văn Trung Quốc, có hình giống cái chén (cái đấu).
 sao đỏ	địa danh|Một thị trấn thuộc huyện Chí Linh, tỉnh Hải Dương, Việt Nam.
-sao đổi ngôi	danh từ|Thiên thể chuyển động trong không gian giữa các hành tinh, rơi vào khí quyển của Trái Đất, sáng lên vì cọ xát với không khí và thường tắt đi trước khi rơi xuống đất thành vân thạch.
+sao đổi ngôi	danh từ|(thiên văn học) Thiên thể chuyển động trong không gian giữa các hành tinh, rơi vào khí quyển của Trái Đất, sáng lên vì cọ xát với không khí và thường tắt đi trước khi rơi xuống đất thành vân thạch.
 sau chót
 sau cùng	|Sau tất cả.
 sau hết	danh từ|Cuối cùng.
@@ -22403,6 +22562,7 @@ say nắng	|Choáng váng vì đi lâu ngoài nắng to.
 say rượu	tính từ|Xem xỉn
 say sóng	|Choáng váng, nôn nao trên tàu, thuyền.
 say sưa	động từ|Ham thích quá.
+say sẩm	tính từ|(từ cũ) Xem xây xẩm.
 say thuốc	|Thấy choáng váng sau khi hút thuốc hoặc uống thuốc. '.
 say xỉn	động từ|Say đến mức không biết gì nữa.
 say đòn	tính từ|Choáng váng do bị dính đòn quá nhiều.
@@ -22531,6 +22691,7 @@ siêu thăng	|Xem siêu thoát
 siêu thị	danh từ|Cửa hàng tự phục vụ, bày bán nhiều mặt hàng như thực phẩm, đồ uống, dụng cụ gia đình và các loại vật dụng cần thiết khác.
 siêu thức	danh từ|Các kiến thức và thấu hiểu về suy nghĩ của chính bản thân.
 siêu thực	danh từ|Phong trào văn học nghệ thuật ở thế kỷ 20, các tác phẩm thể hiện những thứ không tưởng trong đời sống thực.
+siêu trí tuệ	danh từ|Người có trí tuệ cao siêu đến phi thường.
 siêu trứng	tính từ|(của gia cầm) Cho ra nhiều trứng hơn bình thường; năng suất trứng cao.
 siêu tuyệt	|Vượt lên trên hết thảy.
 siêu tân tinh	danh từ|(thiên văn học) Ngôi sao tăng độ sáng đột nhiên, nhanh và mạnh do toàn bộ năng lượng hạt nhân của nó được giải phóng cùng một lúc.
@@ -22634,6 +22795,7 @@ sung công	động từ|Thu của tư làm của công.
 sung huyết	động từ|Ứ máu một cách bất thường do mạch máu bị dãn ở một vùng nào đó của cơ thể.
 sung mãn	tính từ|Ở trạng thái phát triển đầy đủ nhất.
 sung quân	|Nói người phạm tội dưới thời phong kiến bị đày ra biên giới làm lính thú.
+sung quỹ	động từ|(từ cũ) Xem sung công.
 sung sướng	tính từ|Thỏa mãn và vui thích trong lòng, có hạnh phúc.
 sung sức	tính từ|Dồi dào sức khỏe.
 sung túc	tính từ|Đầy đủ về vật chất.
@@ -22823,6 +22985,7 @@ sáo diều	danh từ|Thứ sáo cài vào diều để khi lên cao có gió ph
 sáo lợi	động từ|Xem lợi dụng
 sáo ngà	danh từ|Loài chim sáo có mỏ màu ngà, trán có mào lông nhỏ, thường kiếm ăn trên lưng trâu bò.
 sáo ngữ	danh từ|Lời nói không tự nhiên, rập theo những mẫu đã có sẵn.	danh từ|Lời nói để che đậy mà không cung cấp thông tin cần thiết.
+sáo rỗng	tính từ|(lời văn) Sáo, không có nội dung gì.
 sáo sậu	danh từ|Loài chim sáo đầu trắng, cổ đen, mình xám, cánh trắng và đen, chung quanh mắt có da màu vàng, thường sống từng đôi.
 sáp nhập	động từ|Gộp lại với nhau.
 sáp ong	danh từ|Phần lấy được sau khi thu hoạch tổ ong và bỏ đi lớp màng phía bên ngoài.
@@ -23161,7 +23324,7 @@ sơn lễ	địa danh|Một xã thuộc huyện Hương Sơn, tỉnh Hà Tĩnh, 
 sơn lộ	địa danh|Một xã thuộc huyện Bảo Lạc, tỉnh Cao Bằng, Việt Nam.
 sơn lộc	địa danh|Một phường thuộc thị xã Sơn Tây, tỉnh Hà Tây, Việt Nam.	địa danh|Tên gọi các xã thuộc huyện Can Lộc (Hà Tĩnh), huyện Bố Trạch (Quảng Bình).
 sơn mai	địa danh|Một xã thuộc huyện Hương Sơn, tỉnh Hà Tĩnh, Việt Nam.
-sơn mài	danh từ|Chất liệu hội hoạ, trong và bóng, chế từ nhựa sơn, thường dùng vẽ tranh.	danh từ|(Kng.). Tranh vẽ bằng sơn mài; tranh sơn mài (nói tắt).
+sơn mài	danh từ|Chất liệu hội hoạ, trong và bóng, chế từ nhựa sơn, thường dùng vẽ tranh.	danh từ|(nói tắt) Tranh sơn mài.
 sơn môn	danh từ|Ngôi chùa ở miền núi.
 sơn mùa	địa danh|Một xã thuộc huyện Sơn Tây, tỉnh Quảng Ngãi, Việt Nam.
 sơn mạch	danh từ|Mạch núi chạy theo một hướng.
@@ -23412,6 +23575,8 @@ sặt sành
 sẻ chia	động từ|Xem chia sẻ
 sẻn so
 sẽ hay	phó từ|Rồi sau này mới biết.
+sến súa	tính từ|Có tính chất sến, mang vẻ sến.
+sến sẩm	tính từ|Có tính chất sến, mang vẻ sến.
 sếu vườn	|Người cao lêu đêu.
 sền sệt	tính từ|Hơi đặc.
 sểnh ra	|Không trông nom đến, không đểế ý đến.
@@ -23426,6 +23591,7 @@ sỏi thực vật	danh từ|(Khảo cổ học) Các cấu trúc silicon hiển
 sỏi đời	|Hiểu biết việc đời.
 số bị chia	danh từ|(Số học) Số đem chia cho những số khác.
 số bị nhân	|(Toán học) Số phải đem gấp bội lên một số lần bằng một số khác để được tích số.
+số bị trừ	danh từ|(số học) Số được đem trừ đi một số khác; phân biệt với số trừ.
 số chia	danh từ|(Toán học) Số mà người ta lấy một số khác (gọi là số bị chia) để chia cho.
 số chiều	danh từ|(Toán học) Số biểu diễn độ trải rộng của không gian.
 số chính phương	danh từ|(mathematics) Số nguyên là bình phương của một số nguyên.
@@ -23468,6 +23634,7 @@ số thực	danh từ|Số dương hoặc âm biểu thị bằng một phân s�
 số tiền	danh từ|Xem số và tiền
 số trung bình	|Số thương của một tổng chia cho số các số hạng của tổng ấy.
 số trị	|Giá trị bằng số của một biểu thức.
+số trừ	danh từ|(arithmetic) Số được đem trừ vào số bị trừ trong một phép trừ.
 số từ	danh từ|Là những từ chỉ số lượng.
 số tự nhiên	danh từ|Tên gọi chung các số đếm từ 0, 1, 2, 3, 4, 5, 6,..
 số vô tỉ	danh từ|(toán học) Số không thể biểu diễn được dưới dạng một số nguyên hay một phân số.
@@ -23482,6 +23649,7 @@ số đối	danh từ|Số có giá trị tuyệt đối bằng nhau nhưng dấ
 số độc đắc	|Số đặc biệt, được thưởng nhiều nhất trong một cuộc xổ số.
 số ảo	danh từ|Số tìm được trong phép khai phương các số âm.
 sốc nhiệt	danh từ|Tình trạng nhiệt độ cơ thể tăng trên 40 độ C và kèm theo rối loại chức năng thần kinh.
+sốc phản vệ	danh từ|(medicine) Phản ứng dị ứng toàn thân nghiêm trọng và cấp tính trước một dị nguyên.
 sống chết	tính từ|Sống hay chết, dù ở trong hoàn cảnh nào.	tính từ|Đấu tranh một mất, một còn.
 sống chết mặc bay	thành ngữ|Nói thái độ bỏ mặc một cách hoàn toàn vô trách nhiệm.
 sống còn	tính từ|Quan trọng nhất đối với mình.
@@ -23909,6 +24077,7 @@ tha hóa	tính từ|Trở nên khác đi, biến thành cái khác.	tính từ|T
 tha hương	|Đất khách quê người.
 tha hồ	phó từ|Được hoàn toàn như ý muốn, như sở thích.	phó từ|Mặc ý, tự tiện, tự do làm theo ý muốn.
 tha la	danh từ|Chòi trại của thầy sãi Cao môn.
+tha lỗi	động từ|Xem thứ lỗi.
 tha ma	danh từ|Đất hoang dành để chôn người chết.	danh từ|Nơi hoang vắng.
 tha phương cầu thực	động từ|Đi nơi khác kiếm ăn.
 tha thiết	|(Tình cảm) Thắm thiết làm cho gắn bó hết lòng, luôn luôn nghĩ đến, quan tâm đến.	|Rất cấp thiết đối với mình và hết sức mong mỏi để được đáp ứng.
@@ -24049,7 +24218,7 @@ thanh manh
 thanh minh	danh từ|Tên gọi một trong hai mươi bốn ngày tiết trong năm theo lịch cổ truyền của Trung Quốc, ứng với ngày 4,	danh từ|Hoặc.	danh từ|Tháng tư dương lịch, thường vào khoảng tháng hai, tháng ba âm lịch, có tục đi thăm viếng sửa sang mồ mả.	động từ|Giải thích cho người ta hiểu để không còn quy lỗi hoặc nói chung nghĩ xấu cho mình hay cho ai đó, trong sự việc nào đó.
 thanh miếu	địa danh|Một phường thuộc thành phố Việt Trì, tỉnh Phú Thọ.
 thanh mảnh	tính từ|Mảnh mai, yếu mềm, trông có vẻ yếu nhưng dễ ưa.
-thanh mỹ	địa danh|Một xã Tên gọi các xã thuộc h. Tháp Mười (Đồng Tháp), tx. Sơn Tây (Hà Tây), h. Thanh Chương (Nghệ An), h. Châu Thành (Trà Vinh), Việt Nam.
+thanh mỹ	danh từ riêng|xã, province/Đồng Tháp, Việt Nam
 thanh nang	danh từ riêng|Túi xanh, chỉ sách nói về các phép chữa bệnh.	danh từ riêng|Hậu Hán thư.
 thanh nga	địa danh|Một xã thuộc huyện Sông Thao, tỉnh Phú Thọ, Việt Nam.
 thanh nghị	địa danh|Một xã thuộc huyện Thanh Liêm, tỉnh Hà Nam, Việt Nam.
@@ -24294,7 +24463,7 @@ thiên tải nhất thì	|Ngàn năm mới có một dịp, dịp may hiếm có
 thiên tử	danh từ|Từ dùng để tôn xưng vua ở Trung Quốc và ở Việt Nam trong thời phong kiến.
 thiên uy	danh từ|Uy của trời, của vua.
 thiên vàn	|Bởi chữ "thiên vạn", lời thỉnh cầu tha thiết; ý nói.
-thiên văn	danh từ|"Thiên văn học" nói tắt.
+thiên văn
 thiên văn học	danh từ|Khoa học chú trọng về sự quan sát và giải thích của tất cả mọi sự kiện, mọi thiên thể ở phía ngoài của quả đất và bầu khí quyển của nó; thí dụ như các ngôi sao, các hành tinh của Hệ Mặt Trời cũng…
 thiên vương tinh	danh từ riêng|Một hành tinh trong Thái Dương Hệ cách xa Mặt Trời vào hàng thứ bảy.
 thiên vị	tính từ|Chỉ ai đó làm việc một cách không công bằng	động từ|Không công bằng, không vô tư, chỉ coi trọng, nâng đỡ một phía.
@@ -24378,10 +24547,13 @@ thiếu úy	danh từ|Thiếu uý.	danh từ|Bậc quân hàm thấp nhất củ
 thiềm thừ	|Con cóc (cũ).
 thiền chỉ	danh từ|Ngưng bặt hết thảy ngoại cảnh và vọng niệm, chuyên chú vào một đối tượng duy nhất (Chỉ) - đồng thời, sinh khởi trí tuệ chân chính, để quán xét đối tượng duy nhất ấy (Quán) gọi là Chỉ quán, tức chỉ…
 thiền gia	danh từ|Người tu hành đạo Phật.
+thiền giả	danh từ|(Phật giáo) Xem thiền nhân.
 thiền môn	danh từ|Cửa chùa, nhà chùa.
+thiền nhân	danh từ|(Phật giáo) Người tu tập thiền đình.
 thiền quán	danh từ|Ngưng bặt hết thảy ngoại cảnh và vọng niệm, chuyên chú vào một đối tượng duy nhất (Chỉ) - đồng thời, sinh khởi trí tuệ chân chính, để quán xét đối tượng duy nhất ấy (Quán) gọi là Chỉ quán, tức chỉ…
 thiền sư	danh từ|Vị sư cấp cao.	|: Zen master	|: 禪師, 禅师
 thiền trà	danh từ|Phương pháp thực tập khi uống trà.
+thiền đình	danh từ|(Phật giáo) Xem thiền định.
 thiền định	danh từ|Trạng thái tập trung sự chú ý vào một đối tượng duy nhất, không phân tâm để tâm thể an tĩnh từ đó quan sát và suy nghiệm chân lý một cách tỏ tường.
 thiều nhạc	|Khúc nhạc đời vua Thuấn có tiếng hay nhất đời xưa. Đây ý nói.
 thiều quang	danh từ|Từ dùng trong văn học cũ chỉ ngày mùa xuân.
@@ -24429,6 +24601,7 @@ thiệt chiến	danh từ|Cuộc tranh luận bằng lời nói (cũ).
 thiệt hại	tính từ|(Hoặc d.). Bị mất mát về người, về của cải vật chất hoặc tinh thần.
 thiệt mạng	động từ|Chết một cách oan uổng, phí hoài.
 thiệt thòi
+thiệt thức	động từ|(Phật giáo).
 thiệt đơn thiệt kép	cụm từ|Bị thiệt thòi nhiều mặt.
 thiệu châu	địa danh|Một xã thuộc huyện Thiệu Hoá, tỉnh Thanh Hoá, Việt Nam.
 thiệu chính	địa danh|Một xã thuộc huyện Thiệu Hoá, tỉnh Thanh Hoá, Việt Nam.
@@ -24541,9 +24714,11 @@ thu lượm	động từ|Thu nhặt, gom góp lại.	động từ|Thu nhặt, t�
 thu mua	động từ|Nói mậu dịch mua những sản phẩm của nhân dân.
 thu ngân	|Người đi thu tiền cho một cơ quan.
 thu ngọc	địa danh|Một xã thuộc huyện Thanh Sơn, tỉnh Phú Thọ, Việt Nam.
+thu nhiếp	động từ|(Phật giáo) Xem thu nhận.
 thu nhận	động từ|Nhận vào.
 thu nhập	danh từ|Nhận tiền hoặc sản phẩm để chi dùng trong đời sống hàng ngày.
 thu nhặt	động từ|Góp từng món, từng lượng nhỏ lại.
+thu nhỏ	động từ|Xem thu hẹp.
 thu nạp	|Nhận lấy.	|(Xem từ nguyên 1).
 thu phong	danh từ|Gió mùa thu (cũ).
 thu phân	danh từ|(Thiên văn học).	danh từ|Thời gian về mùa thu Mặt trời quay biểu kiến trong mặt phẳng xích đạo, ngày dài bằng đêm giữa hai cực tuyến của Qủa đất.	danh từ|Tháng Chín.
@@ -24885,7 +25060,7 @@ thác bà	địa danh|Một xã thuộc huyện Yên Bình, tỉnh Yên Bái, Vi
 thác loạn	tính từ|Lộn xộn, không ngay ngắn, không theo đúng trật tự của nó.
 thác mã	danh từ riêng|(Sông) Phụ lưu cấp I của sông ô Lâu. Dài 40km, diện tích lưu vực 900km2. Bắt nguồn từ vùng núi Tây Thừa Thiên cao 900m, nhập vào bờ trái sông ô Lâu ở Phước Tích cách cửa sông ô Lâu 20km.
 thác mơ	địa danh|Một thị trấn thuộc huyện Phước Long, tỉnh Bình Phước, Việt Nam.
-thác nước
+thác nước	danh từ|Chỗ dòng suối, dòng sông có nước chảy từ trên cao xuống dưới thấp.
 thác sanh	danh từ|Xem thác sinh.
 thác sinh	động từ|Là hiện thân của một sự vật, sự việc hoặc con người.	danh từ|Hiện thân, bằng xương bằng thịt.
 thách cưới	động từ|Nói nhà gái đòi nhà trai phải nộp tiền cưới như thế nào đó, trong xã hội cũ.
@@ -24945,6 +25120,7 @@ thái trắng	danh từ riêng|Xem Táy Khao
 thái trị	địa danh|Một xã thuộc huyện Vĩnh Hưng, tỉnh Long An, Việt Nam.
 thái tân	địa danh|Một xã Tên gọi các xã thuộc h. Nam Sách (Hải Dương), h. Thái Thuỵ (Thái Bình), Việt Nam.
 thái tổ	|Miếu hiệu do các vua sau suy tôn vua đã lập ra một triều đại.
+thái tổ miếu
 thái tử	danh từ|Hoàng tử đã được chọn sẵn để sau này kế vị vua cha.
 thái uý	|Chức võ quan cao nhất chỉ huy quân đội trong thời nhà Hán, có thể xem tương đương với Bộ trưởng quốc phòng
 thái xuyên	địa danh|Một xã thuộc huyện Thái Thuỵ, tỉnh Thái Bình, Việt Nam.
@@ -25075,11 +25251,13 @@ thân danh	danh từ|(Cũ). Cái danh mà mình đang mang (hàm ý mỉa mai).
 thân dân	danh từ|(chính trị) Thương dân.	danh từ|(tiếng việt) Nhân dân.
 thân gia
 thân giáp	địa danh|Một xã thuộc huyện Trùng Khánh, tỉnh Cao Bằng, Việt Nam.
+thân huân	tính từ|Vừa là họ hàng của vua (hoàng thân quốc thích), vừa lập được công lớn.
 thân hành	tính từ|Trực tiếp đứng ra làm, không để người cấp dưới làm.
 thân hào	danh từ|Người thuộc tầng lớp trên trong xã hội cũ.
 thân hình	danh từ|Hình dáng con người (thường dùng theo nghĩa xấu).
 thân hơi	|Thân thiết, gần gụi.
 thân hữu	danh từ|Bạn bè thân thuộc (thân bằng cố hữu, nói tắt).
+thân kiến	danh từ|(Phật giáo) Xem bản ngã.
 thân la	danh từ|Cây sắn, cây bìm, ví người hèn kém.
 thân mình	danh từ|Là từ để chỉ thân thể, cơ thể của con người.
 thân mẫu	danh từ|Mẹ đẻ.
@@ -25087,7 +25265,6 @@ thân mật	tính từ|Chân thành, nồng hậu và gần gũi, thân thiết 
 thân mến	tính từ|Có quan hệ tình cảm quý mến.
 thân mềm	danh từ|Một ngành động vật không xương sống, thân mềm, thường có bọc cứng như con ốc, con trai.
 thân nhân	|Người có quan hệ chặt chẽ về họ hàng, gia đình và tình cảm.
-thân nhân trung	danh từ riêng|(1418 - yên ninh, yên dũng, bắc giang - nay là hà bắc - 1499) Tự Hậu Phủ, đỗ hội nguyên (1469) rồi đỗ đồng tiến sĩ. Làm quan dưới triều Lê Thánh Tông, ở Viện hàn lâm, toà Đông các còn kiêm thêm chức…
 thân oan	|Bày tỏ nỗi oan.
 thân phận	danh từ|Địa vị xã hội thấp hèn và cảnh ngộ không may của bản thân mỗi người như đã bị định trước.
 thân phận ngoại giao	|Đặc quyền của cán bộ ngoại giao ở nước ngoài.
@@ -25105,6 +25282,7 @@ thân thích	|Thuộc họ nội và họ ngoại.
 thân thương	tính từ|Thu hút được thiện cảm sâu sắc.
 thân thế	danh từ|Cuộc đời riêng của một người (thường là người có danh tiếng).
 thân thể	danh từ|Phần vật chất của người hoặc động vật.
+thân thức	động từ|(Phật giáo).
 thân tình	tính từ|Có quan hệ mật thiết đằm thắm.
 thân tín	tính từ|Gần gũi và có thể tin cậy được.
 thân tộc	danh từ|Bà con, anh em trong cùng một dòng họ. (nói tổng quát)
@@ -25880,6 +26058,7 @@ thất sủng	động từ|(Cũ). Không còn được người bề trên yêu 
 thất sừng	động từ|Con bài bất cao nhất trong hàng thất.	động từ|Người nói năng hoặc hành động có vẻ ngỗ ngược và trịch thượng.	động từ|(Xem từ nguyên 1).
 thất thanh	|Nói giọng nói biến đổi vì sợ quá.
 thất thiệt	động từ|Mất mát, thiệt hại nặng.	tính từ|(Tin tức) Không đúng sự thật.
+thất thoát	động từ|Mất đi với số lượng lớn, gây thiệt hại đáng kể (nói khái quát).
 thất thu	động từ|Nói mùa màng thu hoạch kém mức bình thường.
 thất thân	động từ|(Từ cũ, văn chương) Mất tiết, không giữ trọn đạo với chồng.
 thất thường	tính từ|Không đều, lúc thế này, lúc thế khác.
@@ -25920,7 +26099,7 @@ thấy kinh
 thấy mẹ	thán từ|(Kng,ng1) như thấy bà (nhưng có phần hơi thô tục).
 thấy mồ	thán từ|(Ng2) như thấy bà.
 thấy ngựa	thán từ|(Ít dùng) như thấy bà.
-thấy tháng	|thấy kinh, thấy tội. Đang có kinh nguyệt.
+thấy tháng	động từ|(uyển ngữ) Đang có kinh nguyệt.
 thấy tội
 thấy ông bà ông vải	cụm từ|Đến mức kiệt sức, tưởng như chết đến nơi, ví như đã xuống âm phủ gặp ông bà tổ tiên.
 thấy đỏ ngỡ chín	cụm từ|Đánh giá sai, nhìn hình thức hào nhoáng bên ngoài mà nhầm tưởng là tốt đẹp, ví như chỉ căn cứ vào màu đỏ ngoài vỏ mà nghĩ là quả đã chín.
@@ -26077,6 +26256,7 @@ thắng sơn	địa danh|Một xã thuộc huyện Thanh Sơn, tỉnh Phú Thọ
 thắng thuỷ	địa danh|Một xã thuộc huyện Vĩnh Bảo, tp. Hải Phòng, Việt Nam.
 thắng thầu	động từ|Xem trúng thầu
 thắng thế	động từ|Giành được thế trội hơn đối phương.
+thắng tri	tính từ|(Phật giáo).
 thắng trận	động từ|Đạt được kết quả làm cho địch không thể chiến đấu chống lại mình nữa.
 thắng địa	danh từ|Miền đất có phong cảnh đẹp (cũ).
 thắt buộc	|Cư xử khắt khe.
@@ -26619,6 +26799,7 @@ thủy chung như nhất	thành ngữ|Trước sau như một, không thay đổ
 thủy công	danh từ|(ít dùng) Công trình thuỷ lợi nói chung, như đập nước, âu tàu, nhà máy thuỷ điện, v.v.
 thủy dịch	|Chất nhầy trong suốt ở trong mắt.
 thủy hóa	danh từ|Quá trình hồ xi măng đông cứng, tạo thành một khối cứng chịu được cường độ và độ bền cao.
+thủy kích	tính từ|Hiện tượng nước ngấm vào bên trong động cơ ô tô làm chết máy đột ngột.
 thủy lôi	|Thứ mìn thả lưng chừng dưới nước để tàu địch chạm phải thì nổ.
 thủy lạo	|Nạn lụt.
 thủy lộ	|Đường sông, đường biển.
@@ -26695,7 +26876,9 @@ thức nhắc	|Thức để canh phòng gìn giữ.
 thức thần	tính từ|Liên quan đến chất hướng thần (chẳng hạn như LSD hoặc psilocybin), khi sử dụng sẽ gây ra những thay đổi về tri giác (đôi khi thất thường và không kiểm soát được), ảo giác thị giác và biến đổi ý thức…
 thức thời	tính từ|Hiểu biết và thích nghi với thời thế.
 thức thức	|Nhiều thứ, nhiều món.
+thức tri	tính từ|(Phật giáo).
 thức tỉnh	động từ|(Id.). Tỉnh ra, nhận ra lẽ phải và thoát khỏi tình trạng mê muội sai lầm.	động từ|Gợi ra, làm trỗi dậy cái vốn tiềm tàng trong con người.
+thức uẩn	tính từ|(Phật giáo) Xem hoan hỉ.
 thức uống	danh từ|Xem nước uống
 thức ăn	danh từ|Những thứ còn sống, lấy từ thực vật và động vật, để nấu thành món và ăn kèm với cơm.	danh từ|Những thứ nói trên đã nấu chín thành món.
 thừa cơ	động từ|Nhân dịp mà hành động.
@@ -26796,10 +26979,12 @@ ti tiện	tính từ|Nhỏ nhen, hèn hạ.
 ti toe	động từ|Làm ra vẻ có nhiều khả năng, định làm những việc quá sức mình một cách đáng ghét.
 ti trúc	danh từ|Tiếng đàn tiếng sáo nói chung.
 ti tỉ	|Nói khóc thành tiếng nhỏ và dai.
+tia hồng ngoại	danh từ|Bức xạ hồng ngoại.
 tia phân giác	danh từ|(Hình học) (của một góc) Tia nằm giữa 2 cạnh của góc, tạo thành hai góc nhỏ hơn có độ lớn bằng nhau.
 tia phóng xạ	|Tia do các chất phóng xạ phát ra.
 tia số	danh từ|(Toán học) Trục số nằm ngang biểu diễn các số tự nhiên.
 tia tía	|Hơi tía.
+tia tử ngoại	danh từ|Bức xạ tử ngoại.
 tia vũ trụ	danh từ|Tia năng lượng cao phát ra trong vũ trụ.
 tia đối	danh từ|(hình học) Chỉ hai cạnh có cùng điểm gốc nhưng nằm ở hai phía khác nhau.
 tim la
@@ -26812,6 +26997,7 @@ tin cẩn	|Nói người đáng tin, có thể giao cho những việc hệ tr�
 tin cậy	động từ|Đáng tin, có thể dựa hẳn vào, trông cậy vào.
 tin dùng	động từ|Tin cậy và giao cho công việc quan trọng.	động từ|Tin tưởng và sử dụng (sản phẩm nào đó)
 tin dữ	|Tin về một việc tai hại, nguy hiểm, đau xót.
+tin hin	tính từ|(khẩu ngữ) Quá bé.
 tin học	danh từ|Là một ngành khoa học chuyên nghiên cứu quá trình tự động hóa việc tổ chức, lưu trữ, và xử lý thông tin của một hệ thống máy tính.
 tin học hóa	động từ|Đưa máy tính và tin học vào sử dụng trong các ứng dụng thực tế nói chung.
 tin lành	danh từ riêng|Một nhóm các giáo phái khởi phát từ cuộc cải cách tôn giáo bắt đầu vào thế kỷ 16 bởi Martin Luther.
@@ -26823,9 +27009,13 @@ tin nóng	danh từ|Bản tin, tin tức quan trọng được nhiều người 
 tin sương	|Từ dùng trong văn học cũ chỉ tin báo cho biết sớm.
 tin tưởng	động từ|Đặt hết lòng tin vào.
 tin tưởng rằng	tiền tố|Câu đầu trong mọi bản hiến pháp.
+tin tặc	danh từ|Kẻ thâm nhập vào mạng máy tính của người khác một cách trái phép để lấy thông tin, làm hỏng tổ chức dữ liệu, phá huỷ chương trình, v.v..
 tin tức	danh từ|Những việc xảy ra, vừa biết được.
+tin vui	danh từ|Tin có tác dụng mang lại niềm vui.
+tin vắn	danh từ|Tin tóm tắt hết sức ngắn gọn, đăng trên báo hoặc phát trên truyền thanh, truyền hình.
 tin vịt	danh từ|(Kng.). Điều bịa đặt tung ra thành tin.
 tin xuân	danh từ riêng|Chỉ tin tức, Xem Tin sương.
+tin yêu	động từ|Tin tưởng và yêu mến.
 tin đồn	danh từ|Tin truyền miệng, chưa chính xác.
 tinh anh	danh từ|Phần thuần khiết, tốt đẹp nhất (thường nói về tinh thần)	tính từ|(mắt) sáng và có vẻ thông minh, lanh lợi.
 tinh binh	danh từ|Quân đội tinh nhuệ (cũ).
@@ -26853,12 +27043,14 @@ tinh kì	danh từ|Trỏ chung các loại cờ.
 tinh kỳ	|Cờ.	|(Xem từ nguyên 1).
 tinh linh	danh từ|Xem tiên
 tinh luyện	động từ|Xem tinh chế.
+tinh lọc	động từ|Làm cho trong sạch, tinh khiết bằng cách lọc bỏ những tạp chất hoặc những thứ không cần thiết.
 tinh lực	|Tinh thần và sức lực.
 tinh ma	|Ranh mãnh, tai ác.
 tinh mơ	danh từ|Sáng sớm.
 tinh nghịch	tính từ|Nghịch ngợm tinh quái.
 tinh nhanh	tính từ|Có vẻ thông minh và nhanh nhẹn.
 tinh nhuệ	tính từ|(Quân đội) Được huấn luyện kĩ, trang bị đầy đủ và có sức chiến đấu cao.
+tinh nhạy	tính từ|Rất tinh và nhạy cảm, ngay với cả những điều hết sức tinh tế, nhỏ nhặt.
 tinh quái	tính từ|Tinh ranh và quỷ quái.
 tinh ranh	tính từ|Tinh khôn và ranh mãnh.
 tinh sương
@@ -26947,7 +27139,7 @@ tiên quyết	tính từ|Cần phải giải quyết trước, cần phải có 
 tiên quân
 tiên sinh	danh từ|(Cũ) Thầy dạy học.	danh từ|(Cũ) Từ tôn xưng người trên hay người đáng kính.
 tiên sơn	địa danh|(Huyện) T. Bắc Ninh, Việt Nam.	địa danh|Một xã thuộc Tên gọi các xã thuộc h. Việt Yên (Bắc Giang), h. Tiên Phước (Quảng Nam), Việt Nam.
-tiên sư	danh từ riêng|Đây nói tiên sư nghề làm thuốc.
+tiên sư	danh từ|(uncommon) Người lập ra một trường phái hoặc bày ra và dạy lại một nghề, trong quan hệ với những người theo trường phái hoặc nghề đó ở các đời sau.	thán từ|(Northern Vietnam, offensive) Từ dùng làm tiếng chửi.
 tiên thiên bất túc	cụm từ|Ngay từ khi mới sinh ra đã không được khỏe mạnh, nguyên khí yếu.	cụm từ|Di truyền bẩm sinh bệnh tật từ cha mẹ.
 tiên thuận	địa danh|Một xã thuộc huyện Bến Cầu, tỉnh Tây Ninh, Việt Nam.
 tiên thuỷ	địa danh|Một xã Tên gọi các xã thuộc h. Châu Thành (Bến Tre), h. Quỳnh Lưu (Nghệ An), Việt Nam.
@@ -27289,6 +27481,7 @@ tiều phu núi na	danh từ riêng|Truyền kỳ mạn lục.	danh từ riêng|
 tiều tụy	tính từ|Có dáng vẻ tàn tạ, xơ xác đến thảm hại.
 tiểu ban	danh từ|Tập thể gồm một số người, được cử ra để chuyên nghiên cứu, theo dõi một vấn đề.
 tiểu bang	danh từ|(Từ Mỹ, nghĩa Mỹ) Nước nhỏ trong một liên bang.
+tiểu bồi thẩm đoàn	danh từ|(legal) Bồi thẩm đoàn xét xử thông thường, được triệu tập để xác định trách nhiệm hình sự hoặc dân sự.
 tiểu chú	danh từ|Lời chú thích ở dưới trang sách.
 tiểu chủ	|Người làm chủ một xưởng thủ công, hoặc một cửa hàng nhỏ.
 tiểu công nghiệp	danh từ|Công nghiệp có quy mô nhỏ.
@@ -27451,6 +27644,7 @@ toàn thắng	động từ|Thắng hoàn toàn.
 toàn thể	danh từ|Tất cả mọi thành viên.	danh từ|Cái chung, bao gồm tất cả các bộ phận có liên quan chặt chẽ với nhau trong một chỉnh thế.
 toàn thị	|Đều là.
 toàn thịnh	|Phồn vinh nhất.
+toàn tri	tính từ|Chứng kiến toàn bộ sự việc, hiện tượng.
 toàn tài	danh từ|Có tài năng đầy đủ.
 toàn tòng	tính từ|(địa phương) chỉ mọi thành viên trong một gia đình, hay mọi gia đình trong một xứ đạo đều theo Công giáo.
 toàn tập	|Cả bộ sách.
@@ -27561,6 +27755,7 @@ tri giác	danh từ|(Hoặc đg.). Hình thức của nhận thức cao hơn c�
 tri huyện	danh từ|Viên quan đứng đầu một huyện trong thời Pháp thuộc.
 tri hô	động từ|Kêu to lên cho mọi người biết.
 tri hải	địa danh|Một xã thuộc huyện Ninh Hải, tỉnh Ninh Thuận, Việt Nam.
+tri kiến	danh từ|(Phật giáo) Xem trí huệ.
 tri kỷ	danh từ|Người bạn rất thân, hiểu biết mình.	động từ|Nói chuyện tâm tình.
 tri lễ	địa danh|Một xã thuộc huyện Quế Phong, tỉnh Nghệ An, Việt Nam.	địa danh|Một thôn của xã Vũ Lễ, huyện Kiến Xương, tỉnh Thái Bình, Việt Nam.
 tri ngọc	danh từ riêng|Từ Tri Ngọc. Xem Trướng Hùm.
@@ -27594,6 +27789,7 @@ triết học	danh từ|Khoa học nghiên cứu những quy luật chung nhất
 triết lý	danh từ|Lý luận triết học.	danh từ|Lý luận suông.
 triết nhân	danh từ|Xem triết gia
 triết thuyết	danh từ|nền tảng lý thuyết của một trường phái triết học.
+triền cái	tính từ|(Phật giáo) Xem triền miên.
 triền miên	tính từ|Kéo dài một cách nặng nề, có hại.
 triều ban	|Cấp bậc trong triều.
 triều ca	|Buổi thiết triều.
@@ -28137,6 +28333,7 @@ trí dũng	danh từ|Mưu cơ và can đảm.
 trí dược	danh từ riêng|Nhà sư đời Lương. Xem Khe Tào múc nước.
 trí dục	danh từ|Bộ phận của giáo dục nhằm bồi dưỡng tri thức và tư tưởng.
 trí giả	danh từ|Người có trình độ học vấn uyên thâm, hiểu biết sâu rộng.
+trí hiểu	danh từ|(Phật giáo) Xem trí huệ.
 trí huệ	danh từ|(Phật giáo) Xem trí tuệ
 trí khôn	danh từ|Khả năng suy nghĩ và hiểu biết.
 trí lễ	địa danh|Một xã thuộc huyện Văn Quan, tỉnh Lạng Sơn, Việt Nam.
@@ -28505,7 +28702,7 @@ trả lãi	|Nộp tiền lãi cho chủ nợ theo từng thời hạn nhất đ�
 trả lại	động từ|Dưa lại (tiền, đồ dùng...) cho chủ.
 trả lễ	động từ|Tạ ơn bằng đồ lễ.
 trả lời	động từ|Nói cho người nào đó biết điều người ấy hỏi hoặc yêu cầu.	động từ|Đáp lại bằng thái độ nào đó.
-trả miếng	|Đáp lại một cách đích đáng những việc xúc phạm đến mình; đánh lại kẻ đã đánh mình.
+trả miếng	động từ|Đối đáp, đối phó lại lời nói, hành động xúc phạm đến mình bằng lời nói, hành động tương tự (thường hàm ý chê).
 trả nủa	động từ|(Đph) Làm nhục lại người đã làm nhục mình.
 trả thù	động từ|Trị lại kẻ thù, bắt phải chịu tai họa tương xứng với điều đã gây ra cho mình hoặc người thân của mình.
 trả treo	động từ|Đôi co, cãi lại khi bị phê bình, khiển trách nhằm mục đích ăn miếng trả miếng, thường có ý không tôn trọng người phê bình.
@@ -28590,7 +28787,7 @@ trần thuyên	danh từ riêng|Xem Trần Anh Tông
 trần thuyết	động từ|Trình bày rành rọt.
 trần thuật	động từ|(formal) Kể lại, thuật lại một câu chuyện hoặc sự việc với các chi tiết và diễn biến của nó.
 trần thành ngọ	địa danh|Một phường thuộc quận Kiến An, thành phố Hải Phòng, Việt Nam.
-trần thế
+trần thế	danh từ|Xem trần gian.
 trần thới	địa danh|Một xã thuộc huyện Cái Nước, tỉnh Cà Mau, Việt Nam.
 trần tiễn thành	danh từ riêng|Xem Trần Trọng Kim
 trần truồng	tính từ|Lộ toàn thân thể không mặc quần áo.
@@ -28866,6 +29063,7 @@ trợ giáo	danh từ|Giáo viên các trường sơ đẳng (cũ).
 trợ giúp	động từ|Giúp đỡ (thường về vật chất) cho đỡ khó khăn, thiếu thốn.
 trợ giảng	động từ|Giảng viên phụ giúp việc giảng dạy thêm ở các trường đại học.	danh từ|Giảng dạy giúp thêm cho giảng viên chính ở trường đại học.
 trợ huấn	tính từ|Mang tính chất hỗ trợ huấn luyện.
+trợ hạnh	tính từ|(Phật giáo) Xem chánh hạnh.
 trợ lí
 trợ lý	danh từ|Người giúp đỡ, giúp việc trực tiếp cho một người ở chức vụ cao trong một lĩnh vực chuyên môn nào đó.
 trợ lực	động từ|Tăng thêm sức.
@@ -29100,6 +29298,7 @@ tuyệt cú mèo	tính từ|(lóng) Tuyệt vời.
 tuyệt diệu	tính từ|Tốt, tài khéo đến cực độ.
 tuyệt giao	động từ|Cắt đứt sự giao thiệp với nhau.	động từ|Nói hai nước cắt đứt quan hệ ngoại giao với nhau.
 tuyệt hảo	|Tốt đến cực điểm (cũ).
+tuyệt học	danh từ|Cái học đạt tới mức cao nhất — Cái học đã mất, không còn truyền lại nữa.
 tuyệt luân	tính từ|Vượt lên trên các loại thường (cũ).
 tuyệt mật	tính từ|Rất bí mật, cần được tuyệt đối giữ kín.
 tuyệt mệnh	|Nói lên ý dứt hẳn với cuộc đời.
@@ -29181,6 +29380,7 @@ tuế toái	|Qua loa.
 tuềnh toàng	tính từ|Sơ sài, tạm bợ.	tính từ|Đơn sơ và dễ dãi tới mức thiếu chu đáo.
 tuệ giác	danh từ|Trí tuệ phát triển ở mức độ có thể giác ngộ được Phật giáo.
 tuệ tinh
+tuệ tri	tính từ|(Phật giáo) Xem toàn tri.
 tuệch toạc	|Bộp chộp, thiếu ý tứ trong nói năng và hành động.
 tuốc năng	danh từ|Bộ phận làm cho quạt máy có thể quay qua quay lại theo một vòng cung.
 tuốt luốt	đại từ|(phương ngữ) Xem tuốt tuột
@@ -29218,6 +29418,7 @@ tuổi đảng	|Thời gian thâm niên của một người ở trong một đ�
 tuổi đầu	danh từ|(khẩu ngữ) Tuổi của một người, về mặt là tuổi đáng lẽ như thế nào đó (nhưng thực tế lại không thế; hàm ý chê trách hoặc cảm thương)
 tuổi đời
 tuột dốc	động từ|(khẩu ngữ) tụt dốc
+tuởng uẩn	động từ|(Phật giáo).
 tuỳ chỉnh	tính từ|Có khả năng điều chỉnh để đạt được kết quả như mong muốn.
 tuỳ cơ	động từ|Tuỳ theo tình hình cụ thể.
 tuỳ cơ ứng biến	thành ngữ|Tuỳ theo tình hình cụ thể mà có cách ứng phó thích hợp.
@@ -29241,6 +29442,7 @@ tà dương	danh từ|(Cũ; vch.). Mặt trời lúc sắp lặn.
 tà gian	tính từ|(từ cũ) Xem gian tà
 tà giáo	tính từ|(từ cũ) Xem tà đạo
 tà huy
+tà hạnh	tính từ|(Phật giáo) Xem tà dâm.
 tà hộc	địa danh|Một xã thuộc huyện mai Sơn, tỉnh Sơn La, Việt Nam.
 tà hừa	địa danh|Một xã thuộc huyện Than Uyên, tỉnh Lào Cai, Việt Nam.
 tà khí	danh từ|Dt. 1. Nguyên nhân, nhân tố sinh ra bệnh tật, theo đông y.	danh từ|Id. Không khí không lành mạnh, gây hại về mặt tư tưởng.
@@ -29514,6 +29716,7 @@ tán thành	động từ|Đồng ý để làm một việc gì.
 tán thưởng	động từ|Tỏ thái độ đồng tình, khen ngợi.
 tán thạch	|(Địa lý học) Đá phương giải có cấu tạo tinh thể.
 tán trợ	động từ|Đồng ý và giúp đỡ.
+tán tài	tính từ|(Phật giáo) Diễn tả sự thất thoát của tài lộc, tiên lượng xấu về vận mệnh kinh tế, tiền bạc.
 tán tỉnh	động từ|Làm cho người khác xiêu lòng, nghe theo mình bằng những lời nói ngon ngọt, nhằm mục đích riêng.
 tán tụng	động từ|Khen và ca ngợi.
 tán xạ	động từ|(hiện tượng chùm ánh sáng hoặc chùm hạt) bị hắt ra mọi phía khi gặp một vật khác hoặc khi truyền qua một chất trong suốt.
@@ -29525,6 +29728,7 @@ táng tận lương tâm	động từ|Mất hết lương tâm.
 táng đảm	tính từ|Sợ hãi đến mức mất mật.
 táng đởm	|Sợ mất mật.
 táng đởm kinh hồn	thành ngữ|Xem thất đảm kinh hồn
+tánh mạng	danh từ|(Phật giáo).
 tánh tình
 táo bón	|Bệnh đi đại tiện ít và khó khăn.
 táo bạo	tính từ|Mạnh bạo, cả gan, bất chấp mọi nguy hiểm.
@@ -29556,9 +29760,12 @@ tâm chí	|Ý nghĩ, tình cảm tập trung vào cái gì.
 tâm cơ	danh từ|Những suy nghĩ có tính chất chiến lược hoặc âm mưu.
 tâm cảnh	danh từ|(từ cũ) Xem tâm trạng
 tâm giao	tính từ|Thân mật.
+tâm hoan hỉ	tính từ|(Phật giáo) Xem hoan hỉ.
 tâm huyết	|Rất thành thực, xuất phát từ đáy lòng.
 tâm hương	|Hương lòng. Nén hương dâng lên do tấm lòng thành kính.
+tâm hỉ	tính từ|(Phật giáo) Xem hoan hỉ.
 tâm hồn	danh từ|Ý nghĩ và tình cảm, làm thành đời sống nội tâm, thế giới bên trong của con người (nói tổng quát).
+tâm hỷ
 tâm khảm	danh từ|Chỗ sâu xa trong lòng.
 tâm linh	danh từ|Khả năng cảm nhận, đoán định trước các biến cố xảy ra với mình, theo duy tâm.	danh từ|Tâm hồn, tinh thần.
 tâm lí chiến
@@ -30068,6 +30275,7 @@ tính cách	danh từ|Tổng thể nói chung những đặc điểm tâm lí �
 tính danh	danh từ|Họ và tên.
 tính dục	danh từ|Sự đòi hỏi sinh lí về quan hệ tính giao.
 tính giao
+tính giác	danh từ|(Phật giáo) Xem nhân cách.
 tính hướng	danh từ|Vận động của cây do ảnh hưởng của điều kiện ngoại cảnh tác động từ một hướng làm cho cây không mọc thẳng mà nghiêng về một phía nhất định.
 tính hạnh	|Tính nết tốt.
 tính khoe của	danh từ|Tính cách thích tỏ ra, trưng ra là mình giàu.
@@ -30076,6 +30284,7 @@ tính liệu	động từ|(khẩu ngữ) Xem lo liệu
 tính mạng	|Sự sống của con người.
 tính mệnh
 tính ngữ	danh từ|Chức năng của tính từ biểu thị một tính chất không tách rời, do đó không qua một từ trung gian.
+tính nhanh	động từ|(toán học) Vận dụng phương pháp tính một cách nhanh hoặc thuận tiện nhất, không thông thường để giải bài toán.
 tính nhân quả	danh từ|Mối liên hệ nguồn gốc giữa các hiện tượng của thế giới khách quan, làm cho trong những điều kiện nhất định hiện tượng này (nhân) tất yếu làm nảy sinh ra hiện tượng kia (quả).
 tính nhẩm	động từ|Làm những bài tính trong óc, không viết ra.
 tính năng	danh từ|Đặc điểm của một phương tiện chiến tranh về mặt tác dụng trong chiến đấu.
@@ -30140,6 +30349,7 @@ tóc máu	danh từ|Tóc trẻ mới đẻ.
 tóc mây	|Mái tóc đẹp của phụ nữ á đông.
 tóc ngứa	danh từ|Xem tóc sâu.
 tóc rễ tre	|Tóc to và cứng.
+tóc seo gà	danh từ|(ít dùng) Xem tóc đuôi gà
 tóc sâu	danh từ|Tóc trắng mọc lẻ tẻ trên đầu người còn trẻ.
 tóc sương	danh từ|Tóc bạc.
 tóc tai	danh từ|Tóc (nói khái quát; hàm ý chê)
@@ -30149,6 +30359,7 @@ tóc tém	danh từ|Kiểu tóc cắt ngắn của con gái.	danh từ|(Từ ló
 tóc tơ	danh từ|(Cũ; vch.). Sợi tóc và sợi tơ (nói khái quát), dùng để ví những phần, những điểm rất nhỏ trong nội dung sự việc hoặc hiện tượng.	danh từ|(Cũ; vch.). Việc kết tóc xe tơ; tình duyên vợ chồng. Trao lời.	danh từ|Tóc của trẻ nhỏ, rất mềm và sợi mảnh như tơ.
 tóc vấn trần	danh từ|Kiểu tóc phụ nữ Bắc Kỳ và Trung Kỳ xuất hiện từ thập niên 1930 nhằm thay khăn vấn.
 tóc xanh	|Tuổi trẻ.
+tóc đuôi gà	danh từ|Dải tóc để trần thòng ra phía sau (tựa như đuôi con gà) ở đầu người phụ nữ có tóc cuộn vào trong khăn và vấn thành một cái vòng quanh đầu (một kiểu vấn tóc của phụ nữ thời trước)
 tóm cổ	động từ|Xem tóm.
 tóm lược	động từ|Nêu lại những điểm chính, quan trọng nhất, bỏ qua các chi tiết, để có được cái nhìn tổng thể.	tính từ|Có những nét cơ bản, chủ yếu nhất, do đã được tóm lược.
 tóm lại	động từ|Thu gọn lại những điểm quan trọng.	động từ|Nói vắn tắt để kết luận.
@@ -30196,6 +30407,7 @@ tôn chi	danh từ|Nhánh nhỏ trong một dòng họ.
 tôn chính	danh từ|Quan đứng đầu Tôn chính, bộ quản lý nội bộ hoàng tộc.
 tôn chỉ	danh từ|Nguyên tắc chính để một tổ chức, đoàn thể theo đó mà hoạt động.
 tôn giáo	danh từ|Niềm tin vào những gì siêu nhiên, thiêng liêng hay thần thánh, cũng như những đạo lý, tục lệ và tổ chức liên quan đến niềm tin đó.
+tôn giáo học	danh từ|Khoa học nghiên cứu về tôn giáo và những hiện tượng có liên quan đến tôn giáo.
 tôn giả	danh từ|Người đọc lại tạng Kinh trong lần kết tập thứ nhất để tăng chúng ghi nhớ và truyền lại cho đời sau.
 tôn hiệu	danh từ|Danh xưng của vua được triều đình sử dụng trong những ngày đặc biệt như ngày lên ngôi hoàng đế, ngày thượng thọ ngũ tuần, lục tuần, ngày thắng trận trở về.
 tôn hoàng nhương di	cụm từ|Tôn trọng hoàng thất và chống lại người ngoại quốc; khẩu hiệu chính trị của Nhật Bản thời Mạc phủ Tokugawa và Minh Trị Duy tân.
@@ -30408,11 +30620,15 @@ tĩnh điện học	|(Vật lý học) Môn học về các hiện tượng do �
 tĩnh điện kế	|(Vật lý học). Máy dùng để đo điện tích hoặc điện thế của một vật.
 tĩnh đàn	danh từ|Nơi thờ thần thánh của bọn thầy pháp.
 tơ duyên	danh từ|Duyên vợ chồng.
-tơ hào	|Xem Ti hào Phần nhỏ nhất.
+tơ hào	động từ|Lấy một phần rất nhỏ, không đáng kể của công hay của người khác làm của riêng.
 tơ hồng	danh từ|Cây kí sinh có thân hình sợi nhỏ, màu vàng hay trắng lục, không có lá, quấn vào cây chủ.	danh từ|(Cũ; vch.).	danh từ|Sợi chỉ đỏ, dùng để biểu trưng cho tình duyên do trời định theo một truyền thuyết Trung Quốc.	danh từ|(Id.). Ông tơ hồng (nói tắt); Nguyệt Lão.
 tơ lòng	danh từ|Từ dùng trong văn học cũ chỉ tình yêu mến, nhớ nhung.
 tơ lơ mơ	tính từ|Thiếu chính xác, lờ mờ.
+tơ lụa	danh từ|Hàng dệt bằng tơ tằm như lụa, vải, v.v. (nói khái quát)
+tơ màng	động từ|Nghĩ đến và mong muốn có được.
 tơ mành	|Tình yêu vấn vương (cũ).
+tơ mơ	động từ|(khẩu ngữ) Tơ tưởng đến một cách không đứng đắn (trong quan hệ nam nữ)	tính từ|(hiếm) Xem tờ mờ	tính từ|(hiếm) Xem lơ mơ
+tơ rưng	danh từ|Xem đàn tơ rưng
 tơ tung	địa danh|Một xã thuộc huyện KBang, tỉnh Gia Lai, Việt Nam.
 tơ tình	danh từ|Tình yêu vấn vương.
 tơ tóc
@@ -30430,6 +30646,7 @@ tư bôn	động từ|Nói người con gái trong xã hội cũ bỏ nhà đi v
 tư bản
 tư bản bất biến	|Tư bản dùng để mua sắm tư liệu sản xuất, tự nó trong quá trình sản xuất không tạo nên sự biến đổi về lượng của giá trị.
 tư bản cho vay	|Tư bản kinh doanh kiếm lời bằng cách cho vay lấy lãi.
+tư bản chủ nghĩa	tính từ|Thuộc về chủ nghĩa tư bản, có tính chất của chủ nghĩa tư bản.
 tư bản cố định	|Tư bản biểu hiện ở nhà máy, ở máy móc, ở công cụ... những thứ này không phải một lần sản xuất mà hao mòn hết mà có thể dùng được trong một thời gian tương đối dài, trong quá trình sản xuất vẫn giữ…
 tư bản khả biến	|Tư bản dùng để thuê mướn công nhân và có thể tạo ra sự biến đổi về giá trị.
 tư bản lũng đoạn	|Tư bản của những nhà tư sản nắm độc quyền sản xuất một hay nhiều thứ hàng hóa.
@@ -30617,6 +30834,7 @@ tưởng nhớ	động từ|Nhớ đến, nghĩ đến với tình cảm thiết
 tưởng niệm	động từ|(trang trọng) Tưởng nhớ đến người đã chết với lòng tôn kính và biết ơn.
 tưởng rằng	động từ|Xem tưởng tượng
 tưởng thưởng	động từ|Hoạt động trao tặng tiền hoặc quà tặng để đánh giá cao, khen ngợi hay ghi nhận những thành tích và đóng góp của tập thể hoặc cá nhân.
+tưởng tri	tính từ|(Phật giáo).
 tưởng tượng	danh từ|Khả năng sáng tạo trong văn học, nghệ thuật bằng những hình ảnh nói trên.	danh từ|Bịa đặt, thêu dệt.	động từ|Tạo ra trong trí hình ảnh của những sự vật đã tác động vào các giác quan hoặc, trên cơ sở những sự vật này, hình ảnh của những sự vật xa lạ.
 tưởng vọng	động từ|Mong ước những điều không thiết thực.
 tượng binh	danh từ|Binh chủng của quân đội xưa gồm có voi chiến và binh sĩ ngồi trên mình voi mà chiến đấu.
@@ -30697,7 +30915,7 @@ tạp chủng	|Giống lai.
 tạp dề	danh từ|Tấm vải có dây buộc dùng đeo phía trước người để giữ cho quần áo khỏi bẩn khi làm một số công việc.
 tạp dịch	|công việc làm không công cho bọn vua quan thời phong kiến.
 tạp giao	động từ|Giao phối hoặc thụ tinh giữa những nòi khác nhau về mặt di truyền học.
-tạp hoá	|Hàng hóa lặt vặt dùng hằng ngày như kim chỉ, diêm thuốc.
+tạp hóa	|Hàng hóa lặt vặt dùng hằng ngày như kim chỉ, diêm thuốc.
 tạp hôn	|Nói chế độ hôn nhân trong thời đại nguyên thủy, mọi người đàn ông và mọi người đàn bà giao hợp bừa bãi với nhau.
 tạp khuẩn	|Vi khuẩn tạp nhạp.
 tạp ký	danh từ|Thể văn biên chép những việc lặt vặt.
@@ -30809,6 +31027,7 @@ tất tưởi
 tất tả	tính từ|Lật đật vội vã.
 tất tần tật	danh từ|Tất cả, toàn bộ, mọi thứ.
 tất yếu	tính từ|Tất phải như thế, không thể khác được (nói về những cái có tính quy luật); trái với ngẫu nhiên.	tính từ|Nhất thiết phải có, không thể thiếu để có được một kết quả, một tác dụng nào đó.
+tấu chương	danh từ|Xem chương tấu.
 tấu nhạc
 tấu sớ	danh từ|Tờ giấy chép lời dâng lên vua.
 tấu trình	danh từ|Văn bản báo cáo nêu ý kiến của quan lại trình lên hoàng đế.
@@ -30908,8 +31127,11 @@ tập san	danh từ|Loại tạp chí lưu hành trong nội bộ một ngành c
 tập sơn	địa danh|Một xã thuộc huyện Trà Cú, tỉnh Trà Vinh, Việt Nam.
 tập sự	động từ|Làm với tính chất học nghề.	động từ|(Thường dùng phụ cho d.). Tập làm một thời gian cho quen việc trước khi được chính thức tuyển dụng.
 tập thể	danh từ|Toàn bộ những người nói trên.	tính từ|Nói nhiều người cùng sinh hoạt, cùng hoạt động với nhau.
+tập thể dục	động từ|Thực hiện những động tác thể dục hằng ngày.
+tập thể hoá	động từ|(cũ) Chuyển đổi hình thức sản xuất từ cá thể trở thành tập thể.
 tập tin	danh từ|Dãy các bit thông tin có tên và được chứa trong các thiết bị lưu trữ dữ liệu kỹ thuật số.
 tập trung	động từ|Dồn vào một chỗ, một điểm.	động từ|Dồn sức hoạt động, hướng các hoạt động vào một việc gì.
+tập trung dân chủ	danh từ|(chính trị) Nguyên tắc tổ chức trong đó quy định sự lãnh đạo tập trung (của đảng cộng sản), dựa trên cơ sở tôn trọng và phát huy dân chủ.
 tập trận	động từ|Nói quân đội luyện tập bằng trận giả.
 tập tành	động từ|Tập luyện cho thành thục nói chung.
 tập tính	danh từ|(Sinh học) Toàn thể các tính tình tự nhiên.
@@ -30977,6 +31199,7 @@ tế liễu	danh từ riêng|Tên đất ở Thiểm Tây, Trung Quốc, gần k
 tế lễ	động từ|Cúng bái nói chung.
 tế lợi	địa danh|Một xã thuộc huyện Nông Cống, tỉnh Thanh Hoá, Việt Nam.
 tế nhuyễn	|Quần áo có thể đem theo mình được.
+tế nhân	danh từ|(từ cũ) Người lòng dạ nhỏ nhặt.
 tế nhị	tính từ|Dt.. Khéo léo, tinh tế, nhã nhặn trong đối xử.
 tế nông	địa danh|Một xã thuộc huyện Nông Cống, tỉnh Thanh Hoá, Việt Nam.
 tế phục	danh từ|Quần áo mặc khi tế lễ.
@@ -31036,6 +31259,7 @@ tỉnh ngủ	|Dễ thức dậy.
 tỉnh thành	|Nơi dân cư đông đảo, tập trung cơ quan hành chính và sản xuất, khác với nông thôn.
 tỉnh thân	danh từ|Thăm nom cha mẹ.
 tỉnh thí	|Kỳ thi ở tỉnh. Mục Vinh đỗ thủ khoa (đỗ đầu).
+tỉnh thức	danh từ|(Phật giáo) Xem tâm thức.
 tỉnh trưởng	danh từ|Viên chức cai trị đứng đầu một tỉnh (cũ).
 tỉnh táo	tính từ|Ở trạng thái tỉnh, không buồn ngủ (nói khái quát).	tính từ|Ở trạng thái vẫn minh mẫn, không để cho tình hình rắc rối, phức tạp tác động đến tư tưởng, tình cảm.
 tỉnh đoàn	danh từ|Cấp bộ đoàn Thanh niên Công sản Hồ Chí Minh của một tỉnh.
@@ -31174,8 +31398,8 @@ tốn kém	tính từ|Tốn lắm.
 tống biệt	động từ|(Cũ; id.). Tiễn đưa người đi xa.
 tống chung	động từ|Đưa đám ma.	động từ|(Xem từ nguyên 1).
 tống cổ	động từ|(khẩu ngữ) Đuổi đi bằng hành động thô bạo, dứt khoát.
-tống cựu nghinh tân	cụm từ|Rước năm cũ đi, mời năm mới về.
-tống cựu nghênh tân	|Đưa cái cũ đi, đón cái mới đến.
+tống cựu nghinh tân	thành ngữ|Rước năm cũ đi, mời năm mới về.
+tống cựu nghênh tân
 tống giam	động từ|tống ngục. Nhốt vào nhà giam.
 tống khẩu	|Súc miệng trước khi uống nước chè.
 tống khứ	động từ|đuổi một ai đó đi ra một chỗ nào đó.
@@ -31302,6 +31526,7 @@ tổng luận	danh từ|Nhận xét chung về những nét lớn của một v�
 tổng lãnh sự	danh từ|Viên chức ngoại giao đặt tại một nơi ở nước ngoài, để trông nom quyền lợi của công dân nước mình tại đó, và việc buôn bán của nước mình với nước đó.
 tổng lý	|Từ chỉ chánh tổng, lý trưởng và kỳ hào nói chung.
 tổng lĩnh	danh từ|Lĩnh đạo chi tổng thống.
+tổng lực	danh từ|Toàn bộ các lực lượng được sử dụng một cách tổng hợp.
 tổng ngân sách	danh từ|Toàn bộ ngân sách của nhà nước.
 tổng phản công	danh từ|Phản công về mọi mặt và khắp mọi nơi.
 tổng quan	tính từ|Xem tổng quát
@@ -31323,6 +31548,7 @@ tổng tuyển cử	danh từ|Cuộc bầu phiếu của toàn dân trong nướ
 tổng tài	danh từ|Người đứng đầu của một công ty, tổ chức, tập đoàn.
 tổng tư lệnh	danh từ|Người chỉ huy toàn thể quân đội.
 tổng tấn công	|Tấn công toàn diện và khắp mọi nơi.
+tổng vệ sinh	danh từ|Vệ sinh chuyên sâu.
 tổng ôn	động từ|Rà soát kiến thức trước kì thi.
 tổng đoàn	danh từ|Người trông nom tuần tráng trong một tổng, dưới thời Pháp thuộc.
 tổng đài	danh từ|Máy nối với một cụm máy điện thoại để dùng chung một đường dây.
@@ -31353,7 +31579,7 @@ tội ác	danh từ|Tội rất nghiêm trọng, cả về mặt pháp luật v�
 tội ác chống hòa bình	danh từ|Tội tuyên truyền, kích động, chuẩn bị, tham gia chiến tranh nhằm mục đích phi nghĩa, phản tiến bộ.
 tội đồ	|Hình phạt bắt phải đi đầy, hoặc giam kín ở một nơi.
 tột bậc	|Bậc cao nhất.
-tột cùng	danh từ|Tới giới hạn cuối cùng, không thể hơn được nữa.
+tột cùng	danh từ|Đỉnh cao nhất, mức độ cao nhất.
 tột mực	|Mức độ cao nhất.
 tột phẩm	|Phẩm trật cao nhất.
 tột điểm	tính từ|là từ diễn tả cái gì đó đã đến đỉnh điểm cao nhất, không thể cao hơn nữa.
@@ -31364,6 +31590,7 @@ tới lui	động từ|(Id.). Như lui tới.	động từ|Tiến tới, tiến 
 tới mức	tính từ|Xem đến mức
 tới nơi	|Triệt để.
 tới số	động từ|(Đph) Sắp chết.
+tới tháng	|(thông tục) Chỉ người phụ nữ đến tháng có kinh nguyệt.
 tới tấp	|Liên tiếp, dồn dập.
 tờ bẩm	danh từ|Cách gọi khác của tờ trình, dùng để cấp dưới trình lên vua các nội dung để phê duyệt.
 tờ bồi	danh từ|Giấy má thư từ nói chung.
@@ -31451,6 +31678,7 @@ tứ linh kì	danh từ|Bốn cờ lỗ bộ thêu long - lân - quy - phụng h
 tứ liên	địa danh|Một phường thuộc quận Tây Hồ, thành phố Hà Nội, Việt Nam.
 tứ minh	địa danh|Một xã Tp. Hải Dương, tỉnh Hải Dương, Việt Nam.
 tứ mỹ	địa danh|Một xã thuộc huyện Tam Nông, tỉnh Phú Thọ, Việt Nam.
+tứ nhiếp pháp	danh từ riêng|(Phật giáo) Chỉ 4 phương pháp chính giúp cảm hóa hay thu phục lòng người.
 tứ phía	danh từ|(Kng.). Bốn phía, xung quanh.
 tứ phương	|Bốn phương là Đông, Tây, Nam, Bắc.
 tứ quý	danh từ|Bốn mùa trong năm.	danh từ|Bốn loại cây tiêu biểu cho bốn mùa trong năm (mai, lan, cúc, trúc).
@@ -31723,6 +31951,7 @@ tự ái	|Lòng tôn mình quá đáng, khiến dễ bực tức khi bị nói �
 tự ý	tính từ|(Thường dùng phụ cho đg.). (Làm việc gì) theo ý riêng của mình, không kể gì những điều ràng buộc đối với mình.
 tự điền	danh từ|Ruộng mà hoa màu dùng vào việc cúng tế.
 tự điển	danh từ|(cũ) Sách cho danh sách các con chữ, thường giải nghĩa, từ nguyên, cách dùng, dịch, cách phát âm, và thường kèm theo các ví dụ về cách sử dụng từ đó.
+tự đại	tính từ|Tự cho mình là lớn lao hơn người khác và tỏ thái độ coi thường mọi người xung quanh.
 tự đắc	tính từ|Tự cho mình là giỏi, là hay.
 tự động	tính từ|(Làm việc gì) Tự mình làm, không chờ có người bảo.	tính từ|(Máy móc) Có khả năng, sau khi đã được khởi động, tự hoạt động mà không cần có người tham gia trực tiếp.
 tự động hóa	động từ|Tự động hoá.	động từ|Dùng máy móc tự động rộng rãi trong các hoạt động để làm nhiều chức năng điều khiển, kiểm tra mà trước đây con người thực hiện.
@@ -31749,6 +31978,7 @@ tỷ như	|Ví như, ví dụ như.
 tỷ phú	danh từ|Người giàu có bạc tỷ.
 tỷ số	danh từ|Số biểu thị độ lớn của một đại lượng so với một đại lượng khác đồng loại lấy làm đơn vị.	danh từ|là những con số có ý nghĩa so sánh giữa hai cái gì đó, thường được dùng trong các môn thể thao
 tỷ thí	|Thi võ nghệ để xem hơn kém.
+tỷ thức	động từ|(Phật giáo).
 tỷ trọng	danh từ|Tỷ số trọng lượng của một khối vật chất chia cho trọng lượng của một khối nước cùng thể tích.	danh từ|Tỷ lệ của từng phần so với toàn bộ.
 tỷ đối
 u buồn	tính từ|Buồn âm thầm và lặng lẽ.
@@ -32060,11 +32290,12 @@ vu khoát	tính từ|(Từ cũ) Viển vông, không thiết thực.
 vu khống	động từ|Bịa đặt chuyện xấu vu cho người nào đó để làm mất danh dự, mất uy tín.
 vu liên	danh từ riêng|Tên tập thơ của Trạng nguyên Nguyễn Trực (Thanh Oai).
 vu oan	động từ|Vu cho người điều gì khiến người ta bị oan.
-vu oan giá họa	thành ngữ|Vu oan gây tai họa cho người.
+vu oan giá họa	thành ngữ|Vu oan nhằm gây tai họa cho người nào đó.
 vu qui
 vu quy	động từ|Người con gái đi lấy chồng.
 vu thác	động từ|Vu là đổ tội cho, thác là đặt điều ra.
 vu vơ	tính từ|Không có căn cứ hoặc không nhằm cái gì rõ ràng cả.
+vu vạ	động từ|Vu cho làm chuyện xấu nhằm gây tai họa
 vua chúa	danh từ|Xem vua.
 vua hùng
 vui chơi	động từ|là những hành động có tính chất vui đùa, giải trí
@@ -32178,6 +32409,7 @@ vân vê	động từ|Vê đi vê lại nhiều lần một cách nhẹ nhàng t
 vân xuân	địa danh|Một xã thuộc huyện Vĩnh Tường, tỉnh Vĩnh Phúc, Việt Nam.
 vân âm	địa danh|Một xã thuộc huyện Ngọc Lạc, tỉnh Thanh Hoá, Việt Nam.
 vân đình	địa danh|Một thị trấn thuộc huyện ứng Hoà, tỉnh Hà Tây, Việt Nam.
+vâng lệnh	động từ|Xem tuân lệnh.
 vâng lời	động từ|Vâng theo lời của người trên.
 vâng phục	động từ|Chịu nhún nhường ai hoặc điều gì.
 vây bọc	động từ|Vây kín mọi phía, không để hở chỗ nào.
@@ -32332,6 +32564,7 @@ vô độ	tính từ|Không có chừng mực, mức độ.
 vô ước	tính từ|Chỉ hai lượng cùng loại nhưng không có phân ước chung.
 vôi bột	danh từ|Vôi ở dạng tơi ra thành bột.
 vôi hóa	danh từ|Sự tích tụ muối canxi trong mô cơ thể.
+vôi vữa	danh từ|Xem vữa, nhưng hợp chất có trong đó là vôi.
 vôn kế	danh từ|Dụng cụ đo điện dùng để đo hiệu điện thế.
 võ công	danh từ|Thực hiện một việc gì đó qua một khoản thời gian theo một hình thức để chiến đấu.
 võ cường	danh từ riêng|Một <> ở thành phố <>, <>, <>.
@@ -32340,7 +32573,7 @@ võ lao	địa danh|Một xã Tên gọi các xã thuộc h. Văn Bàn (Lào Cai
 võ liệt	địa danh|Một xã thuộc huyện Thanh Chương, tỉnh Nghệ An, Việt Nam.
 võ miếu	địa danh|Một xã thuộc huyện Thanh Sơn, tỉnh Phú Thọ, Việt Nam.
 võ nghệ	danh từ|Thuật đánh võ.	|võ thuật	|võ công
-võ nguyên giáp	danh từ riêng|Một nhà chỉ huy quân sự và nhà hoạt động chính trị Việt Nam thời Chiến tranh Đông Dương và Chiến tranh Việt Nam.
+võ nguyên giáp	danh từ riêng|Tên một đường ở Hà Nội.
 võ nhai	danh từ riêng|(Huyện) T. Thái Nguyên.
 võ nhân	danh từ|Quân nhân, người trong binh đội.
 võ ninh	địa danh|Một xã thuộc huyện Quảng Ninh, tỉnh Quảng Bình, Việt Nam.
@@ -32353,6 +32586,7 @@ võ vàng	tính từ|Xanh xao, hốc hác.
 võ xu	địa danh|Một xã thuộc huyện Đức Linh, tỉnh Bình Thuận, Việt Nam.
 võ điềm	địa danh|Một xã thuộc huyện Bắc Quang, tỉnh Hà Giang, Việt Nam.
 võ đường	danh từ|Trường dạy võ thuật.
+võ đạo	danh từ|Hệ thống triết lý, đạo đức và phép tu dưỡng bản thân thông qua việc luyện tập võ thuật, đề cao tinh thần thượng võ, lòng nhân ái và sự tự chủ.
 võng la	địa danh|Một xã thuộc huyện Đông Anh, tp. Hà Nội, Việt Nam.
 võng lọng	danh từ|Võng và lọng: vật trang hoàng kèm theo sau khi đi đường của quan lại thời xưa.
 võng mạc	danh từ|Màng mỏng ở nửa sau của nhãn cầu, nơi hiện ra hình ảnh của vật thể bên ngoài.
@@ -32448,7 +32682,7 @@ văn tế	danh từ|Loại văn giãi bày nỗi thương tiếc người đã m
 văn tố	địa danh|Một xã thuộc huyện Tứ Kỳ, tỉnh Hải Dương, Việt Nam.
 văn từ	danh từ|Xem văn bản
 văn tự	danh từ|(Từ cũ) Chữ viết.	danh từ|Giấy tờ do hai bên thỏa thuận ký kết trong việc mua bán.
-văn võ	địa danh|Một xã thuộc huyện Chương Mỹ, tỉnh Hà Tây, Việt Nam.
+văn võ	địa danh|Một xã thuộc huyện Chương Mỹ, tỉnh Hà Tây, Việt Nam.	danh từ|Văn và võ (nói gộp).
 văn võ kiêm toàn	thành ngữ|Ám chỉ người giỏi văn và giỏi võ.
 văn võ song toàn	tính từ|(idiomatic, archaic) Để chỉ một người đàn ông giỏi giang và tài giỏi đủ thứ. Thời xưa một người con trai toàn diện là phải giỏi văn và võ.
 văn vần	danh từ|Loại văn viết bằng những câu có vần với nhau, như thơ, ca, phú; phân biệt với văn xuôi.
@@ -32663,9 +32897,9 @@ vương hậu	danh từ|Vợ của một quốc vương.
 vương hộ	danh từ riêng|Xem Sân Hoè
 vương hủ	danh từ riêng|Tên của Quỷ Cốc Tử.
 vương kỳ	|Kinh đô nhà vua, cũng như tiếng đế đô, kinh kỳ.
-vương mãnh	danh từ riêng|Tể tướng của nhà Tần (325–375), tự là Cảnh Lược (景略), người quận Bắc Hải, thuộc tỉnh Sơn Đông, người dân tộc Hán.
 vương mệnh tại thân	|Đương mang mệnh vua ở mình. ở đây ý nói.
 vương phi	danh từ|Vợ của vua Triều Tiên.
+vương quyền	danh từ|Chính quyền nhà nước đứng đầu là vua.
 vương quốc	danh từ|Nước có người đứng đầu là vua.	danh từ|Nơi coi là vùng ngự trị, chi phối hoàn toàn của một cá nhân, một tổ chức, một cái gì đó.
 vương quốc anh	địa danh|Vương quốc Liên hiệp Anh và Bắc Ireland.	địa danh|Phần của Vương quốc Liên hiệp Anh và Bắc Ireland nằm hoàn toàn trên Đại Anh.	địa danh|(lịch sử) Cựu quốc gia có chủ quyền đã từng tồn tại từ năm 927 đến năm 1707 trên Đại Anh.
 vương quốc bỉ	danh từ riêng|Tên chính thức của Bỉ.
@@ -32688,7 +32922,7 @@ vương tử	danh từ|Con trai của quân chủ trong một vương quốc.
 vương vãi	động từ|Rơi rải rác mỗi nơi một ít.
 vương víu	động từ|Dính dáng đến.
 vương vương	tính từ|(văn chương) Trạng thái còn lại một chút gì đó.
-vương vấn	động từ|Cứ phải nghĩ đến, nhớ đến mà không thể dứt ra được.
+vương vấn	động từ|Thường cứ phải nghĩ đến, nhớ đến trong khi làm bất cứ việc nào khác, không thể dứt đi được.
 vương đạo	danh từ riêng|Khanh tướng đời nhà Tấn. Xem Người Đạo thờ vua.	danh từ|Đạo đức tác phong của người làm chủ, có tính công minh hào sảng.
 vướng mắc	động từ|Bị cái gì đó cản trở trong quá trình hoạt động (nói khái quát)	danh từ|Điều làm cho phải băn khoăn, suy nghĩ, tư tưởng không thoải mái.
 vướng vít	động từ|(Ít dùng) Xem vướng víu
@@ -32756,7 +32990,7 @@ vạn thắng	địa danh|Một phường thuộc thành phố Nha Trang, tỉnh
 vạn thọ	danh từ|Loài cúc, hoa có nhiều cánh màu vàng, trồng làm cảnh, ().	tính từ|Lời chúc mừng vua sống lâu.
 vạn trạch	địa danh|Một xã thuộc huyện Bố Trạch, tỉnh Quảng Bình, Việt Nam.
 vạn tuế	thán từ|là câu tung hô dành cho vua chúa.
-vạn tượng	địa danh|Lānsāng Homkhāo.
+vạn tượng	danh từ riêng|Vương quốc Lan Xang.	danh từ riêng|Vương quốc Viêng Chăn.	danh từ riêng|thủ đô, Lào.
 vạn vật	danh từ|Mọi vật trong tự nhiên (nói khái quát).
 vạn vật hấp dẫn	danh từ|Định luật theo đó mọi vật đều hút nhau bằng một lực tỉ lệ thuận với khối lượng và tỉ lệ nghịch với bình phương khoảng cách.
 vạn vật học	danh từ|Tự nhiên học.
@@ -33004,6 +33238,7 @@ xa xôi	tính từ|(láy) Xem xa
 xa xăm	tính từ|Nói đường rất xa.	tính từ|Đã lâu lắm rồi.
 xa xưa	tính từ|Thuộc về một thời đã qua rất lâu rồi (nói khái quát).
 xa xỉ	tính từ|Tốn nhiều tiền mà không thật cần thiết hoặc chưa thật cần thiết.
+xa xứ	tính từ|(Phật giáo) Xem xa xôi.
 xanh biếc	tính từ|Xanh lam đậm và tươi ánh lên.
 xanh chín	tính từ|Không bịp bợm, can thiệp hoặc thao túng trong cờ bạc.
 xanh cỏ	tính từ|(Khẩu ngữ) Có cỏ mọc trên mộ đã xanh; ý nói chết đã khá lâu rồi.
@@ -33012,6 +33247,7 @@ xanh dương	tính từ|Có màu xanh của biển.
 xanh lá cây	tính từ|Có màu lục thẫm như màu lá.
 xanh lét	tính từ|Xanh có pha những tia sáng lạnh, gây cảm giác rờn rợn.
 xanh lơ	tính từ|Xanh nhạt như màu của nước lơ.
+xanh nước biển
 xanh tươi	tính từ|Tươi tốt, đầy sức sống.
 xanh xanh	tính từ|Hơi xanh.
 xanh xao	tính từ|(Da) Có màu xanh tái, nhợt nhạt vẻ ốm yếu.
@@ -33056,6 +33292,7 @@ xe lửa cao tốc	danh từ|là một chiếc xe lửa chạy với tốc độ
 xe máy	danh từ|Xe gắn máy.
 xe tang	danh từ|Xe chở quan tài người chết để đưa đến nghĩa địa.
 xe tay	danh từ|Xe kéo bằng tay, có hai bánh, hai càng, dùng chở người, thời xưa.
+xe tay ga	danh từ|Loại xe máy có khung sườn võng thấp tạo thành sàn để chân, sử dụng hộp số tự động vô cấp (CVT).
 xe trượt tuyết	danh từ|Xe trượt ở những vùng băng tuyết thường do thú kéo.
 xe tăng	danh từ|Xe có vỏ thép dày, chạy bằng xích sắt, có sức vận động cao, hỏa lực mạnh, dùng để chiến đấu.
 xe tơ	danh từ riêng|Xem Chỉ hồng
@@ -33079,6 +33316,7 @@ xen kẽ	động từ|(Những cái khác loại) Ở xen cạnh nhau, cái nọ
 xi lanh	danh từ|Bộ phận hình trụ rỗng của động cơ máy hơi nước.
 xi líp
 xi măng	danh từ|Hỗn hợp đá vôi và đất sét được nung, có tác dụng kết lại thành chất rắn sau khi hoà vào nước rồi để khô.
+xi mạ	động từ|Phủ một lớp kim loại mỏng lên bề mặt vật liệu nền để bảo vệ hoặc trang trí.
 xi rô	danh từ|Nước đường có pha thuốc hoặc nước hoa quả.
 xin chào	thán từ|Lời chào trang trọng khi mới gặp mặt.
 xin lỗi	động từ|Nhận khuyết điểm của mình và đề nghị được miễn thứ.	động từ|Từ đặt ở đầu một câu hỏi để tỏ lễ độ.
@@ -33298,6 +33536,7 @@ xuất thần	động từ|Linh hồn thầy pháp thoát ra ngoài thể xác �
 xuất thế	động từ|Lánh đời, không tham gia hoạt động xã hội, đi ở ẩn, đi tu, theo quan niệm của đạo Phật.
 xuất tinh	động từ|(sex) Cho tinh dịch phóng ra.
 xuất trình	động từ|Đưa giấy tờ chứng thực ra trình với cơ quan hay người có trách nhiệm kiểm tra.
+xuất xưởng	động từ|(sản phẩm) Xuất ra khỏi nhà máy để đưa đi tiêu thụ.
 xuất xứ	danh từ|Nguồn gốc của một văn bản hoặc một tác phẩm.
 xuẩn ngốc	tính từ|Chỉ sự ngu ngốc, ngu xuẩn.
 xuẩn động	động từ|Hành động ngu xuẩn, bậy bạ không có đánh giá.
@@ -33308,6 +33547,7 @@ xuống dốc	động từ|Đi xuống nhanh chóng.	động từ|Tình trạng 
 xà bang	địa danh|Một xã thuộc huyện Châu Đức, tỉnh Bà Rịa-Vũng Tàu, Việt Nam.
 xà beng	danh từ|Thanh sắt dài có một đầu nhọn hay bẹt, dùng để đào lỗ hoặc nạy, bẩy vật nặng.
 xà bông	danh từ|(Địa phương) Xà phòng.
+xà bần	danh từ|(chiefly, _, Trung Bộ, and, Nam Bộ) Đồ phế thải như gạch ngói, vôi vữa, thường là từ các công trình xây dựng (nói khái quát).
 xà cạp	danh từ|Miếng vải bó ống quần vào chân cho gọn.
 xà cừ	danh từ|Cây to cùng họ với xoan, lá kép, quả tròn, hạt có cánh, gỗ dùng vào nhiều việc.	danh từ|Lớp trong của vỏ một thứ trai, có nhiều màu sắc và bóng.
 xà gồ	danh từ|Một thành phần có cấu trúc ngang của mái nhà, đặt trên vì kèo để đỡ cầu phong, li tô, rui, mè hoặc tấm mái.
@@ -33392,7 +33632,7 @@ xây xẩm	tính từ|Cảm thấy choáng váng.
 xây đắp	động từ|Xây dựng, bồi đắp cho vững chắc thêm (nói khái quát).
 xã giao	danh từ|(hoặc.	tính từ|Chỉ có tính chất lịch sự theo phép.	động từ|). Sự giao tiếp bình thường trong xã hội.
 xã hội	danh từ|Hệ thống trong đó con người sống chung với nhau thành những cộng đồng, tổ chức.	danh từ|Các tập đoàn người cụ thể nào đó, có cùng chung phong tục, luật pháp, v.v.
-xã hội chủ nghĩa	tính từ|Thuộc giai đoạn đầu của chủ nghĩa cộng sản; Có tinh thần của chủ nghĩa xã hội.
+xã hội chủ nghĩa	tính từ|Thuộc giai đoạn đầu của chủ nghĩa cộng sản; có tinh thần của chủ nghĩa xã hội.
 xã hội học	danh từ|Khoa học nghiên cứu về quá trình và quy luật phát triển của các hiện tượng trong đời sống xã hội.
 xã hội đen	danh từ|Bộ phận dân số kiếm sống bằng cách thực hiện các hoạt động tội phạm vi phạm pháp luật như đâm thuê, chém mướn, mại dâm.
 xã luận	danh từ|Bài báo thuộc thể loại chính luận, nói về một vấn đề thời sự quan trọng, nóng hổi, thường dùng ở trang nhất.
@@ -33417,6 +33657,7 @@ xì dầu	danh từ|Loại nước chấm được sản xuất bằng cách lê
 xì gà	danh từ|Điếu thuốc cuộn nguyên lá.
 xì ke	danh từ|Loại ma túy tổng hợp có tác dụng phân ly, kích thích hệ thần kinh trung ương dạng bột hoặc viên nén màu trắng.
 xì nách	danh từ|(miền Nam).
+xì tin	tính từ|(từ lóng) Xem trẻ trung.
 xì trum	danh từ|(truyện tranh, hư cấu) Chủng tộc hư cấu trong truyện tranh của họa sĩ Peyo.
 xì trây	tính từ|(lóng) Cách nói không trang trọng, mỉa mai về giới tính.
 xì tẹc	danh từ|Xe ô tô có động cơ, kích thước lớn với thiết kế gồm xe nền (chassis) và bồn chứa chuyên dụng để chở các loại chất lỏng hoặc nhiên liệu đặc biệt như xăng dầu, sữa.
@@ -33430,7 +33671,7 @@ xí ngầu	danh từ|Súc sắc.
 xí xóa	động từ|(khẩu ngữ) Bỏ qua, coi như không hề có gì, không hề xảy ra điều gì trong quan hệ với nhau.
 xí xớn	động từ|(Khẩu ngữ). Có những cử chỉ, hành vi tỏ ra không được đứng đắn (hàm ý chê).
 xích bích	danh từ riêng|Tên đất ở bờ Nam Trường Giang, phía Đông Bắc huyện Gia Ngư tỉnh Hồ Bắc, nơi Chu du đánh bại quân của Tào Tháo. Trận này xảy ra vào mùa đông năm.	danh từ riêng|Trong trận này, liên quân Tôn Quyền, Lưu Bị nhờ mưu trí đã lấy ít thắng được nhiều, lấy yếu thắng được mạnh.
-xích kinh	danh từ|(Thiên văn học) Một trong hai tọa độ của một điểm trên thiên cầu khi sử dụng hệ tọa độ xích đạo (tọa độ còn lại gọi là xích vĩ), bằng góc giữa phương nối thiên thể và tâm Trái Đất với mặt phẳng chứa…
+xích kinh	danh từ|(astronomy) Một trong hai tọa độ của một điểm trên thiên cầu khi sử dụng hệ tọa độ xích đạo (tọa độ còn lại gọi là xích vĩ), bằng góc giữa phương nối thiên thể và tâm Trái Đất với mặt phẳng chứa…
 xích lô	danh từ|Xe sử dụng sức người có 3 bánh dùng để vận chuyển khách hoặc hàng hóa, thường có một hoặc hai ghế cho khách và một chỗ cho người lái xe.
 xích lỗ	danh từ riêng|Tên một cửa bể xưa thuộc tỉnh Quảng Bình.
 xích mích	động từ|(Hoặc d.). Có va chạm lặt vặt trong quan hệ với nhau.
@@ -34152,6 +34393,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 ìn ịt	|Tiếng lợn kêu.
 ình bụng	tính từ|Nói bụng to ra.	tính từ|Có chửa (thục).
 ình ịch	tính từ|Nói tiếng máy chạy nặng nề.
+í ẹ	cụm từ|Diễn tả cảm giác buồn nôn, gớm ghiếc.
 í ối	tính từ|Có tiếng la lớn của nhiều người lẫn vào nhau, nghe không rõ ràng.
 ích dụng	|Có ích cho công việc.
 ích hữu	|Người bạn tốt có thể giúp đỡ mình.
@@ -34243,12 +34485,14 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 ôn hòa	tính từ|Điềm đạm, không nóng nảy.	tính từ|Êm dịu, không nóng quá hay lạnh quá.	tính từ|Nói xu hướng chính trị không quá hữu cũng không quá tả, trong các nước tư bản.
 ôn kiệu	danh từ riêng|Tức Thái Chân. Xem Thái Chân.
 ôn luyện	động từ|Ôn lại, tập lại nhiều lần để nắm chắc, để cho thành thạo (nói khái quát)
+ôn thần	danh từ|Xem ôn dịch.
 ôn tuyền	danh từ|Suối nước nóng.
 ôn tập	động từ|Học và luyện lại những điều đã học để nhớ, để nắm chắc.
 ôn tồn	tính từ|(Nói năng) Điềm đạm, nhẹ nhàng, từ tốn.
 ôn vật	danh từ|(Thông tục) Xem ôn con (nhưng nghĩa mạnh hơn)
 ôn đới	danh từ|Vành đất nằm giữa nhiệt đới và hàn đới ở hai bán cầu Trái đất, có khí hậu ôn hoà.
 ông anh	|Từ dùng thân mật chỉ người đàn ông ngang hàng với mình.
+ông ba bị	danh từ|Xem ông kẹ.
 ông ba mươi	danh từ|(khẩu ngữ) Con hổ (gọi kiêng tránh).
 ông bà	đại từ|Từ chỉ ông nội bà nội hoặc ông ngoại bà ngoại.	đại từ|Từ chỉ vợ chồng một gia đình đều đã có tuổi.
 ông bà ông vải	danh từ|(Khẩu ngữ) ông bà, tổ tiên.
@@ -34267,6 +34511,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 ông hoàng	danh từ|Hoàng tử, hoàng thân; thường dùng để ví người giàu sang, sung sướng.
 ông huyện	danh từ|(cũ) Cách gọi phi chính thức quan tri huyện thời xưa.
 ông kí ông phán	cụm từ|Trỏ hạng công chức có uy thế trong công sở.
+ông kẹ	danh từ|Một nhân vật hư cấu để dọa con nít phải ngoan ngoãn, nghe lời.
 ông lão	danh từ|Người đàn ông đã nhiều tuổi.	danh từ|Tên một quân bài tổ tôm.
 ông mãnh	danh từ|(Ít dùng) người đàn ông nhiều tuổi chết khi chưa vợ.	danh từ|(Khẩu ngữ) người đàn ông hay đứa con trai láu lỉnh, tinh quái (dùng để gọi đùa hoặc làm tiếng rủa mắng)
 ông ngoại	danh từ|Bố của mẹ mình, có thể là bố đẻ hoặc bố nuôi, cha đỡ đầu.
@@ -34332,6 +34577,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 ý vị	tính từ|Có ý nghĩa hay, gợi được cảm xúc sâu sắc và hứng thú.
 ý định	danh từ|Sự rắp tâm làm việc gì.
 ý đồ	danh từ|Ý muốn thực hiện việc gì đó, có tính toán kĩ và kín đáo.
+ý ẹ
 ăm ắp	tính từ|Xem ắp (láy).
 ăn bám	động từ|Có sức lao động mà không làm việc, chỉ sống nhờ vào lao động của người khác.
 ăn báo cô	động từ|Ăn hại, ăn bám người khác mà chẳng giúp ích được gì.
@@ -34421,7 +34667,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 ăn uống	động từ|Ăn và uống nói chung.	động từ|Bày vẽ cỗ bàn.
 ăn vóc	thành ngữ|Có sức mạnh thể lực.	thành ngữ|Ăn uống đầy đủ và có vóc dáng nở nang, thể lực tốt.
 ăn vóc học hay	thành ngữ|Ăn uống đầy đủ thì người mới được khoẻ mạnh (có sức vóc), học những điều hay thì trí tuệ mới được mở mang, mới hiểu biết nhiều.
-ăn vạ	động từ|Ở ỳ, nằm ỳ ra để đòi cho kì được hoặc để bắt đền.
+ăn vạ	động từ|Ở ỳ, nằm ỳ ra để đòi cho kì được hoặc để bắt đền.	động từ|(Thể thao) Giả vờ bị cầu thủ đối phương phạm lỗi.
 ăn vụng	động từ|Ăn giấu, không để cho người khác biết.	động từ|Ăn vụng không biết chùi mép không biết che đậy, giấu giếm những hành vi xấu hoặc sai trái của mình. ăn vụng khéo chùi mép biết cách giấu giếm, che đậy những hành vi xấu hoặc sai trái của mình. ăn…
 ăn xổi	động từ|Nói cà, dưa mới muối đã lấy ăn.	động từ|Sử dụng vội vàng, chưa được chín chắn.
 ăn xổi ở thì	cụm từ|Cách sống tạm bợ trước mắt cho qua ngày, không tính đến lâu dài.
@@ -34477,6 +34723,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đa âm
 đa đa ích thiện	thành ngữ|Tỏ ý lạc quan, càng nhiều càng tốt.
 đa đoan	tính từ|(từ cũ, văn chương) Lắm mối, lắm chuyện lôi thôi, rắc rối đến mức khó lường.
+đa đảng	tính từ|(chính trị) Có nhiều đảng phái chính trị cùng tồn tại hợp pháp và cạnh tranh giành quyền lực trong một quốc gia.
 đai cân	|Giải buộc và khăn. chỉ người làm quan, việc làm quan.
 đai ốc	danh từ|Vật bằng kim loại, có một lỗ có ren để vặn vào đinh ốc hoặc trục vít.
 đam mê	động từ|Ham thích thái quá, thường là cái không lành mạnh, đến mức như không còn biết việc gì khác nữa.
@@ -34497,7 +34744,6 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đao khách	danh từ|Cách gọi của giang hồ dành cho hảo hán sử dụng đao.
 đao phủ	danh từ|Người chuyên thi hành án tử hình bằng cách chém đầu người có tội.
 đao to búa lớn	cụm từ|Chỉ lối nói có lời lẽ cường điệu, khoa trương quá đáng, không phù hợp với nội dung.
-đao đán	tính từ|Biến âm: đau đớn	tính từ|Bi thương, bi đát, bi thiết, buồn bã, khổ sở.
 đau buồn	tính từ|Cảm thấy buồn bực, xót xa.
 đau dạ con	danh từ|Chứng co thắt của phụ nữ mãn kinh.
 đau khổ	tính từ|Xót xa, khổ sở, nhất là về mặt tinh thần.
@@ -34633,6 +34879,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 điều khoản	danh từ|Một điều đã hứa và cần được thực hiện.	danh từ|(số nhiều) Toàn bộ các điều được định ra trong một tài liệu.
 điều kiện	danh từ|Cái cần phải có để cho một cái khác có thể có hoặc có thể xảy ra.	danh từ|Điều nêu ra như một đòi hỏi trước khi thực hiện một việc nào đó.	danh từ|Những gì có thể tác động đến tính chất, sự tồn tại hoặc sự xảy ra của một cái gì đó (nói tổng quát)
 điều kiện cần	danh từ|Điều kiện mà nếu nó không được thực hiện thì điều khẳng định đã cho chắc chắn là không đúng.
+điều luật	danh từ|(ít dùng) Xem điều lệ.
 điều lệ	danh từ|Văn bản thể hiện những điều khoản quy định mục đích, nguyên tắc cơ bản về cơ cấu và hoạt động của một đoàn thể, tổ chức.
 điều nghiên	động từ|Điều tra và nghiên cứu.
 điều phối	động từ|Tập trung hóa sự kiểm tra và điều khiển tác nghiệp những quá trình sản xuất, nhằm đảm bảo phối hợp công việc của những khâu riêng lẻ của xí nghiệp và điều chỉnh quá trình sản xuất, nhịp điệu làm việc.	động từ|Điều động và phân phối.
@@ -34755,6 +35002,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đoàn viên	danh từ|Thành viên của một đoàn.	danh từ|Đoàn thanh niên cộng sản Hồ Chí Minh (nói tắt).	động từ|(Vch.) Xem đoàn tụ
 đoái hoài	động từ|Để ý, quan tâm đến.
 đoái tưởng	động từ|Nhớ đến.
+đoán chừng	tính từ|Xem ước chừng.
 đoán già đoán non	cụm từ|(Khẩu ngữ) Không có căn cứ nhưng cũng cố đoán, cố suy luận ra thế này thế khác.
 đoán mò	động từ|là hành động tiên đoán đều gì đó mà hầu như chắc chắn nó sẽ không xảy ra.
 đoán định	động từ|Quyết định sau khi đã nhận xét.
@@ -34808,7 +35056,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đàn bầu	danh từ|Đàn được làm bằng hộp gỗ dài, có cần cắm xuyên qua một quả bầu có tác dụng cộng minh, và một sợi dây kim khí tạo âm thanh êm ả, sâu lắng và quyến rũ, là nhạc cụ độc đáo của Việt Nam.
 đàn gảy tai trâu	thành ngữ|Ví việc làm uổng công vì đã đưa cái hay, cái đẹp đến với một đối tượng không có khả năng tiếp thu, không có khả năng thưởng thức.
 đàn hạch	động từ|hạch hỏi, vạch tội
-đàn hặc	động từ|Trách ai.
+đàn hặc	động từ|Xem luận tội.
 đàn hồi	tính từ|Có tính trở lại hình dáng cũ sau khi lực kéo ngừng tác dụng.
 đàn khê	danh từ riêng|Tên con suối mà Lưu bị bị nguy khốn, nhờ con tuấn mã Đích Lư mới vượt qua khe mà thoát khỏi vòng vây của Lưu Biểu.
 đàn kìm	danh từ|Tên gọi khác của đàn nguyệt.
@@ -34816,6 +35064,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đàn nhị	danh từ|Nhạc cụ thuộc bộ dây có cung vĩ, có 2 dây.
 đàn tràng	danh từ|Đàn làm lễ giải oan.
 đàn tính	danh từ|Đàn gảy của một số dân tộc miền núi ở Việt Bắc và Tây Bắc Việt Nam, làm bằng vỏ quả bầu, mặt cộng hưởng bằng gỗ mỏng, cần dài.
+đàn tơ rưng	danh từ|Đàn của một số dân tộc thiểu số Tây Nguyên, làm bằng những đoạn nứa dài ngắn khác nhau treo trên một cái giá, gõ bằng dùi đôi.
 đàn việt	|Người đứng ra bố thí, thường thường để chỉ người có công với nhà chùa, hay người đi vãn cảnh chùa.
 đàn xếp	danh từ|Xem ắc-coóc-đê-ông
 đàn áp	động từ|Dùng bạo lực hoặc quyền uy chèn ép hoạt động của người khác.
@@ -35198,6 +35447,8 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đĩ điếm	danh từ|Người phụ nữ làm nghề mại dâm (nói khái quát)	danh từ|Người phụ nữ có nhiều cuộc gặp gỡ hoặc mối quan hệ tình dục
 đĩa cứng	danh từ|Đĩa từ cứng của máy tính có khả năng chứa nhiều dữ liệu, tốc độ ghi hay đọc dữ liệu rất nhanh.
 đĩa mềm	danh từ|Đĩa từ dùng cho máy tính làm bằng vật liệu mềm, có kích thước và dung lượng nhỏ.
+đĩnh bạc	danh từ|Xem đĩnh.
+đĩnh vàng	danh từ|Xem đĩnh, cũng có tên khác là Kim Nguyên Bảo.
 đĩnh đạc	tính từ|Đàng hoàng và đầy vẻ tự tin.
 đũa cả	danh từ|Một loại đũa to, là dụng cụ dùng để xới cơm (đưa cơm từ nồi vào bát), ở Việt Nam.
 đũa phép	danh từ|Que gỗ có phép thuật.
@@ -35254,6 +35505,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đường chéo	danh từ|(geometry) Một đoạn thẳng nối hai đỉnh của một đa giác hoặc đa diện, khi những đỉnh này không nằm trên cùng một cạnh.
 đường chín khúc	danh từ riêng|Xem Đường chín đoạn.
 đường chín đoạn	danh từ riêng|Chín đoạn giới tuyến mà chính phủ Cộng hòa Nhân dân Trung Hoa chủ trương và đơn phương tuyên bố chủ quyền của khu lãnh hải tại Biển Đông.
+đường chỉ tay	danh từ|(Nhân tướng học) Chỉ việc tiên đoán tính cách và vận mệnh thông qua đuờng chỉ ở lòng bàn tay. Có 4 đường chính là đường sinh mệnh, đường trí đạo, đường tâm đạo và đường định mệnh.
 đường chữ u	danh từ riêng|Xem Đường chín đoạn.
 đường cung	danh từ riêng|Cung vua Đường.
 đường cái	danh từ|Trục giao thông chính kết nối vùng này với vùng khác.
@@ -35264,7 +35516,9 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đường hoàng	tính từ|Xem đàng hoàng.
 đường hàng hải	danh từ|Đường đi của tàu thuỷ trên mặt biển (nói khái quát)	danh từ|Đường biển.
 đường hướng	danh từ|Đường lối và phương hướng.
+đường hầm	danh từ|Đường giao thông xuyên qua núi hay chạy sâu dưới mặt đất, hoặc xuyên qua đáy sông, đáy biển.	danh từ|Công trình ngầm đào moi trong lòng đất để chiến đấu phòng ngự ở những nơi trọng yếu.
 đường khúc kỉnh	|Lối nhỏ uốn quanh.
+đường kách mệnh	danh từ riêng|Tên một tác phẩm lý luận chính trị của Nguyễn Ái Quốc, xuất bản năm 1927.
 đường kính	danh từ|là một đường thẳng dài nhất trong đường tròn
 đường lang	danh từ riêng|Đời Trần Phế Đế, có người lộ Bắc Giang là Nguyễn Bồ xưng là Đường Lang Tử Y, dùng pháp thuật tiếm hiệu xưng vương làm loạn, sau bị giết.
 đường luật	danh từ riêng|Luật thơ có từ đời nhà Đường (Trung Quốc) được áp dụng cho thơ ngụ ngôn, thất ngôn và một số thể phú.
@@ -35313,6 +35567,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đại bàng	danh từ|Chim ăn thịt cỡ rất lớn, cánh dài và rộng, sống ở núi cao.
 đại bác	danh từ|Một loại súng lớn, có khả năng bắn xa.
 đại bại	động từ|Thua lớn, bị đánh bại một cách hoàn toàn.
+đại bồi thẩm đoàn	danh từ|(legal) Bồi thẩm đoàn xem xét các chứng cứ chống lại người bị buộc tội có đủ để truy tố hay không.
 đại ca	danh từ|(từ cũ, khẩu ngữ) Từ dùng để gọi người đàn ông được coi là thuộc vào hàng anh cả, đáng được nể trọng.
 đại chiến	danh từ|Chiến tranh có quy mô lớn giữa các nước mạnh, có ảnh hưởng tới nhiều nước.
 đại chiến thế giới lần thứ hai	danh từ riêng|Xem Chiến tranh thế giới thứ hai.
@@ -35340,7 +35595,6 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đại hoạ
 đại hàn dân quốc	địa danh|Xem Hàn Quốc, một quốc gia nằm ở cực Nam bán đảo Triều Tiên, thành lập năm 1948, lấy quốc đô Tân La.
 đại hình	danh từ|Các vụ án về trọng tội, các phiên tòa xử các việc trọng tội có hội đồng xét xử gồm nhiều người hơn khi xử các vụ tiểu hình.
-đại hạ tương khuynh	cụm từ|Nhà tan cửa nát, nhà dột cột xiêu.
 đại hạn	danh từ|Thiên tai gây ra do lâu ngày không mưa, nên đồng ruộng khô nẻ.
 đại hải	danh từ|Đại dương lớn.
 đại họa	danh từ|Họa rất lớn, gây thiệt hại nặng nề.
@@ -35394,6 +35648,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đại trà	tính từ|(nông nghiệp, chăn nuôi) Trên diện tích rộng hoặc quy mô lớn.	tính từ|(nghĩa bóng, hiện đại) Mang tính phổ biến, dành cho số đông, không có sự chọn lọc hay đặc thù riêng biệt (thường dùng cho sản phẩm, dịch vụ, giáo dục).	phó từ|Một cách rộng rãi, trên quy mô lớn và đồng loạt.
 đại tràng	danh từ|Như ruột già.
 đại trào	danh từ|buổi chầu lớn (chầu vua)
+đại trí tuệ	động từ|(từ cũ) Xem siêu trí tuệ.
 đại trùng tu	động từ|Xem đại tu
 đại trường	danh từ|Như đại tràng.
 đại trưởng cự	danh từ|Vị lĩnh tụ một thương đoàn hoặc gia tộc có nhiều đời làm thương nhân.
@@ -35406,6 +35661,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đại tư mã	danh từ|Một chức quan lớn thời nhà Hán ở Trung Quốc.
 đại tướng	danh từ|Cấp bậc quân hàm cao nhất.
 đại tướng quân	danh từ|(cổ) chỉ huy tối cao quân đội vào thời phong kiến, có thể được xem tương đương với Bộ trưởng Quốc phòng ngày nay.
+đại tội	danh từ|Xem trọng tội.
 đại từ	danh từ|Từ dùng để xưng hô, để chỉ vào sự vật hay sự việc, thay thế cho danh từ, động từ và tính từ trong câu để tránh khỏi lặp những từ ngữ ấy, tránh để câu bị lủng củng khi lặp từ nhiều lần.
 đại từ điển	danh từ|Một từ điển rất lớn, bao quát rất nhiều thứ.
 đại từ đại bi	thành ngữ|(Nghĩa đen) Từ bi là hiền lành, thương xót.	thành ngữ|(Nghĩa bóng) Những người theo đạo Phật cho rằng Phật vô cùng thương xót con người.
@@ -35470,6 +35726,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đạt quan	danh từ|Quan niệm sâu rộng.
 đả kích	động từ|Phê phán, chỉ trích gay gắt đối với người, phía đối lập hoặc coi là đối lập.
 đả thương	động từ|Đánh làm cho bị thương.
+đả thất	danh từ|(Phật giáo) Xem nhập thất, nhưng trong thời hạn 1 tuần.
 đả đảo	động từ|Đánh đổ (chỉ dùng trong khẩu hiệu đấu tranh). Đả đảo chế độ độc tài!; (Lực lượng quần chúng) Biểu thị sự chống đối kịch liệt với tinh thần muốn đánh đổ.
 đả động	động từ|Nói đến, tác động đến vì coi đó là điều cần nói, cần tác động.
 đảm bảo	động từ|(Và d.). Như bảo đảm.
@@ -35480,6 +35737,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đảng bộ	danh từ|Tổ chức đảng ở các cấp, trên chi bộ hoặc liên chi.
 đảng chính trị	danh từ|Xem chính đảng.
 đảng cướp	danh từ|Phường lưu manh.
+đảng cầm quyền	danh từ|(chính trị) Đảng nắm giữ chính quyền để lãnh đạo.
 đảng phái	danh từ|Xem đảng chính trị
 đảng sơn đài	|Đảng cướp núi.
 đảng trị	danh từ|Hệ thống chỉ có một đảng phái cai trị, nắm quyền.
@@ -35668,6 +35926,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đặc biệt	tính từ|Khác hẳn những trường hợp thông thường về tính chất, chức năng hoặc mức độ.
 đặc chính vụ	danh từ|(quân sự) công tác khẩn cấp, phải thi hành trong thời hạn rất ngắn.
 đặc cách	tính từ|Chỉ ai đó có gì đó đặc biệt và ưu tiên hơn.	động từ|Làm cho ai đó đặc biệt, khác biệt.
+đặc công	động từ|Đánh theo lối bí mật, bất ngờ, bằng lực lượng và trang bị tinh gọn, tiến công nhanh và mạnh vào những mục tiêu hiểm yếu, đạt hiệu quả chiến đấu cao.	danh từ|Lực lượng quân đội chuyên dùng lối đánh đặc công.
 đặc cầu	danh từ|(nghĩa đen) Đầu dương vật.	tính từ|(lóng, nghĩa bóng) Nhằm chỉ đến sự ngu dốt, không đúng chuẩn.	phó từ|(lóng, tục tĩu) Dùng để phủ định cái gì đó.
 đặc dụng	tính từ|Đặt dưới chế độ quản lý đặc biệt so với thông thường.
 đặc hiệu	tính từ|Có hiệu quả đặc biệt.
@@ -35686,6 +35945,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đặc trưng	danh từ|Điểm nổi bật, giúp phân biệt cá thể đã cho với các cá thể khác mà ta có thể đem ra so sánh.	danh từ|(nhận dạng mẫu) Các thuộc tính riêng rẽ mà ta có thể xác định và đo đạc được khi quan sát một hiện tượng nào đó. Xem thêm đặc trưng trong nhận dạng mẫu tại Wikipedia.	tính từ|Có tính chất nổi bật, khác biệt, giúp phân biệt cá thể đã cho với các cá thể khác mà ta có thể đem ra so sánh.
 đặc tính	danh từ|Tính chất riêng, không giống với tính chất các sự vật khác.
 đặc tả	động từ|Mô tả thật chi tiết một bộ phận đặc biệt tiêu biểu để làm nổi bật bản chất của toàn thể.	danh từ|Thể văn linh hoạt có tính chất trung gian giữa kí và truyện, mang nhiều yếu tố chính luận.
+đặc vụ	danh từ|Cơ quan đặc biệt chuyên làm nhiệm vụ tình báo, do thám.
 đặc xá	động từ|(pháp luật) Tha tù trước thời hạn để thể hiện sự khoan hồng.
 đặc ân	danh từ|Ơn đặc biệt.
 đặc điểm	danh từ|Nét riêng biệt.
@@ -35791,6 +36051,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 để đời	tính từ|Có danh tiếng được lưu truyền nhiều đời.
 đểnh đoảng	tính từ|Nhạt nhẽo, không thiết tha, không có mùi vị.
 đểu cáng	tính từ|Gian dối, phản phúc, lừa lọc.
+đểu giả	tính từ|(thông tục) Xem đểu cáng
 đệ nhất	tính từ|Đầu tiên, hàng đầu.
 đệ nhất phu nhân	danh từ|Vợ của nguyên thủ quốc gia hoặc người đứng đầu nhà nước, được xem là nữ nhân vật đứng đầu trong nghi lễ và đời sống xã hội của quốc gia đó.
 đệ nhất thế chiến	danh từ riêng|Xem Chiến tranh thế giới thứ nhất.
@@ -35800,6 +36061,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đệ tam	tính từ|Thứ ba, hạng ba.
 đệ trình	động từ|(trang trọng) Xem trình
 đệ tử	danh từ|Người thờ thần hoặc theo một giáo phái nào.
+đệm bóng	động từ|Đỡ và chuyển bóng bằng cẳng tay trong bóng chuyền, khi bóng thấp hơn ngực.
 đệm thuý	danh từ|Đệm nhồi bằng lông chim thuý.
 đệt mợ	thán từ|(minced oath).
 đỉnh cao	danh từ|Là nơi cao nhất của một cái gì đó, thường là ngọn núi.	danh từ|Vị trí, mức độ cao nhất trong quá trình phát triển.
@@ -35984,6 +36246,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đồ bản	danh từ|Xem bản đồ.
 đồ bỏ	danh từ|Lời chê một kẻ hư hỏng về nhiều mặt.
 đồ chơi	danh từ|Đồ vật dùng vào việc vui chơi, giải trí.
+đồ chừng	tính từ|Xem ước chừng.
 đồ cứu	danh từ|Trò chơi đuổi bắt nhiều người chơi. Khi người đuổi đến gần, người chạy hô "đồ" và đứng yên. Nếu người đuổi chạm vào ai, mà người đó không kịp hô thì bị bắt và thế chỗ đi đuổi. Những người còn lại…
 đồ dùng	danh từ|(láy) Xem đồ vật
 đồ hoạ
@@ -36008,7 +36271,6 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đồ án	danh từ|Công trình nghiên cứu của sinh viên năm cuối cần hoàn thành để tốt nghiệp.
 đồ ăn	danh từ|Thức ăn.
 đồ ăn nhanh	danh từ|Thức ăn được chế biến sẵn, chỉ cần nóng lên lại trước khi ăn.	danh từ|Thức ăn được chế biến sẵn tại một tiệm ăn nhanh.
-đồ đê tiện	tính từ|Xem đê tiện
 đồ đạc	danh từ|Đồ dùng trong sinh hoạt hàng ngày nói chung.
 đồ đảng	danh từ|Kẻ cùng một phe đảng.
 đồ đệ	danh từ|(Từ cũ) Học trò của một thầy.
@@ -36037,7 +36299,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đồng chí	danh từ|Những người có cùng chí hướng chính trị.	danh từ|Đảng viên đảng cộng sản (dùng để xưng gọi).	danh từ|Từ dùng để xưng gọi trong các nước xã hội chủ nghĩa.
 đồng chí vợ	danh từ|(Từ không chính thức) Từ thể hiện sự tôn trọng với vợ.
 đồng chủng	tính từ|Cùng chung một giống nòi.
-đồng cảm	danh từ|Khả năng có thể chia sẻ và thấu hiểu cảm xúc của người khác.
+đồng cảm	động từ|Khả năng có thể chia sẻ và thấu hiểu cảm xúc của người khác.
 đồng cấu	tính từ|(Toán học) Tính chất tồn tại ánh xạ giữa hai cấu trúc toán học.
 đồng cỏ	danh từ|Vùng đất rộng lớn có các loại cỏ mọc, thường là để nuôi súc vật.
 đồng cốt	|Ông đồng, bà cốt, những người làm nghề câu đồng, câu bóng.
@@ -36059,6 +36321,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 đồng liêu	động từ|Cùng làm quan chức với nhau.
 đồng loại	danh từ|Động vật cùng một loại.
 đồng loạt	tính từ|Cùng một thời điểm, cùng lúc như nhau.
+đồng lòng	tính từ|Cùng một lòng, một ý chí.
 đồng lõa	động từ|Tham gia cùng với người khác vào một hành động, một việc làm bất lương.	danh từ|Kẻ cùng tham gia làm việc bất lương.
 đồng minh	danh từ|Là tên gọi một khối các quốc gia liên kết quân sự với nhau chống lại quân của khối Trục trong Đệ Nhị Thế Chiến.
 đồng môn	tính từ|(Từ cũ) Cùng học một thầy, một trường hoặc một môn phái thời phong kiến.	danh từ|(Từ cũ) Người cùng học.
@@ -36219,7 +36482,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 động dục	động từ|(Hiện tượng động vật cái) ở thời kì kích động sinh dục (do trứng rụng).
 động họa	danh từ|Như hoạt họa.
 động học	danh từ|Bộ phận của cơ học, bao gồm động lực học và tĩnh học.
-động khoá nguồn phong	|Khoá cửa động, đóng nẻo nguồn.
+động khóa nguồn phong	thành ngữ|Khoá cửa động, đóng nẻo nguồn.
 động kinh	danh từ|Bệnh thần kinh gây nên những cơn co giật và bất tỉnh, thường lặp đi lặp lại kéo dài.
 động lượng	danh từ|Đại lượng vật lí bằng khối lượng của một vật nhân với tốc độ của nó.
 động lực	danh từ|Cái thúc đẩy làm cho phát triển.	danh từ|Lực làm máy móc chuyển động.
@@ -36364,6 +36627,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 ưng ý	động từ|Cảm thấy bằng lòng vì hợp với ý của mình.
 ưng ức	động từ|Cảm thấy hơi ức.
 ưng ửng	tính từ|Hơi đỏ hồng lên.
+ưu bi	tính từ|(Phật giáo) Xem u sầu.
 ưu binh	danh từ|Hạng lính được ưu ái nhờ huyết thống hoặc công trạng.
 ưu dân	động từ|Lo lắng cho người trong nước.
 ưu hậu	|Đối đãi đặc biệt (cũng như ưu đãi).
@@ -36795,6 +37059,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 ứ ừ	thán từ|(Khẩu ngữ) Tiếng thốt ra ở đầu câu nói tỏ ý không bằng lòng với vẻ nũng nịu (thường là của trẻ con)
 ức chế	danh từ|(Tâm) Quá trình thần kinh giúp hệ thần kinh kìm hãm hoặc làm mất đi phản xạ.	động từ|Đè nén, kìm hãm.
 ức hiếp	động từ|Dùng quyền lực, quyền thế bắt người khác phải chịu những điều bất công, oan ức.
+ức kiếp	danh từ|(Phật giáo) Khoảng thời gian rất dài.
 ức đoán	động từ|Đoán phỏng chừng.
 ứng biến	động từ|Ứng phó linh hoạt với những điều bất ngờ.
 ứng báo	danh từ|Kết quả hoặc hậu quả tương ứng với hành vi, việc làm của một người; điều phải nhận lại do những việc đã làm.
@@ -36809,6 +37074,7 @@ yểu điệu thục nữ	thành ngữ|(từ cũ, văn chương, nói người c
 ứng phó	động từ|Đối phó nhanh nhạy, kịp thời với những tình huống mới, bất ngờ.
 ứng suất	danh từ|Đại lượng biểu thị nội lực phát sinh trong vật thể biến dạng.
 ứng thí	động từ|Dự kì thi.
+ứng tiền	động từ|Xem ứng.
 ứng trực	động từ|Trực sẵn để kịp giải quyết khi có sự cố xảy ra.
 ứng tuyển	động từ|Đăng kí tham gia cuộc tuyển chọn.
 ứng tác	động từ|Sáng tác và biểu diễn ngay tại chỗ, không có chuẩn bị trước.
