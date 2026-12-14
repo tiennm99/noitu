@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tiennm99dev/noitu/server/internal/dictionary"
-	"github.com/tiennm99dev/noitu/server/internal/game"
+	"github.com/tiennm99/noitu/server/internal/dictionary"
+	"github.com/tiennm99/noitu/server/internal/game"
 )
 
 // realDictPath is the derived dictionary. It is a build artifact, not in git,

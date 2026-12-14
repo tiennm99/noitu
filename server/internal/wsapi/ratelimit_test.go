@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
 )
 
 // The rate limiters themselves, and the actions that spend them.

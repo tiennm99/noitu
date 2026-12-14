@@ -4,7 +4,7 @@ import (
 	"expvar"
 	"testing"
 
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
 )
 
 // mapValue reads one key of an expvar.Map as an int64, 0 for a key never

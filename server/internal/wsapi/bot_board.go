@@ -3,7 +3,7 @@ package wsapi
 import (
 	"iter"
 
-	"github.com/tiennm99dev/noitu/server/internal/game"
+	"github.com/tiennm99/noitu/server/internal/game"
 )
 
 // The bot's read-only view of a position, frozen off the engine on the room

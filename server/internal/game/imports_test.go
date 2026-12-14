@@ -11,7 +11,7 @@ import (
 // rather than remembering, since the temptation to reach for a wire type from
 // inside the rules is exactly how the two get welded together.
 func TestEngineHasNoTransportDependencies(t *testing.T) {
-	out, err := exec.Command("go", "list", "-deps", "github.com/tiennm99dev/noitu/server/internal/game").Output()
+	out, err := exec.Command("go", "list", "-deps", "github.com/tiennm99/noitu/server/internal/game").Output()
 	if err != nil {
 		t.Skipf("go list unavailable: %v", err)
 	}
@@ -20,8 +20,8 @@ func TestEngineHasNoTransportDependencies(t *testing.T) {
 		"google.golang.org/protobuf",
 		"github.com/coder/websocket",
 		"net/http",
-		"github.com/tiennm99dev/noitu/server/internal/wsapi",
-		"github.com/tiennm99dev/noitu/server/gen",
+		"github.com/tiennm99/noitu/server/internal/wsapi",
+		"github.com/tiennm99/noitu/server/gen",
 		// The rules layer must not reach for storage either: it takes a
 		// Dictionary interface so it can be tested without one.
 		"modernc.org/sqlite",

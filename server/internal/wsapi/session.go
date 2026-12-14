@@ -10,8 +10,8 @@ import (
 	"time"
 
 	"github.com/coder/websocket"
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
-	"github.com/tiennm99dev/noitu/server/internal/game"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
+	"github.com/tiennm99/noitu/server/internal/game"
 )
 
 // The socket half of a connection: reading and writing frames, the

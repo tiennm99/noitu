@@ -4,8 +4,8 @@ import (
 	"log/slog"
 	"time"
 
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
-	"github.com/tiennm99dev/noitu/server/internal/game"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
+	"github.com/tiennm99/noitu/server/internal/game"
 )
 
 // Seating and the lobby between games: who is in the room, whether they may

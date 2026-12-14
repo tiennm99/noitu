@@ -3,7 +3,7 @@ package bot
 import (
 	"iter"
 
-	"github.com/tiennm99dev/noitu/server/internal/game"
+	"github.com/tiennm99/noitu/server/internal/game"
 )
 
 // engineBoard adapts an Engine to Board for the simulations in this package.

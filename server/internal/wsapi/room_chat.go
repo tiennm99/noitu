@@ -3,8 +3,8 @@ package wsapi
 import (
 	"time"
 
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
-	"github.com/tiennm99dev/noitu/server/internal/game"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
+	"github.com/tiennm99/noitu/server/internal/game"
 )
 
 // The room's own conversation, independent of whatever game is or is not

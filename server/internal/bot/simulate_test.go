@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tiennm99dev/noitu/server/internal/game"
+	"github.com/tiennm99/noitu/server/internal/game"
 )
 
 // simDict is a word graph large enough that skill matters: syllables differ

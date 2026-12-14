@@ -36,7 +36,7 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/tiennm99dev/noitu/server/internal/dictionary"
+	"github.com/tiennm99/noitu/server/internal/dictionary"
 	_ "modernc.org/sqlite"
 )
 

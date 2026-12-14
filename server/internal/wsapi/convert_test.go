@@ -4,9 +4,9 @@ import (
 	"strings"
 	"testing"
 
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
-	"github.com/tiennm99dev/noitu/server/internal/bot"
-	"github.com/tiennm99dev/noitu/server/internal/game"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
+	"github.com/tiennm99/noitu/server/internal/bot"
+	"github.com/tiennm99/noitu/server/internal/game"
 	"google.golang.org/protobuf/reflect/protoreflect"
 )
 

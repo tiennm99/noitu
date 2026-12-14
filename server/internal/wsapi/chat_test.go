@@ -8,7 +8,7 @@ import (
 	"unicode/utf8"
 
 	"github.com/coder/websocket"
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
 )
 
 // The room's own conversation: who sees what, when, and what survives a

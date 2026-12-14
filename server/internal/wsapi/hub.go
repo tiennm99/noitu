@@ -8,7 +8,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/tiennm99dev/noitu/server/internal/bot"
+	"github.com/tiennm99/noitu/server/internal/bot"
 )
 
 // roomCodeAlphabet omits 0/O and 1/I/L. Players read these codes aloud and

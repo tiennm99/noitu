@@ -1,4 +1,4 @@
-module github.com/tiennm99dev/noitu/server
+module github.com/tiennm99/noitu/server
 
 go 1.25.0
 

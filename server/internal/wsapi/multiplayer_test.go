@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
 )
 
 // What a room of more than two people does that a pair does not: seat up to

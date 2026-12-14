@@ -3,7 +3,7 @@ package wsapi
 import (
 	"testing"
 
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
 )
 
 // Claiming a dead end: the syllable in play has no answer left.

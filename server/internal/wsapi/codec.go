@@ -5,7 +5,7 @@ import (
 	"fmt"
 
 	"github.com/coder/websocket"
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
 	"google.golang.org/protobuf/proto"
 )
 

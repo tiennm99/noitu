@@ -11,7 +11,7 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/tiennm99dev/noitu/server/internal/vietnamese"
+	"github.com/tiennm99/noitu/server/internal/vietnamese"
 
 	_ "modernc.org/sqlite"
 )

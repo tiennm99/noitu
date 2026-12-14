@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/tiennm99dev/noitu/server/internal/game"
+	"github.com/tiennm99/noitu/server/internal/game"
 )
 
 // The bot's frozen view of a position.

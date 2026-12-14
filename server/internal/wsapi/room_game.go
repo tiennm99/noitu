@@ -6,11 +6,11 @@ import (
 	"slices"
 	"time"
 
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
-	"github.com/tiennm99dev/noitu/server/internal/bot"
-	"github.com/tiennm99dev/noitu/server/internal/dictionary"
-	"github.com/tiennm99dev/noitu/server/internal/game"
-	"github.com/tiennm99dev/noitu/server/internal/vietnamese"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
+	"github.com/tiennm99/noitu/server/internal/bot"
+	"github.com/tiennm99/noitu/server/internal/dictionary"
+	"github.com/tiennm99/noitu/server/internal/game"
+	"github.com/tiennm99/noitu/server/internal/vietnamese"
 )
 
 // Everything that touches a running game: starting one, applying a move,

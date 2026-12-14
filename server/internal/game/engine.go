@@ -16,7 +16,7 @@ import (
 	"slices"
 	"time"
 
-	"github.com/tiennm99dev/noitu/server/internal/vietnamese"
+	"github.com/tiennm99/noitu/server/internal/vietnamese"
 )
 
 // Scoring. A word is worth more the longer the chain it extends, the longer

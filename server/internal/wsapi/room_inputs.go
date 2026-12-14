@@ -1,8 +1,8 @@
 package wsapi
 
 import (
-	"github.com/tiennm99dev/noitu/server/internal/bot"
-	"github.com/tiennm99dev/noitu/server/internal/game"
+	"github.com/tiennm99/noitu/server/internal/bot"
+	"github.com/tiennm99/noitu/server/internal/game"
 )
 
 // Room input messages. Everything that can change a room or a game arrives

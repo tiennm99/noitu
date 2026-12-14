@@ -5,7 +5,7 @@ import (
 	"time"
 
 	"github.com/coder/websocket"
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
 )
 
 // Coming back with a resume token: within the grace window, past it, and

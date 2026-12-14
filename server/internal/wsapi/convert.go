@@ -11,10 +11,10 @@ package wsapi
 import (
 	"log"
 
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
-	"github.com/tiennm99dev/noitu/server/internal/bot"
-	"github.com/tiennm99dev/noitu/server/internal/dictionary"
-	"github.com/tiennm99dev/noitu/server/internal/game"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
+	"github.com/tiennm99/noitu/server/internal/bot"
+	"github.com/tiennm99/noitu/server/internal/dictionary"
+	"github.com/tiennm99/noitu/server/internal/game"
 )
 
 // ProtocolVersion is the version this build speaks, sent in Welcome and

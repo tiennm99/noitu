@@ -14,7 +14,7 @@ syntax = "proto3";
 
 package noitu.v1;
 
-option go_package = "github.com/tiennm99dev/noitu/server/gen/noitu/v1;noituv1";
+option go_package = "github.com/tiennm99/noitu/server/gen/noitu/v1;noituv1";
 
 // Difficulty selects the bot's strategy in a vs-bot game.
 enum Difficulty {

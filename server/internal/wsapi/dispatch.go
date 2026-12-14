@@ -5,9 +5,9 @@ import (
 	"log/slog"
 	"time"
 
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
-	"github.com/tiennm99dev/noitu/server/internal/game"
-	"github.com/tiennm99dev/noitu/server/internal/vietnamese"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
+	"github.com/tiennm99/noitu/server/internal/game"
+	"github.com/tiennm99/noitu/server/internal/vietnamese"
 )
 
 // The protocol half of a connection: routing one decoded ClientMessage to

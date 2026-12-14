@@ -6,7 +6,7 @@ import (
 
 	"golang.org/x/text/unicode/norm"
 
-	"github.com/tiennm99dev/noitu/server/internal/vietnamese"
+	"github.com/tiennm99/noitu/server/internal/vietnamese"
 )
 
 // rejectReason explains why a candidate word did not make it into the game

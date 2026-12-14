@@ -18,8 +18,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/tiennm99dev/noitu/server/internal/dictionary"
-	"github.com/tiennm99dev/noitu/server/internal/wsapi"
+	"github.com/tiennm99/noitu/server/internal/dictionary"
+	"github.com/tiennm99/noitu/server/internal/wsapi"
 )
 
 const (

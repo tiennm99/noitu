@@ -3173,7 +3173,7 @@ const file_noitu_v1_game_proto_rawDesc = "" +
 	"\x10POINT_KIND_CHAIN\x10\x02\x12\x18\n" +
 	"\x14POINT_KIND_SYLLABLES\x10\x03\x12\x14\n" +
 	"\x10POINT_KIND_SPEED\x10\x04\x12\x15\n" +
-	"\x11POINT_KIND_RARITY\x10\x05B:Z8github.com/tiennm99dev/noitu/server/gen/noitu/v1;noituv1b\x06proto3"
+	"\x11POINT_KIND_RARITY\x10\x05B7Z5github.com/tiennm99/noitu/server/gen/noitu/v1;noituv1b\x06proto3"
 
 var (
 	file_noitu_v1_game_proto_rawDescOnce sync.Once

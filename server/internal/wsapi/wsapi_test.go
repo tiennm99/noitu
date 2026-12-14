@@ -13,8 +13,8 @@ import (
 	"unicode"
 
 	"github.com/coder/websocket"
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
-	"github.com/tiennm99dev/noitu/server/internal/dictionary"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
+	"github.com/tiennm99/noitu/server/internal/dictionary"
 	"golang.org/x/text/unicode/norm"
 	"google.golang.org/protobuf/proto"
 )

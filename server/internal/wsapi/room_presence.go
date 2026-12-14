@@ -3,7 +3,7 @@ package wsapi
 import (
 	"time"
 
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
 )
 
 // Presence: a seat's reconnect window, opening it, closing it, and what a

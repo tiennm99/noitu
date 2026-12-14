@@ -6,7 +6,7 @@ import (
 
 	"github.com/coder/websocket"
 
-	noituv1 "github.com/tiennm99dev/noitu/server/gen/noitu/v1"
+	noituv1 "github.com/tiennm99/noitu/server/gen/noitu/v1"
 )
 
 // definedChainDict is the forced chain with a meaning on the opening word and
