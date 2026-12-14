@@ -17,6 +17,8 @@ name: refresh-dictionary
 
 on:
   schedule:
+    # GitHub starts scheduled runs late under load, often by hours around
+    # 00:00 UTC, and may drop one; nothing here depends on the exact time.
     - cron: "0 0 10 * *"
   workflow_dispatch:
 
